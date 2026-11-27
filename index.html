@@ -5108,117 +5108,117 @@ show monitor</pre></div></details>
 
 <!-- ============ TERMS ============ -->
 <section class="tab" id="terms"><div class="wrap">
-  <h1>Acronyms</h1>
+  <h1 data-i18n="terms.001">Acronyms</h1>
   <input class="fld" id="acroF" placeholder="search… e.g. BPDU, guard, trunk" style="margin-top:14px">
   <div class="panel"><div class="tscroll"><table id="acroT">
-    <tr><th style="width:96px">Short</th><th style="width:250px">Long</th><th>Meaning</th></tr>
-    <tr><td class="mono ok">VLAN</td><td>Virtual LAN</td><td>One switch cut into separate broadcast domains</td></tr>
-    <tr><td class="mono ok">VTP</td><td>VLAN Trunking Protocol</td><td>Copies the VLAN list between switches</td></tr>
-    <tr><td class="mono ok">DTP</td><td>Dynamic Trunking Protocol</td><td>Negotiates whether a link becomes a trunk</td></tr>
-    <tr><td class="mono ok">ISL</td><td>Inter-Switch Link</td><td>Old Cisco tagging, replaced by 802.1Q</td></tr>
-    <tr><td class="mono ok">802.1Q</td><td>IEEE VLAN tagging</td><td>4-byte tag inside the Ethernet frame</td></tr>
-    <tr><td class="mono ok">TPID</td><td>Tag Protocol Identifier</td><td>Always 0x8100</td></tr>
-    <tr><td class="mono ok">TCI</td><td>Tag Control Information</td><td>PRI (3b) + CFI (1b) + VLAN ID (12b)</td></tr>
-    <tr><td class="mono ok">CFI / DEI</td><td>Canonical Format / Drop Eligible</td><td>1 bit: Ethernet vs Token Ring / drop-first</td></tr>
-    <tr><td class="mono ok">STP</td><td>Spanning Tree Protocol (802.1D)</td><td>Blocks ports so loops can't form</td></tr>
-    <tr><td class="mono ok">RSTP</td><td>Rapid STP (802.1w)</td><td>Same tree, fast handshakes</td></tr>
-    <tr><td class="mono ok">MST</td><td>Multiple Spanning Tree (802.1s)</td><td>VLAN groups mapped to instances</td></tr>
-    <tr><td class="mono ok">CST</td><td>Common Spanning Tree</td><td>A single tree for all VLANs</td></tr>
-    <tr><td class="mono ok">PVST+</td><td>Per-VLAN Spanning Tree Plus</td><td>Cisco: one 802.1D tree per VLAN</td></tr>
-    <tr><td class="mono ok">RPVST+</td><td>Rapid PVST+</td><td>Cisco: one RSTP tree per VLAN</td></tr>
-    <tr><td class="mono ok">BPDU</td><td>Bridge Protocol Data Unit</td><td>The STP message</td></tr>
-    <tr><td class="mono ok">TCN</td><td>Topology Change Notification</td><td>BPDU that reports a change</td></tr>
-    <tr><td class="mono ok">BID</td><td>Bridge ID</td><td>Priority + MAC = a switch's STP identity</td></tr>
-    <tr><td class="mono ok">CAM</td><td>Content-Addressable Memory</td><td>The MAC address table</td></tr>
-    <tr><td class="mono ok">TCAM</td><td>Ternary CAM</td><td>Fast table for ACL lookups</td></tr>
-    <tr><td class="mono ok">SVI</td><td>Switched Virtual Interface</td><td>interface vlan X — a VLAN's gateway</td></tr>
-    <tr><td class="mono ok">MLS</td><td>Multilayer Switch</td><td>Switch that also routes</td></tr>
-    <tr><td class="mono ok">PAgP</td><td>Port Aggregation Protocol</td><td>Cisco channel negotiation (auto/desirable)</td></tr>
-    <tr><td class="mono ok">LACP</td><td>Link Aggregation Control Protocol</td><td>IEEE 802.3ad (active/passive)</td></tr>
-    <tr><td class="mono ok">UDLD</td><td>UniDirectional Link Detection</td><td>Echo test catching one-way fiber</td></tr>
-    <tr><td class="mono ok">PVLAN</td><td>Private VLAN</td><td>VLAN split into isolated/community</td></tr>
-    <tr><td class="mono ok">VACL</td><td>VLAN Access Control List</td><td>Filter inside a VLAN</td></tr>
-    <tr><td class="mono ok">SSH</td><td>Secure Shell</td><td>Encrypted remote login</td></tr>
-    <tr><td class="mono ok">VTY</td><td>Virtual Teletype</td><td>The remote login lines</td></tr>
-    <tr><td class="mono ok">RSA</td><td>Rivest–Shamir–Adleman</td><td>Key pair for SSH (2048 bits)</td></tr>
-    <tr><td class="mono ok">MD5</td><td>Message Digest 5</td><td>Hash used for VTP passwords</td></tr>
-    <tr><td class="mono ok">SLAAC</td><td>Stateless Address Autoconfiguration</td><td>Host builds its own IPv6 address</td></tr>
-    <tr><td class="mono ok">NDP</td><td>Neighbor Discovery Protocol</td><td>IPv6 find-routers-and-neighbors</td></tr>
-    <tr><td class="mono ok">DAD</td><td>Duplicate Address Detection</td><td>Checks nobody else has my address</td></tr>
-    <tr><td class="mono ok">EUI-64</td><td>Extended Unique Identifier</td><td>MAC → interface ID: split, FFFE, flip</td></tr>
-    <tr><td class="mono ok">RDNSS</td><td>Recursive DNS Server option</td><td>DNS delivered inside NDP</td></tr>
-    <tr><td class="mono ok">RIPng</td><td>RIP next generation</td><td>RIP for IPv6, UDP 521</td></tr>
-    <tr><td class="mono ok">OSPFv3</td><td>OSPF version 3</td><td>OSPF for IPv6</td></tr>
-    <tr><td class="mono ok">IOS / IOU</td><td>Internetwork OS / IOS on Unix</td><td>Switch OS / virtual image for GNS3</td></tr>
-    <tr><td class="mono ok">QoS / HA</td><td>Quality of Service / High Availability</td><td>Priority traffic / survive failures</td></tr>
-    <tr><td class="mono ok">err-disable</td><td>error-disabled</td><td>Port shut by a protection feature</td></tr>
-    <tr><td class="mono ok">DHCP</td><td>Dynamic Host Configuration Protocol</td><td>Leases IP addresses and supplies host configuration.</td></tr>
-    <tr><td class="mono ok">DORA</td><td>Discover, Offer, Request, Acknowledge</td><td>The initial DHCP lease exchange.</td></tr>
-    <tr><td class="mono ok">DNS</td><td>Domain Name System</td><td>Resolves names to addresses and other records.</td></tr>
-    <tr><td class="mono ok">UDP</td><td>User Datagram Protocol</td><td>Transport used by DHCP: server port 67, client port 68.</td></tr>
-    <tr><td class="mono ok">RA</td><td>Router Advertisement</td><td>IPv6 router message containing prefixes and configuration indicators.</td></tr>
-    <tr><td class="mono ok">WLAN</td><td>Wireless Local Area Network</td><td>A LAN using radio links, including IEEE 802.11.</td></tr>
-    <tr><td class="mono ok">AP / LAP</td><td>Access Point / Lightweight Access Point</td><td>Connects wireless stations; a LAP uses a controller in the unified model.</td></tr>
-    <tr><td class="mono ok">WLC</td><td>Wireless LAN Controller</td><td>Central AP management, policy, and client state.</td></tr>
-    <tr><td class="mono ok">CUWN</td><td>Cisco Unified Wireless Network</td><td>The controller-based architecture studied in Topic 18.</td></tr>
-    <tr><td class="mono ok">IBSS</td><td>Independent Basic Service Set</td><td>Ad hoc stations communicating without an AP.</td></tr>
-    <tr><td class="mono ok">BSS / ESS</td><td>Basic / Extended Service Set</td><td>An infrastructure AP cell / connected BSSs through a distribution system.</td></tr>
-    <tr><td class="mono ok">SSID</td><td>Service Set Identifier</td><td>Wireless network name mapped to a VLAN by configuration.</td></tr>
-    <tr><td class="mono ok">BSSID</td><td>Basic Service Set Identifier</td><td>48-bit identifier of a BSS; different from a 6-bit BSS color.</td></tr>
-    <tr><td class="mono ok">DS</td><td>Distribution System</td><td>Connects infrastructure BSSs in the wireless architecture.</td></tr>
-    <tr><td class="mono ok">RF</td><td>Radio Frequency</td><td>The radio medium used by wireless devices.</td></tr>
-    <tr><td class="mono ok">CSMA/CA</td><td>Carrier Sense Multiple Access with Collision Avoidance</td><td>Listen and use backoff to reduce collisions on shared airtime.</td></tr>
-    <tr><td class="mono ok">DCF / DIFS</td><td>Distributed Coordination Function / DCF Interframe Space</td><td>Basic contention mechanism and its interframe waiting interval.</td></tr>
-    <tr><td class="mono ok">PHY</td><td>Physical layer</td><td>Signaling rate is a theoretical rate, not application throughput.</td></tr>
-    <tr><td class="mono ok">MIMO</td><td>Multiple Input, Multiple Output</td><td>Multiple spatial streams; SU is single-user and MU is multi-user.</td></tr>
-    <tr><td class="mono ok">CAPWAP</td><td>Control and Provisioning of Wireless Access Points</td><td>Control and data tunnels between LAP and WLC.</td></tr>
-    <tr><td class="mono ok">LWAPP</td><td>Lightweight Access Point Protocol</td><td>Earlier AP/controller protocol preceding CAPWAP.</td></tr>
-    <tr><td class="mono ok">DTLS</td><td>Datagram Transport Layer Security</td><td>Protects datagram communication; optional CAPWAP data protection in the deck.</td></tr>
-    <tr><td class="mono ok">DLS</td><td>Direct Link Setup</td><td>A supported exception allowing direct wireless client communication.</td></tr>
-    <tr><td class="mono ok">EoIP</td><td>Ethernet over IP</td><td>Controller mobility tunnel in the supplied Layer 3 roaming example.</td></tr>
-    <tr><td class="mono ok">CCKM</td><td>Cisco Centralized Key Management</td><td>Cisco mechanism for fast secure roaming.</td></tr>
-    <tr><td class="mono ok">CCX</td><td>Cisco Compatible Extensions</td><td>Client compatibility extensions used by the deck&#x27;s CCKM model.</td></tr>
-    <tr><td class="mono ok">PKC / OKC</td><td>Proactive / Opportunistic Key Caching</td><td>Reuses cached key material across compatible APs during roaming.</td></tr>
-    <tr><td class="mono ok">SKC</td><td>Sticky Key Caching</td><td>Caches keys for previously visited APs; distinct from PKC/OKC.</td></tr>
-    <tr><td class="mono ok">FT</td><td>Fast BSS Transition</td><td>IEEE 802.11r mechanism for fast secure transitions.</td></tr>
-    <tr><td class="mono ok">RADIUS</td><td>Remote Authentication Dial-In User Service</td><td>Authentication service whose exchanges can contribute to roaming delay.</td></tr>
-    <tr><td class="mono ok">FHRP</td><td>First Hop Redundancy Protocol</td><td>Routers share a virtual gateway so hosts survive a router failure.</td></tr>
-    <tr><td class="mono ok">HSRP</td><td>Hot Standby Router Protocol</td><td>Cisco FHRP: one active, one standby router per group.</td></tr>
-    <tr><td class="mono ok">VRRP</td><td>Virtual Router Redundancy Protocol</td><td>Open-standard FHRP (RFC 5798): master and backups.</td></tr>
-    <tr><td class="mono ok">GLBP</td><td>Gateway Load Balancing Protocol</td><td>Cisco FHRP where several routers forward at once, per host.</td></tr>
-    <tr><td class="mono ok">VIP / vMAC</td><td>Virtual IP / virtual MAC address</td><td>The shared gateway identity the active router answers for.</td></tr>
-    <tr><td class="mono ok">GARP</td><td>Gratuitous ARP</td><td>Unrequested ARP reply that updates switch MAC tables after failover.</td></tr>
-    <tr><td class="mono ok">VSS / VSL</td><td>Virtual Switching System / Virtual Switch Link</td><td>Two chassis as one logical switch, joined by the VSL.</td></tr>
-    <tr><td class="mono ok">MEC</td><td>Multichassis EtherChannel</td><td>EtherChannel whose links end on different physical switches.</td></tr>
-    <tr><td class="mono ok">RPR / RPR+</td><td>Route Processor Redundancy / RPR Plus</td><td>Supervisor redundancy modes with partially or more fully booted standby.</td></tr>
-    <tr><td class="mono ok">SSO</td><td>Stateful Switchover</td><td>Fully synchronized standby supervisor; about one-second failover.</td></tr>
-    <tr><td class="mono ok">NSF</td><td>Nonstop Forwarding</td><td>Keeps forwarding during switchover while neighbors help rebuild routing.</td></tr>
-    <tr><td class="mono ok">RIB / FIB</td><td>Routing / Forwarding Information Base</td><td>Routing table (control plane) / CEF forwarding table (data plane).</td></tr>
-    <tr><td class="mono ok">CEF</td><td>Cisco Express Forwarding</td><td>Hardware forwarding using the FIB and adjacency table.</td></tr>
-    <tr><td class="mono ok">CoS</td><td>Class of Service</td><td>3-bit priority in the 802.1Q tag.</td></tr>
-    <tr><td class="mono ok">ToS / DS byte</td><td>Type of Service / Differentiated Services field</td><td>IPv4 byte holding IP Precedence or DSCP plus ECN.</td></tr>
-    <tr><td class="mono ok">DSCP</td><td>Differentiated Services Code Point</td><td>6-bit marking, values 0–63.</td></tr>
-    <tr><td class="mono ok">ECN</td><td>Explicit Congestion Notification</td><td>Last 2 bits of the DS byte.</td></tr>
-    <tr><td class="mono ok">PHB</td><td>Per-Hop Behavior</td><td>How each hop treats a DSCP class: Default, EF, AF, CS.</td></tr>
-    <tr><td class="mono ok">EF / AF / CS</td><td>Expedited / Assured Forwarding / Class Selector</td><td>DSCP 46 / 8x+2y / 8n.</td></tr>
-    <tr><td class="mono ok">IntServ / DiffServ</td><td>Integrated / Differentiated Services</td><td>Per-flow reservation vs class-based treatment.</td></tr>
-    <tr><td class="mono ok">CIR / PIR</td><td>Committed / Peak Information Rate</td><td>Rates a policer uses to decide conform, exceed, violate.</td></tr>
-    <tr><td class="mono ok">WRR</td><td>Weighted Round Robin</td><td>Schedules queues in proportion to their weights.</td></tr>
-    <tr><td class="mono ok">LLQ / CBWFQ</td><td>Low-Latency Queuing / Class-Based Weighted Fair Queuing</td><td>Strict priority queue added to class-based queuing.</td></tr>
-    <tr><td class="mono ok">RED / WRED</td><td>(Weighted) Random Early Detection</td><td>Random drops before a queue fills; WRED per class.</td></tr>
-    <tr><td class="mono ok">NBAR</td><td>Network-Based Application Recognition</td><td>Classifies traffic by application.</td></tr>
-    <tr><td class="mono ok">Syslog</td><td>System message log</td><td>Event messages with facility, severity, mnemonic, text.</td></tr>
-    <tr><td class="mono ok">NTP</td><td>Network Time Protocol</td><td>Synchronizes device clocks; stratum counts hops.</td></tr>
-    <tr><td class="mono ok">SNMP</td><td>Simple Network Management Protocol</td><td>Manager polls agents (UDP 161); alerts on UDP 162.</td></tr>
-    <tr><td class="mono ok">MIB / OID</td><td>Management Information Base / Object Identifier</td><td>Variable tree and the dotted ID of one variable.</td></tr>
-    <tr><td class="mono ok">ASN.1</td><td>Abstract Syntax Notation One</td><td>Notation that defines MIB objects.</td></tr>
-    <tr><td class="mono ok">SPAN / RSPAN</td><td>(Remote) Switched Port Analyzer</td><td>Mirror traffic to an analyzer locally or across switches.</td></tr>
-    <tr><td class="mono ok">CIA</td><td>Confidentiality, Integrity, Availability</td><td>The three security properties of data.</td></tr>
-    <tr><td class="mono ok">DMZ</td><td>Demilitarized Zone</td><td>Less-secured zone for servers reachable from outside.</td></tr>
-    <tr><td class="mono ok">IDS / IPS</td><td>Intrusion Detection / Prevention System</td><td>Alert on a copy vs block inline using signatures.</td></tr>
-    <tr><td class="mono ok">NGFW / NGIPS</td><td>Next-Generation Firewall / IPS</td><td>Add application visibility, malware, URL, reputation, context.</td></tr>
-    <tr><td class="mono ok">AVC</td><td>Application Visibility and Control</td><td>Inspects and controls traffic by application.</td></tr>
-    <tr><td class="mono ok">DoS / DDoS</td><td>(Distributed) Denial of Service</td><td>Attacks on availability by overwhelming a target.</td></tr>
+    <tr><th data-i18n="terms.002" style="width:96px">Short</th><th data-i18n="terms.003" style="width:250px">Long</th><th data-i18n="terms.004">Meaning</th></tr>
+    <tr><td class="mono ok">VLAN</td><td>Virtual LAN</td><td data-i18n="terms.007">One switch cut into separate broadcast domains</td></tr>
+    <tr><td class="mono ok">VTP</td><td>VLAN Trunking Protocol</td><td data-i18n="terms.010">Copies the VLAN list between switches</td></tr>
+    <tr><td class="mono ok">DTP</td><td>Dynamic Trunking Protocol</td><td data-i18n="terms.013">Negotiates whether a link becomes a trunk</td></tr>
+    <tr><td class="mono ok">ISL</td><td>Inter-Switch Link</td><td data-i18n="terms.016">Old Cisco tagging, replaced by 802.1Q</td></tr>
+    <tr><td class="mono ok">802.1Q</td><td>IEEE VLAN tagging</td><td data-i18n="terms.018">4-byte tag inside the Ethernet frame</td></tr>
+    <tr><td class="mono ok">TPID</td><td>Tag Protocol Identifier</td><td data-i18n="terms.021">Always 0x8100</td></tr>
+    <tr><td class="mono ok">TCI</td><td>Tag Control Information</td><td data-i18n="terms.024">PRI (3b) + CFI (1b) + VLAN ID (12b)</td></tr>
+    <tr><td class="mono ok">CFI / DEI</td><td>Canonical Format / Drop Eligible</td><td data-i18n="terms.027">1 bit: Ethernet vs Token Ring / drop-first</td></tr>
+    <tr><td class="mono ok">STP</td><td>Spanning Tree Protocol (802.1D)</td><td data-i18n="terms.030">Blocks ports so loops can't form</td></tr>
+    <tr><td class="mono ok">RSTP</td><td>Rapid STP (802.1w)</td><td data-i18n="terms.033">Same tree, fast handshakes</td></tr>
+    <tr><td class="mono ok">MST</td><td>Multiple Spanning Tree (802.1s)</td><td data-i18n="terms.036">VLAN groups mapped to instances</td></tr>
+    <tr><td class="mono ok">CST</td><td>Common Spanning Tree</td><td data-i18n="terms.039">A single tree for all VLANs</td></tr>
+    <tr><td class="mono ok">PVST+</td><td>Per-VLAN Spanning Tree Plus</td><td data-i18n="terms.042">Cisco: one 802.1D tree per VLAN</td></tr>
+    <tr><td class="mono ok">RPVST+</td><td>Rapid PVST+</td><td data-i18n="terms.045">Cisco: one RSTP tree per VLAN</td></tr>
+    <tr><td class="mono ok">BPDU</td><td>Bridge Protocol Data Unit</td><td data-i18n="terms.048">The STP message</td></tr>
+    <tr><td class="mono ok">TCN</td><td>Topology Change Notification</td><td data-i18n="terms.051">BPDU that reports a change</td></tr>
+    <tr><td class="mono ok">BID</td><td>Bridge ID</td><td data-i18n="terms.054">Priority + MAC = a switch's STP identity</td></tr>
+    <tr><td class="mono ok">CAM</td><td>Content-Addressable Memory</td><td data-i18n="terms.057">The MAC address table</td></tr>
+    <tr><td class="mono ok">TCAM</td><td>Ternary CAM</td><td data-i18n="terms.060">Fast table for ACL lookups</td></tr>
+    <tr><td class="mono ok">SVI</td><td>Switched Virtual Interface</td><td data-i18n="terms.063">interface vlan X — a VLAN's gateway</td></tr>
+    <tr><td class="mono ok">MLS</td><td>Multilayer Switch</td><td data-i18n="terms.066">Switch that also routes</td></tr>
+    <tr><td class="mono ok">PAgP</td><td>Port Aggregation Protocol</td><td data-i18n="terms.069">Cisco channel negotiation (auto/desirable)</td></tr>
+    <tr><td class="mono ok">LACP</td><td>Link Aggregation Control Protocol</td><td data-i18n="terms.072">IEEE 802.3ad (active/passive)</td></tr>
+    <tr><td class="mono ok">UDLD</td><td>UniDirectional Link Detection</td><td data-i18n="terms.075">Echo test catching one-way fiber</td></tr>
+    <tr><td class="mono ok">PVLAN</td><td>Private VLAN</td><td data-i18n="terms.078">VLAN split into isolated/community</td></tr>
+    <tr><td class="mono ok">VACL</td><td>VLAN Access Control List</td><td data-i18n="terms.081">Filter inside a VLAN</td></tr>
+    <tr><td class="mono ok">SSH</td><td>Secure Shell</td><td data-i18n="terms.084">Encrypted remote login</td></tr>
+    <tr><td class="mono ok">VTY</td><td>Virtual Teletype</td><td data-i18n="terms.087">The remote login lines</td></tr>
+    <tr><td class="mono ok">RSA</td><td>Rivest–Shamir–Adleman</td><td data-i18n="terms.090">Key pair for SSH (2048 bits)</td></tr>
+    <tr><td class="mono ok">MD5</td><td>Message Digest 5</td><td data-i18n="terms.093">Hash used for VTP passwords</td></tr>
+    <tr><td class="mono ok">SLAAC</td><td>Stateless Address Autoconfiguration</td><td data-i18n="terms.096">Host builds its own IPv6 address</td></tr>
+    <tr><td class="mono ok">NDP</td><td>Neighbor Discovery Protocol</td><td data-i18n="terms.099">IPv6 find-routers-and-neighbors</td></tr>
+    <tr><td class="mono ok">DAD</td><td>Duplicate Address Detection</td><td data-i18n="terms.102">Checks nobody else has my address</td></tr>
+    <tr><td class="mono ok">EUI-64</td><td>Extended Unique Identifier</td><td data-i18n="terms.105">MAC → interface ID: split, FFFE, flip</td></tr>
+    <tr><td class="mono ok">RDNSS</td><td>Recursive DNS Server option</td><td data-i18n="terms.108">DNS delivered inside NDP</td></tr>
+    <tr><td class="mono ok">RIPng</td><td>RIP next generation</td><td data-i18n="terms.111">RIP for IPv6, UDP 521</td></tr>
+    <tr><td class="mono ok">OSPFv3</td><td>OSPF version 3</td><td data-i18n="terms.114">OSPF for IPv6</td></tr>
+    <tr><td class="mono ok">IOS / IOU</td><td>Internetwork OS / IOS on Unix</td><td data-i18n="terms.117">Switch OS / virtual image for GNS3</td></tr>
+    <tr><td class="mono ok">QoS / HA</td><td>Quality of Service / High Availability</td><td data-i18n="terms.120">Priority traffic / survive failures</td></tr>
+    <tr><td class="mono ok">err-disable</td><td>error-disabled</td><td data-i18n="terms.123">Port shut by a protection feature</td></tr>
+    <tr><td class="mono ok">DHCP</td><td>Dynamic Host Configuration Protocol</td><td data-i18n="terms.126">Leases IP addresses and supplies host configuration.</td></tr>
+    <tr><td class="mono ok">DORA</td><td>Discover, Offer, Request, Acknowledge</td><td data-i18n="terms.129">The initial DHCP lease exchange.</td></tr>
+    <tr><td class="mono ok">DNS</td><td>Domain Name System</td><td data-i18n="terms.132">Resolves names to addresses and other records.</td></tr>
+    <tr><td class="mono ok">UDP</td><td>User Datagram Protocol</td><td data-i18n="terms.135">Transport used by DHCP: server port 67, client port 68.</td></tr>
+    <tr><td class="mono ok">RA</td><td>Router Advertisement</td><td data-i18n="terms.138">IPv6 router message containing prefixes and configuration indicators.</td></tr>
+    <tr><td class="mono ok">WLAN</td><td>Wireless Local Area Network</td><td data-i18n="terms.141">A LAN using radio links, including IEEE 802.11.</td></tr>
+    <tr><td class="mono ok">AP / LAP</td><td>Access Point / Lightweight Access Point</td><td data-i18n="terms.144">Connects wireless stations; a LAP uses a controller in the unified model.</td></tr>
+    <tr><td class="mono ok">WLC</td><td>Wireless LAN Controller</td><td data-i18n="terms.147">Central AP management, policy, and client state.</td></tr>
+    <tr><td class="mono ok">CUWN</td><td>Cisco Unified Wireless Network</td><td data-i18n="terms.150">The controller-based architecture studied in Topic 18.</td></tr>
+    <tr><td class="mono ok">IBSS</td><td>Independent Basic Service Set</td><td data-i18n="terms.153">Ad hoc stations communicating without an AP.</td></tr>
+    <tr><td class="mono ok">BSS / ESS</td><td>Basic / Extended Service Set</td><td data-i18n="terms.156">An infrastructure AP cell / connected BSSs through a distribution system.</td></tr>
+    <tr><td class="mono ok">SSID</td><td>Service Set Identifier</td><td data-i18n="terms.159">Wireless network name mapped to a VLAN by configuration.</td></tr>
+    <tr><td class="mono ok">BSSID</td><td>Basic Service Set Identifier</td><td data-i18n="terms.162">48-bit identifier of a BSS; different from a 6-bit BSS color.</td></tr>
+    <tr><td class="mono ok">DS</td><td>Distribution System</td><td data-i18n="terms.165">Connects infrastructure BSSs in the wireless architecture.</td></tr>
+    <tr><td class="mono ok">RF</td><td>Radio Frequency</td><td data-i18n="terms.168">The radio medium used by wireless devices.</td></tr>
+    <tr><td class="mono ok">CSMA/CA</td><td>Carrier Sense Multiple Access with Collision Avoidance</td><td data-i18n="terms.171">Listen and use backoff to reduce collisions on shared airtime.</td></tr>
+    <tr><td class="mono ok">DCF / DIFS</td><td>Distributed Coordination Function / DCF Interframe Space</td><td data-i18n="terms.174">Basic contention mechanism and its interframe waiting interval.</td></tr>
+    <tr><td class="mono ok">PHY</td><td>Physical layer</td><td data-i18n="terms.177">Signaling rate is a theoretical rate, not application throughput.</td></tr>
+    <tr><td class="mono ok">MIMO</td><td>Multiple Input, Multiple Output</td><td data-i18n="terms.180">Multiple spatial streams; SU is single-user and MU is multi-user.</td></tr>
+    <tr><td class="mono ok">CAPWAP</td><td>Control and Provisioning of Wireless Access Points</td><td data-i18n="terms.183">Control and data tunnels between LAP and WLC.</td></tr>
+    <tr><td class="mono ok">LWAPP</td><td>Lightweight Access Point Protocol</td><td data-i18n="terms.186">Earlier AP/controller protocol preceding CAPWAP.</td></tr>
+    <tr><td class="mono ok">DTLS</td><td>Datagram Transport Layer Security</td><td data-i18n="terms.189">Protects datagram communication; optional CAPWAP data protection in the deck.</td></tr>
+    <tr><td class="mono ok">DLS</td><td>Direct Link Setup</td><td data-i18n="terms.192">A supported exception allowing direct wireless client communication.</td></tr>
+    <tr><td class="mono ok">EoIP</td><td>Ethernet over IP</td><td data-i18n="terms.195">Controller mobility tunnel in the supplied Layer 3 roaming example.</td></tr>
+    <tr><td class="mono ok">CCKM</td><td>Cisco Centralized Key Management</td><td data-i18n="terms.198">Cisco mechanism for fast secure roaming.</td></tr>
+    <tr><td class="mono ok">CCX</td><td>Cisco Compatible Extensions</td><td data-i18n="terms.201">Client compatibility extensions used by the deck&#x27;s CCKM model.</td></tr>
+    <tr><td class="mono ok">PKC / OKC</td><td>Proactive / Opportunistic Key Caching</td><td data-i18n="terms.204">Reuses cached key material across compatible APs during roaming.</td></tr>
+    <tr><td class="mono ok">SKC</td><td>Sticky Key Caching</td><td data-i18n="terms.207">Caches keys for previously visited APs; distinct from PKC/OKC.</td></tr>
+    <tr><td class="mono ok">FT</td><td>Fast BSS Transition</td><td data-i18n="terms.210">IEEE 802.11r mechanism for fast secure transitions.</td></tr>
+    <tr><td class="mono ok">RADIUS</td><td>Remote Authentication Dial-In User Service</td><td data-i18n="terms.213">Authentication service whose exchanges can contribute to roaming delay.</td></tr>
+    <tr><td class="mono ok">FHRP</td><td>First Hop Redundancy Protocol</td><td data-i18n="terms.216">Routers share a virtual gateway so hosts survive a router failure.</td></tr>
+    <tr><td class="mono ok">HSRP</td><td>Hot Standby Router Protocol</td><td data-i18n="terms.219">Cisco FHRP: one active, one standby router per group.</td></tr>
+    <tr><td class="mono ok">VRRP</td><td>Virtual Router Redundancy Protocol</td><td data-i18n="terms.222">Open-standard FHRP (RFC 5798): master and backups.</td></tr>
+    <tr><td class="mono ok">GLBP</td><td>Gateway Load Balancing Protocol</td><td data-i18n="terms.225">Cisco FHRP where several routers forward at once, per host.</td></tr>
+    <tr><td class="mono ok">VIP / vMAC</td><td>Virtual IP / virtual MAC address</td><td data-i18n="terms.228">The shared gateway identity the active router answers for.</td></tr>
+    <tr><td class="mono ok">GARP</td><td>Gratuitous ARP</td><td data-i18n="terms.231">Unrequested ARP reply that updates switch MAC tables after failover.</td></tr>
+    <tr><td class="mono ok">VSS / VSL</td><td>Virtual Switching System / Virtual Switch Link</td><td data-i18n="terms.234">Two chassis as one logical switch, joined by the VSL.</td></tr>
+    <tr><td class="mono ok">MEC</td><td>Multichassis EtherChannel</td><td data-i18n="terms.237">EtherChannel whose links end on different physical switches.</td></tr>
+    <tr><td class="mono ok">RPR / RPR+</td><td>Route Processor Redundancy / RPR Plus</td><td data-i18n="terms.240">Supervisor redundancy modes with partially or more fully booted standby.</td></tr>
+    <tr><td class="mono ok">SSO</td><td>Stateful Switchover</td><td data-i18n="terms.243">Fully synchronized standby supervisor; about one-second failover.</td></tr>
+    <tr><td class="mono ok">NSF</td><td>Nonstop Forwarding</td><td data-i18n="terms.246">Keeps forwarding during switchover while neighbors help rebuild routing.</td></tr>
+    <tr><td class="mono ok">RIB / FIB</td><td>Routing / Forwarding Information Base</td><td data-i18n="terms.249">Routing table (control plane) / CEF forwarding table (data plane).</td></tr>
+    <tr><td class="mono ok">CEF</td><td>Cisco Express Forwarding</td><td data-i18n="terms.252">Hardware forwarding using the FIB and adjacency table.</td></tr>
+    <tr><td class="mono ok">CoS</td><td>Class of Service</td><td data-i18n="terms.255">3-bit priority in the 802.1Q tag.</td></tr>
+    <tr><td class="mono ok">ToS / DS byte</td><td>Type of Service / Differentiated Services field</td><td data-i18n="terms.258">IPv4 byte holding IP Precedence or DSCP plus ECN.</td></tr>
+    <tr><td class="mono ok">DSCP</td><td>Differentiated Services Code Point</td><td data-i18n="terms.261">6-bit marking, values 0–63.</td></tr>
+    <tr><td class="mono ok">ECN</td><td>Explicit Congestion Notification</td><td data-i18n="terms.264">Last 2 bits of the DS byte.</td></tr>
+    <tr><td class="mono ok">PHB</td><td>Per-Hop Behavior</td><td data-i18n="terms.267">How each hop treats a DSCP class: Default, EF, AF, CS.</td></tr>
+    <tr><td class="mono ok">EF / AF / CS</td><td>Expedited / Assured Forwarding / Class Selector</td><td data-i18n="terms.270">DSCP 46 / 8x+2y / 8n.</td></tr>
+    <tr><td class="mono ok">IntServ / DiffServ</td><td>Integrated / Differentiated Services</td><td data-i18n="terms.273">Per-flow reservation vs class-based treatment.</td></tr>
+    <tr><td class="mono ok">CIR / PIR</td><td>Committed / Peak Information Rate</td><td data-i18n="terms.276">Rates a policer uses to decide conform, exceed, violate.</td></tr>
+    <tr><td class="mono ok">WRR</td><td>Weighted Round Robin</td><td data-i18n="terms.279">Schedules queues in proportion to their weights.</td></tr>
+    <tr><td class="mono ok">LLQ / CBWFQ</td><td>Low-Latency Queuing / Class-Based Weighted Fair Queuing</td><td data-i18n="terms.282">Strict priority queue added to class-based queuing.</td></tr>
+    <tr><td class="mono ok">RED / WRED</td><td>(Weighted) Random Early Detection</td><td data-i18n="terms.285">Random drops before a queue fills; WRED per class.</td></tr>
+    <tr><td class="mono ok">NBAR</td><td>Network-Based Application Recognition</td><td data-i18n="terms.288">Classifies traffic by application.</td></tr>
+    <tr><td class="mono ok">Syslog</td><td>System message log</td><td data-i18n="terms.291">Event messages with facility, severity, mnemonic, text.</td></tr>
+    <tr><td class="mono ok">NTP</td><td>Network Time Protocol</td><td data-i18n="terms.294">Synchronizes device clocks; stratum counts hops.</td></tr>
+    <tr><td class="mono ok">SNMP</td><td>Simple Network Management Protocol</td><td data-i18n="terms.297">Manager polls agents (UDP 161); alerts on UDP 162.</td></tr>
+    <tr><td class="mono ok">MIB / OID</td><td>Management Information Base / Object Identifier</td><td data-i18n="terms.300">Variable tree and the dotted ID of one variable.</td></tr>
+    <tr><td class="mono ok">ASN.1</td><td>Abstract Syntax Notation One</td><td data-i18n="terms.303">Notation that defines MIB objects.</td></tr>
+    <tr><td class="mono ok">SPAN / RSPAN</td><td>(Remote) Switched Port Analyzer</td><td data-i18n="terms.306">Mirror traffic to an analyzer locally or across switches.</td></tr>
+    <tr><td class="mono ok">CIA</td><td>Confidentiality, Integrity, Availability</td><td data-i18n="terms.309">The three security properties of data.</td></tr>
+    <tr><td class="mono ok">DMZ</td><td>Demilitarized Zone</td><td data-i18n="terms.312">Less-secured zone for servers reachable from outside.</td></tr>
+    <tr><td class="mono ok">IDS / IPS</td><td>Intrusion Detection / Prevention System</td><td data-i18n="terms.315">Alert on a copy vs block inline using signatures.</td></tr>
+    <tr><td class="mono ok">NGFW / NGIPS</td><td>Next-Generation Firewall / IPS</td><td data-i18n="terms.318">Add application visibility, malware, URL, reputation, context.</td></tr>
+    <tr><td class="mono ok">AVC</td><td>Application Visibility and Control</td><td data-i18n="terms.321">Inspects and controls traffic by application.</td></tr>
+    <tr><td class="mono ok">DoS / DDoS</td><td>(Distributed) Denial of Service</td><td data-i18n="terms.324">Attacks on availability by overwhelming a target.</td></tr>
   </table></div></div>
 </div></section>
 
@@ -7847,7 +7847,7 @@ function boom(){
     if(!document.getElementById("myFont")){var l=document.createElement("link");l.id="myFont";l.rel="stylesheet";l.href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;600;700&display=swap";document.head.appendChild(l)}
     if(window.ND_MY){cb();return}
     if(loading)return;loading=true;
-    var s=document.createElement("script");s.src="i18n/my.js?v=20261127-2";
+    var s=document.createElement("script");s.src="i18n/my.js?v=20261127-3";
     s.onload=function(){loading=false;cb()};
     s.onerror=function(){loading=false;LANG="en";store.set("lang","en");cb()};
     document.head.appendChild(s);

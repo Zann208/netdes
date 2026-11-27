@@ -1,0 +1,112 @@
+# Terms glossary: meaning column only (acronyms and expansions stay English)
+terms.001	အတိုကောက်များ
+terms.002	အတို
+terms.003	အပြည့်
+terms.004	အဓိပ္ပာယ်
+terms.007	Switch တစ်ခုကို broadcast domain သီးခြားတွေ ခွဲထား
+terms.010	VLAN စာရင်းကို switch တွေကြား ကူးပေး
+terms.013	Link က trunk ဖြစ်မဖြစ် negotiate လုပ်
+terms.016	Cisco tagging ဟောင်း, 802.1Q က အစားထိုး
+terms.018	Ethernet frame ထဲက 4-byte tag
+terms.021	အမြဲ 0x8100
+terms.024	PRI (3b) + CFI (1b) + VLAN ID (12b)
+terms.027	1 bit: Ethernet vs Token Ring / အရင် drop
+terms.030	Loop မဖြစ်အောင် port တွေကို block
+terms.033	Tree တူ, handshake မြန်
+terms.036	VLAN အုပ်စုတွေကို instance တွေနဲ့ map
+terms.039	VLAN အားလုံးအတွက် tree တစ်ခုတည်း
+terms.042	Cisco: VLAN တစ်ခုလျှင် 802.1D tree တစ်ခု
+terms.045	Cisco: VLAN တစ်ခုလျှင် RSTP tree တစ်ခု
+terms.048	STP message
+terms.051	ပြောင်းလဲမှုကို အစီရင်ခံတဲ့ BPDU
+terms.054	Priority + MAC = switch ရဲ့ STP identity
+terms.057	MAC address table
+terms.060	ACL lookup အတွက် မြန်တဲ့ table
+terms.063	interface vlan X — VLAN ရဲ့ gateway
+terms.066	Route လည်း လုပ်တဲ့ switch
+terms.069	Cisco channel negotiation (auto/desirable)
+terms.072	IEEE 802.3ad (active/passive)
+terms.075	တစ်ဖက်သတ် fiber ကို ဖမ်းတဲ့ echo test
+terms.078	VLAN ကို isolated/community ခွဲ
+terms.081	VLAN အတွင်း filter
+terms.084	Encrypt လုပ်ထားတဲ့ remote login
+terms.087	Remote login line များ
+terms.090	SSH အတွက် key pair (2048 bit)
+terms.093	VTP password အတွက် သုံးတဲ့ hash
+terms.096	Host က ကိုယ်ပိုင် IPv6 address ကို တည်ဆောက်
+terms.099	IPv6 က router နဲ့ neighbor ရှာ
+terms.102	ငါ့ address ကို တခြားသူမှာ မရှိကြောင်း စစ်
+terms.105	MAC → interface ID: ခွဲ, FFFE, flip
+terms.108	NDP ထဲ သယ်ပို့တဲ့ DNS
+terms.111	IPv6 အတွက် RIP, UDP 521
+terms.114	IPv6 အတွက် OSPF
+terms.117	Switch OS / GNS3 အတွက် virtual image
+terms.120	Priority traffic / ပျက်ကွက်မှုကို ခံနိုင်
+terms.123	ကာကွယ်ရေး feature က ပိတ်လိုက်တဲ့ port
+terms.126	IP address ငှားပေးပြီး host configuration ပေး။
+terms.129	ကနဦး DHCP lease ဖလှယ်မှု။
+terms.132	နာမည်တွေကို address နဲ့ တခြား record တွေအဖြစ် resolve။
+terms.135	DHCP သုံးတဲ့ transport: server port 67, client port 68။
+terms.138	Prefix နဲ့ configuration indicator ပါတဲ့ IPv6 router message။
+terms.141	IEEE 802.11 အပါအဝင် radio link သုံးတဲ့ LAN။
+terms.144	Wireless station တွေကို ချိတ်; unified model မှာ LAP က controller သုံး။
+terms.147	ဗဟို AP management, policy နဲ့ client state။
+terms.150	Topic 18 မှာ လေ့လာတဲ့ controller-based architecture။
+terms.153	AP မပါဘဲ ဆက်သွယ်တဲ့ ad hoc station များ။
+terms.156	Infrastructure AP cell / distribution system ကနေ ချိတ်ထားတဲ့ BSS များ။
+terms.159	Configuration နဲ့ VLAN ကို map လုပ်ထားတဲ့ wireless network နာမည်။
+terms.162	BSS ရဲ့ 48-bit identifier; 6-bit BSS color နဲ့ မတူ။
+terms.165	Wireless architecture ထဲမှာ infrastructure BSS တွေကို ချိတ်။
+terms.168	Wireless device တွေ သုံးတဲ့ radio medium။
+terms.171	Shared airtime ပေါ် collision လျှော့ဖို့ နားထောင်ပြီး backoff သုံး။
+terms.174	အခြေခံ contention mechanism နဲ့ သူ့ interframe စောင့်ချိန်။
+terms.177	Signaling rate က application throughput မဟုတ်ဘဲ သီအိုရီ rate။
+terms.180	Spatial stream အများ; SU က single-user, MU က multi-user။
+terms.183	LAP နဲ့ WLC ကြား control နဲ့ data tunnel။
+terms.186	CAPWAP မတိုင်ခင်က AP/controller protocol။
+terms.189	Datagram ဆက်သွယ်မှုကို ကာကွယ်; deck ထဲမှာ optional CAPWAP data protection။
+terms.192	Wireless client တိုက်ရိုက် ဆက်သွယ်ခွင့်ပြုတဲ့ ထောက်ပံ့ထားသော ခြွင်းချက်။
+terms.195	ပေးထားတဲ့ Layer 3 roaming ဥပမာထဲက controller mobility tunnel။
+terms.198	မြန်ပြီး လုံခြုံတဲ့ roaming အတွက် Cisco mechanism။
+terms.201	Deck ရဲ့ CCKM model သုံးတဲ့ client compatibility extension။
+terms.204	Roaming အတွင်း ကိုက်ညီတဲ့ AP တွေကြား cache key material ကို ပြန်သုံး။
+terms.207	အရင်ရောက်ဖူးတဲ့ AP တွေအတွက် key ကို cache; PKC/OKC နဲ့ မတူ။
+terms.210	မြန်ပြီး လုံခြုံတဲ့ ကူးပြောင်းမှုအတွက် IEEE 802.11r mechanism။
+terms.213	ဖလှယ်မှုတွေက roaming delay ကို ပါဝင်စေနိုင်တဲ့ authentication service။
+terms.216	Router တစ်ခုပျက်ရင် host တွေ ဆက်ရှင်အောင် router တွေ virtual gateway ကို မျှသုံး။
+terms.219	Cisco FHRP: group တစ်ခုလျှင် active router တစ်ခု, standby တစ်ခု။
+terms.222	Open-standard FHRP (RFC 5798): master နဲ့ backup များ။
+terms.225	Router အများ တပြိုင်နက် forward လုပ်တဲ့ Cisco FHRP, host အလိုက်။
+terms.228	Active router က ကိုယ်စားဖြေတဲ့ မျှသုံး gateway identity။
+terms.231	Failover ပြီးနောက် switch MAC table တွေကို update လုပ်တဲ့ မတောင်းဘဲ ပို့တဲ့ ARP reply။
+terms.234	VSL နဲ့ ချိတ်ထားတဲ့ chassis နှစ်ခုကို logical switch တစ်ခုအဖြစ်။
+terms.237	Link တွေ physical switch မတူမှာ အဆုံးသတ်တဲ့ EtherChannel။
+terms.240	Standby ကို တစ်စိတ်တစ်ပိုင်း ဒါမှမဟုတ် ပိုအပြည့် boot ထားတဲ့ supervisor redundancy mode များ။
+terms.243	အပြည့် synchronize လုပ်ထားတဲ့ standby supervisor; failover တစ်စက္ကန့်လောက်။
+terms.246	Neighbor တွေ routing ပြန်ဆောက်ဖို့ ကူညီနေစဉ် switchover အတွင်း ဆက် forward။
+terms.249	Routing table (control plane) / CEF forwarding table (data plane)။
+terms.252	FIB နဲ့ adjacency table သုံးတဲ့ hardware forwarding။
+terms.255	802.1Q tag ထဲက 3-bit priority။
+terms.258	IP Precedence ဒါမှမဟုတ် DSCP နဲ့ ECN ကိုင်တဲ့ IPv4 byte။
+terms.261	6-bit marking, တန်ဖိုး 0–63။
+terms.264	DS byte ရဲ့ နောက်ဆုံး 2 bit။
+terms.267	Hop တိုင်းက DSCP class ကို ဘယ်လို ဆက်ဆံလဲ: Default, EF, AF, CS။
+terms.270	DSCP 46 / 8x+2y / 8n။
+terms.273	Flow အလိုက် reservation vs class အလိုက် ဆက်ဆံမှု။
+terms.276	Policer က conform, exceed, violate ဆုံးဖြတ်ဖို့ သုံးတဲ့ rate များ။
+terms.279	Queue တွေကို weight အချိုးကျ schedule လုပ်။
+terms.282	Class-based queuing ထဲ ထည့်ထားတဲ့ strict priority queue။
+terms.285	Queue မပြည့်ခင် random drop; class အလိုက် WRED။
+terms.288	Traffic ကို application အလိုက် classify။
+terms.291	Facility, severity, mnemonic, text ပါတဲ့ event message များ။
+terms.294	Device clock တွေကို synchronize; stratum က hop ကို ရေတွက်။
+terms.297	Manager က agent တွေကို poll (UDP 161); UDP 162 ပေါ် alert။
+terms.300	Variable tree နဲ့ variable တစ်ခုရဲ့ dotted ID။
+terms.303	MIB object တွေကို သတ်မှတ်တဲ့ notation။
+terms.306	Traffic ကို local ဒါမှမဟုတ် switch တွေကို ဖြတ်ပြီး analyzer ဆီ mirror။
+terms.309	Data ရဲ့ security ဂုဏ်သတ္တိ သုံးခု။
+terms.312	အပြင်ကနေ ရောက်နိုင်တဲ့ server တွေအတွက် လုံခြုံရေး လျော့ထားတဲ့ zone။
+terms.315	Copy ပေါ်မှာ alert vs signature သုံးပြီး inline block။
+terms.318	Application visibility, malware, URL, reputation, context ထည့်။
+terms.321	Traffic ကို application အလိုက် စစ်ပြီး ထိန်း။
+terms.324	Target ကို လွှမ်းမိုးပြီး availability ကို တိုက်တဲ့ attack။
