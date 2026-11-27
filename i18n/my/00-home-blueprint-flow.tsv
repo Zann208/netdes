@@ -1,0 +1,187 @@
+# Home, Blueprint, Flow
+home.001	Network Design နဲ့ Management
+home.002	ခေါင်းစဉ်များ
+home.003	Lab များ
+home.004	Card များ
+home.005	လေ့ကျင့်မေးခွန်း
+home.006	ဖိုင်နယ်စာမေးပွဲ · 20 October, 15:30–18:30
+home.007	စာဖြေ: theory, device configuration နဲ့ system analysis အပေါ် multiple choice နဲ့ ရေးဖြေ။ Closed book, A4 စာရွက် တစ်ရွက် (နှစ်ဖက်); midterm စာရွက်ကို စာမေးပွဲအတွင်း ပြန်ပေးတယ်။ Scope က DHCP ကနေ slide အဆုံးအထိ။
+home.008	Campus project: EB1-EB2 network design
+home.009	သင်ခန်းစာ ခေါင်းစဉ်တွေကို တကယ့် အဆောက်အဦ နှစ်လုံး campus မှာ အသုံးချထားတာ: user 722, VLAN 14, LACP, Rapid-PVST+, HSRP, DHCP နဲ့ Wi-Fi 6 AP 57, ဒီဇိုင်းကနေ ဆောက်ထားတဲ့ Packet Tracer lab နဲ့။
+home.010	လေ့လာစရာ အသစ်
+home.011	First Hop Redundancy
+home.012	HSRP virtual gateway နဲ့ failover။
+home.013	High Availability
+home.014	Logical switch, StackWise, VSS, RPR/RPR+/SSO နဲ့ NSF။
+home.015	Quality of Service
+home.016	DSCP, shaping နဲ့ policing, queuing။
+home.017	Monitoring
+home.018	Syslog level, NTP stratum, SNMP version, SPAN နဲ့ RSPAN။
+home.019	Basic Security
+home.020	CIA, firewall နဲ့ zone, DMZ, IPS, NGFW နဲ့ NGIPS။
+home.021	ခေါင်းစဉ် 16–18 က DHCP နဲ့ relay, enterprise campus design နဲ့ WLAN ပေါင်းစပ်ခြင်းကို ဖော်ပြတယ်။
+home.022	သင်ခန်းစာ အကျဉ်း
+home.023	အသင့်ဖြစ်မှု
+home.024	Network ကို address ချ (<b>IPv6</b>) → switch ကို စတင် (<b>port, SSH, security</b>) → ခွဲ (<b>VLAN, trunk, VTP</b>) → ကျယ်အောင်လုပ် (<b>EtherChannel</b>) → route လုပ် (<b>L3 switch</b>) → ခွဲထား (<b>Private VLAN</b>) → loop တွေကို ရပ် (<b>STP → RSTP → MST</b>)။
+home.025	ခေါင်းစဉ်များ
+home.026	Lab များ
+home.027	7 ရက် အစီအစဉ်
+home.028	ရက်
+home.029	လေ့လာရန်
+home.030	ပစ်မှတ်
+home.031	ခေါင်းစဉ် 01–03 · LAB 01
+home.032	EUI-64 ကို လက်နဲ့တွက်။ SSH ကို အလွတ်ရ။
+home.033	ခေါင်းစဉ် 04–05 · LAB 02–03
+home.034	VLAN tag နဲ့ VTP အပြုအမူ။
+home.035	ခေါင်းစဉ် 06–09 · LAB 04–06
+home.036	LACP, inter-VLAN routing, PVLAN။
+home.037	ခေါင်းစဉ် 10 · LAB 07–08
+home.038	Root ရွေးပြီး port တိုင်းကို စစ်။
+home.039	ခေါင်းစဉ် 11–12 · LAB 09–10
+home.040	Priority, topology change, PortFast။
+home.041	ခေါင်းစဉ် 13–15 · LAB 11–12
+home.042	RSTP state နဲ့ MST region။
+home.043	LAB 13 · Cheatsheet · drill များ
+home.044	DHCP pool, exclusion, ဖိုင်နယ် ပြန်လှန်။
+blueprint.001	ခြုံငုံပုံ
+blueprint.002	အဓိက switching အယူအဆများ
+blueprint.003	<span class="dot" style="background:#22d3ee"></span>VLAN 10
+blueprint.004	<span class="dot" style="background:#34d399"></span>VLAN 20 · EtherChannel
+blueprint.005	<span class="dot" style="background:#a78bfa"></span>private VLAN
+blueprint.006	<span class="dot" style="background:#f87171"></span>STP က block လုပ်ထား
+blueprint.007	ခေါင်းစဉ်တွေ ဘာကြောင့် ဒီအစဉ်နဲ့ လာလဲ
+blueprint.008	ဒီ မှီခိုမှု ကွင်းဆက်က switching system ကို အခြေခံသဘောတရားကနေ ပြန်တည်ဆောက်နိုင်စေတယ်။
+blueprint.009	ဘာကို အရင်သိရမလဲ
+blueprint.010	အဆင့်
+blueprint.011	ခေါင်းစဉ်များ
+blueprint.012	ဒါမပါရင် နောက်အဆင့်ကို နားမလည်နိုင်
+blueprint.013	0 · အခြေခံ
+blueprint.014	Layer, addressing နဲ့ switch က MAC ကို ဘယ်လိုသင်လဲ
+blueprint.015	1 · Segmentation
+blueprint.016	VLAN, link တွေကို ဘယ်လိုဖြတ်လဲ, တစ်ခုအတွင်း ဘယ်လိုခွဲထားလဲ
+blueprint.017	2 · Segment တွေကြား သွားခြင်း
+blueprint.018	VLAN (အဆင့် 1) နဲ့ subnetting (အဆင့် 0) လို
+blueprint.019	3 · Redundancy
+blueprint.020	Trunking (အဆင့် 1) လို; redundant L2 link ရှိမှ loop ဖြစ်တယ်
+blueprint.021	4 · STP ကို ထိန်းချုပ်ခြင်း
+blueprint.022	STP algorithm (အဆင့် 3) လို
+blueprint.023	5 · ပိုကောင်းတဲ့ STP
+blueprint.024	အထက်က အားလုံးလို — RSTP နဲ့ MST က အယူအဆသစ် မဟုတ်ဘဲ ပြုပြင်ထားတာ
+blueprint.025	Engineer ရဲ့ index
+blueprint.026	လိုအပ်ချက်
+blueprint.027	Tool
+blueprint.028	ခေါင်းစဉ်
+blueprint.029	Switch တစ်ခုကို network သီးခြားတွေ ခွဲ
+blueprint.030	VLAN
+blueprint.031	Cable တစ်ချောင်းပေါ် VLAN အများ သယ်
+blueprint.032	802.1Q trunk
+blueprint.033	Switch 50 မှာ VLAN တူတူ ထပ်မရိုက်ရအောင်
+blueprint.034	VTP
+blueprint.035	VLAN နှစ်ခု ချင်း ပြောခွင့်ပေး
+blueprint.036	Router-on-a-stick ဒါမှမဟုတ် SVI
+blueprint.037	VLAN တစ်ခုအတွင်း host တွေကို ခွဲထား
+blueprint.038	Private VLAN
+blueprint.039	Hardware အသစ်မလိုဘဲ bandwidth ပိုရ
+blueprint.040	EtherChannel
+blueprint.041	Loop မဖြစ်ဘဲ link ပျက်တာကို ခံနိုင်
+blueprint.042	STP
+blueprint.043	ဘယ် switch ကို root လုပ်မလဲ ရွေး
+blueprint.044	priority / root primary
+blueprint.045	PC reboot က 30 စက္ကန့် မကုန်စေရ
+blueprint.046	PortFast
+blueprint.047	User တွေ ကိုယ်ပိုင် switch ထိုးတာကို တား
+blueprint.048	BPDU Guard
+blueprint.049	အပြင်လူ root ကို မခိုးနိုင်အောင်
+blueprint.050	Root Guard
+blueprint.051	တိတ်သွားတဲ့ link ကို ခံနိုင်
+blueprint.052	Loop Guard + UDLD
+blueprint.053	20 စက္ကန့် Max Age စောင့်ချိန် ကျော်
+blueprint.054	BackboneFast (RLQ)
+blueprint.055	တစ်စက္ကန့်အောက် converge
+blueprint.056	RSTP / Rapid PVST+
+blueprint.057	Tree 1000 မလိုဘဲ VLAN 1000 run
+blueprint.058	MST
+blueprint.059	Port ကို သိတဲ့ device တွေနဲ့ပဲ ချည်ထား
+blueprint.060	Port security
+blueprint.061	Switch ကို ဘေးကင်းစွာ စီမံ
+blueprint.062	SSH + SVI
+blueprint.063	Lab အကျုံးဝင်မှု
+blueprint.064	အစဉ်က Spanning Tree ကို ရှုထောင့် လေးခုကနေ တမင် ပြန်လာတယ်: လက်နဲ့တွက်, စစ်ဆေး, configure, topology ပြောင်းလဲမှု။
+blueprint.065	<b>ထပ်ခါထပ်ခါကို အသုံးချပါ</b>LAB 07, LAB 08, LAB 09 နဲ့ LAB 10 က topology တစ်ခုတည်း မျှသုံးတယ်။ စာရွက်ပေါ်မှာ အရင်ဖြေ, IOS မှာ အတည်ပြု, priority ပြောင်း, ပြီးရင် convergence ကို ကြည့်။
+blueprint.066	System ကို ချည်ထားတဲ့ ဝါကျ ငါးကြောင်း
+blueprint.067	Switch က မသိတာကို flood လုပ်တယ် — ဒါကြောင့် <b>loop တွေ သေစေတယ်</b>, VLAN တွေက risk ကို လျှော့တယ်။
+blueprint.068	VLAN က broadcast domain, broadcast domain က subnet — ဒါကြောင့် <b>VLAN ဖြတ်ကူးတာ အမြဲ layer 3 လုပ်ရပ်</b>။
+blueprint.069	Redundant link တွေက မဖြစ်မနေလိုပြီး အန္တရာယ်ရှိတယ်, ဒါကြောင့် လမ်းကြောင်း တစ်ခုတိတိ ထားဖို့ <b>STP က အနည်းဆုံးကိုပဲ block လုပ်တယ်</b>။
+blueprint.070	STP မှာ <b>အနိမ့်ဆုံးက အမြဲနိုင်</b>: priority, ပြီးရင် MAC, ပြီးရင် cost, ပြီးရင် sender BID, ပြီးရင် sender port။
+blueprint.071	Convergence feature တိုင်းက စောင့်ချိန် တစ်ခုစီကို ဖယ်ဖို့ ရှိတယ် — <b>PortFast, UplinkFast, BackboneFast, နောက်ဆုံး RSTP က အားလုံးကို ဖယ်တယ်</b>။
+flow.001	Lab စီးဆင်းပုံ
+flow.002	ပြင်ဆင်
+flow.003	topology · addressing
+flow.004	Configure
+flow.005	ရင်းမြစ်အစဉ်အတိုင်း IOS
+flow.006	စစ်ဆေး
+flow.007	show output · ping
+flow.008	<b>အထောက်အထား အရင်</b>Command တွေ လက်ခံပြီးရုံနဲ့ မရပ်ပါနဲ့။ လည်ပတ်နေတဲ့ state ကို ဖတ်ပါ: VLAN membership, trunk, neighbor, root ID, port role, DHCP lease နဲ့ end-to-end reachability။
+flow.009	တရားဝင် lab မြေပုံ
+flow.010	Lab
+flow.011	ခေါင်းစဉ်
+flow.012	Platform
+flow.013	အဓိက အထောက်အထား
+flow.014	LAB 01
+flow.015	Basic Switch
+flow.016	Packet Tracer 9.0
+flow.017	SSH, management SVI, sticky port security
+flow.018	LAB 02
+flow.019	VLAN နဲ့ 802.1Q
+flow.020	Packet Tracer
+flow.021	VLAN reachability, TPID နဲ့ TCI
+flow.022	LAB 03
+flow.023	VTP
+flow.024	Packet Tracer
+flow.025	server, client နဲ့ transparent ဖြန့်ဝေမှု
+flow.026	LAB 04
+flow.027	LACP နဲ့ EtherChannel
+flow.028	Packet Tracer
+flow.029	bundle state နဲ့ port-channel trunk
+flow.030	LAB 05
+flow.031	Inter-VLAN Routing
+flow.032	Packet Tracer 9.0
+flow.033	router-on-a-stick, SVI, OSPF/OSPFv3
+flow.034	LAB 06
+flow.035	Private VLAN
+flow.036	GNS3 + IOU
+flow.037	community, isolated နဲ့ promiscuous reachability
+flow.038	LAB 07
+flow.039	Spanning Tree ကို ဆုံးဖြတ်ခြင်း
+flow.040	လက်နဲ့ တွက်ခြင်း
+flow.041	root, root port, designated နဲ့ blocked port
+flow.042	LAB 08
+flow.043	Spanning Tree ကို စစ်ဆေးခြင်း
+flow.044	Packet Tracer 9.0
+flow.045	PVST+ root နဲ့ role output
+flow.046	LAB 09
+flow.047	Spanning Tree ကို configure လုပ်ခြင်း
+flow.048	Packet Tracer 9.0
+flow.049	priority နဲ့ root-primary အပြုအမူ
+flow.050	LAB 10
+flow.051	Topology ပြောင်းလဲမှုနဲ့ STP
+flow.052	Packet Tracer 9.0
+flow.053	အချိန်တိုင်းထားတဲ့ convergence နဲ့ PortFast
+flow.054	LAB 11
+flow.055	Rapid Spanning Tree
+flow.056	Packet Tracer 9.0
+flow.057	802.1D compatibility နဲ့ rapid convergence
+flow.058	LAB 12
+flow.059	Multiple Spanning Tree
+flow.060	GNS3 + IOU
+flow.061	region, instance, root နဲ့ path cost
+flow.062	LAB 13
+flow.063	DHCP
+flow.064	Packet Tracer 9.0
+flow.065	pool, exclusion, lease နဲ့ IPv6 SLAAC
+flow.066	မှီခိုမှု checkpoint များ
+flow.067	LAB 03–LAB 06 မတိုင်ခင် LAB 02 ကို ပြီးအောင်လုပ်ပါ; တစ်ခုစီက VLAN နဲ့ trunk အပြုအမူ မှန်ကန်မှုကို မှီခိုတယ်။
+flow.068	LAB 08–LAB 11 အတွက် LAB 07 ကို လက်နဲ့တွက်တဲ့ baseline အဖြစ် သုံးပါ။
+flow.069	LAB 09 file ကို LAB 10 အတွက် သိမ်း, ပြီးရင် LAB 10 ကို LAB 11 အတွက် သိမ်း။
+flow.070	LAB 12 က GNS3/IOU လို; LAB 13 က Packet Tracer ကို ပြန်လာပြီး VLAN, routing, DHCP နဲ့ IPv6 ကို ပေါင်းတယ်။
+notes.001	ခေါင်းစဉ်များ

@@ -1,0 +1,333 @@
+# Topics 01-04
+t01.001	နိဒါန်း &amp; Design Model
+t01.002	Campus Design · Hierarchy
+t01.003	Network ကြီးတွေကို ကြီးထွားနိုင်ပြီး ပြင်လို့ရအောင် layer လိုက် တည်ဆောက်တယ်။
+t01.004	နည်းပညာ နယ်ပယ်
+t01.005	Console က <b>Layer 2 switching</b> နဲ့ switched domain တွေကို ချိတ်ပေးတဲ့ Layer 3 လုပ်ဆောင်ချက်တွေကို ဗဟိုပြုတယ်: VLAN, inter-VLAN routing, VTP, EtherChannel, Private VLAN, Spanning Tree, DHCP, campus design, basic QoS, high availability နဲ့ wireless design။
+t01.006	3-layer hierarchical model
+t01.007	Layer
+t01.008	တာဝန်
+t01.009	ပုံမှန် ပစ္စည်း
+t01.010	ဒီဇိုင်း အလေ့အထ
+t01.011	Core
+t01.012	အဆောက်အဦတွေကြား traffic ကို အမြန်ဆုံး ရွှေ့
+t01.013	High-speed L3 switch
+t01.014	ဒီမှာ နှေးတာ ဘာမှမလုပ် — ACL မရှိ, filtering မရှိ
+t01.015	Distribution
+t01.016	Access switch တွေကို စု, policy သုံး, VLAN တွေကြား route
+t01.017	Multilayer switch
+t01.018	ဉာဏ်ရည်ရှိတဲ့နေရာ (STP root, SVI, ACL)
+t01.019	Access
+t01.020	End device တွေ ချိတ်
+t01.021	L2 switch
+t01.022	စျေးပေါ, port များ, PortFast + port security
+t01.023	<b>Layer ဘာကြောင့် ခွဲလဲ</b>Layer တစ်ခုစီမှာ တာဝန် တစ်ခုပဲ ရှိလို့ campus ကို ပြန်မဒီဇိုင်းဘဲ အဆောက်အဦ ထည့်နိုင်ပြီး တစ်ခုခု ပျက်ရင် ဘယ် layer ကို ကြည့်ရမလဲ သိတယ်။ PC တစ်လုံး ပြဿနာ = access။ အဆောက်အဦ တစ်ခုလုံး နှေး = distribution ဒါမှမဟုတ် core။
+t01.024	Slide က <b>"Spine and Leaf ကရော?"</b> လို့ မေးတယ် — ခေတ်မီ data-center အဖြေ။ Leaf switch တိုင်းက spine တိုင်းနဲ့ ချိတ်လို့ server တစ်ခုက တခြားတစ်ခုဆီ hop နှစ်ခုတိတိ။ Data-center traffic က အခု အများစု <b>east-west</b> (server ကနေ server) ဖြစ်ပြီး 3-layer model က <b>north-south</b> traffic (user ကနေ internet) အတွက် ဒီဇိုင်းထားလို့ ရှိလာတာ။
+t01.025	သိပြီးသားလို့ မျှော်လင့်ထားတာ
+t01.026	OSI layer 7 ခု နဲ့ TCP/IP stack။
+t01.027	အခြေခံ router နဲ့ switch configuration။
+t01.028	<b>Subnetting</b>, အထူးသဖြင့် class C — lab တွေမှာ /24, /25 နဲ့ /30 သုံးတယ်။
+t01.029	Tool များ
+t01.030	Tool
+t01.031	အဆင့်
+t01.032	မှတ်ချက်
+t01.033	Packet Tracer 9.0
+t01.034	CCNA
+t01.035	<i>Always Show Port Labels</i> ကို ဖွင့်; macOS မှာ <i>CLI Text to Speed</i> ကို ပိတ်။
+t01.036	GNS3 2.x + IOU
+t01.037	CCNP
+t01.038	VirtualBox ထဲ ကိုက်ညီတဲ့ GNS3 VM, host-only adapter, static IP နဲ့ ထုတ်ထားတဲ့ IOU licence လို။ Lab 2 ခုပဲ သုံးတယ်။
+t01.039	Lab စည်းကမ်း
+t01.040	Topology-change စမ်းသပ်မှု မတိုင်ခင်တိုင်း သန့်ရှင်းတဲ့ baseline ကို save လုပ်။
+t01.041	Verification command တွေ run ပြီး running configuration သက်သက် မဟုတ်ဘဲ တကယ့် operational state ကို မှတ်။
+t01.042	Device နာမည်, interface number, VLAN ID, address နဲ့ protocol တန်ဖိုးတွေကို ရင်းမြစ် lab အတိုင်း တူအောင်ထား။
+t01.043	<b>အခြေခံ စစ်ဆေးချက်</b>Diagram ထဲက device တိုင်းအတွက် network layer ကို ဖော်ပြနိုင်ပြီး switching, routing နဲ့ policy ဆုံးဖြတ်ချက်တွေ ဘယ်မှာ ရှိသင့်လဲ ရှင်းပြနိုင်ရမယ်။
+t02.001	IPv6
+t02.002	IPv6 · EUI-64 · SLAAC
+t02.003	128-bit address။ Hex group 8 ခုနဲ့ ရေးပြီး စည်းမျဉ်း နှစ်ခုနဲ့ အတိုချုံ့တယ်။
+t02.004	ပြဿနာ
+t02.005	IPv4 မှာ address 2³² ရှိပြီး ကုန်သွားပြီ။ IPv6 မှာ 2¹²⁸ — device တိုင်း public address ပြန်ရလောက်အောင် များလို့ NAT မလိုတော့ဘူး။ အသုံးပြုမှုက အခု Google traffic ရဲ့ တစ်ဝက်လောက်; slide က IPv4→IPv6 ထပ်နေမှုကို 2020s နဲ့ 2030s တစ်လျှောက် ပြတယ်။
+t02.006	Address ရေးနည်း
+t02.007	128 bit = hex digit 4 လုံးစီပါ group ("quartet") 8 ခု: <span class="mono">2001:DEAD:CAFE:0000:0000:0000:0007:0088</span>
+t02.008	Group တိုင်းက <b>ရှေ့</b> zero တွေကို ဖြုတ်: <span class="mono">2001:DEAD:CAFE:0:0:0:7:88</span>
+t02.009	Zero group ဆက်တိုက် <b>တစ်စု</b>ကို <code>::</code> နဲ့ အစားထိုး — <span class="mono">2001:DEAD:CAFE::7:88</span>
+t02.010	Address တစ်ခုမှာ <code>::</code> တစ်ခုပဲ ရ, နှစ်ခုဆို တစ်ခုစီက zero group ဘယ်နှစ်ခု ဖုံးထားလဲ မသိနိုင်လို့။
+t02.011	Address အမျိုးအစား — ရှေ့ဂဏန်းတွေကို ဖတ်
+t02.012	အမျိုးအစား
+t02.013	စတဲ့ ဂဏန်း
+t02.014	IPv4 နဲ့ ညီမျှ
+t02.015	Global unicast
+t02.016	2000::/3 (reserve မလုပ်ထားတာ)
+t02.017	Public address
+t02.018	Unique local
+t02.019	FD
+t02.020	Private (10.x, 192.168.x)
+t02.021	Link-local
+t02.022	FE80
+t02.023	169.254.x APIPA
+t02.024	Multicast
+t02.025	FF
+t02.026	FF02::1
+t02.027	link ပေါ်က node အားလုံး
+t02.028	subnet broadcast
+t02.029	FF02::2
+t02.030	link ပေါ်က router အားလုံး
+t02.031	(မရှိ)
+t02.032	Prefix ဖွဲ့စည်းပုံ — bit တွေ ဘယ်ကိုသွားလဲ
+t02.033	Global unicast
+t02.034	Unique local
+t02.035	ရှေ့
+t02.036	Global routing prefix (P bit, IANA→RIR→ISP ကနေ)
+t02.037	FD (8 bit) + random global ID (40 bit)
+t02.038	အလယ်
+t02.039	Subnet (S bit)
+t02.040	Subnet (16 bit)
+t02.041	နောက်
+t02.042	Interface ID (I bit)
+t02.043	Interface ID (64 bit)
+t02.044	ပုံမှန်: ISP က <span class="mono">2001:0DB8:1111::/48</span> ပေး, သင်က <span class="mono">…:1::/64</span>, <span class="mono">…:2::/64</span> စသဖြင့် ခွဲ။ <b>/64 က ပုံမှန် subnet အရွယ်</b> — နောက်ဆုံး 64 bit က host အပိုင်း အမြဲ။
+t02.045	IPv4 vs IPv6 header — v6 ဘာကြောင့် route လုပ်ရ မြန်လဲ
+t02.046	IPv4 header
+t02.047	IPv6 header
+t02.048	ဘာပြောင်းလဲ
+t02.049	version, header length, ToS
+t02.050	version, priority (traffic class)
+t02.051	အသေ 40-byte header — length field မလို
+t02.052	identifier, flags, fragment offset
+t02.053	— ဖယ်ရှား —
+t02.054	Router တွေ fragment မလုပ်တော့; ပို့သူက ကိုင်တွယ်
+t02.055	header checksum
+t02.056	— ဖယ်ရှား —
+t02.057	L2 နဲ့ L4 က checksum လုပ်ပြီးသား; hop တိုင်းမှာ အလုပ်သက်သာ
+t02.058	TTL
+t02.059	hop limit
+t02.060	အတူတူပဲ, နာမည်ပိုမှန်
+t02.061	protocol
+t02.062	next header
+t02.063	Optional extension header တွေကိုလည်း ဆက်ချိတ်
+t02.064	options
+t02.065	flow label
+t02.066	Flow တစ်ခုနဲ့ ဆိုင်တဲ့ packet တွေကို အမှတ်အသားပြု
+t02.067	EUI-64 — MAC ကနေ host အပိုင်း တည်ဆောက်
+t02.068	6-byte MAC ကို တစ်ဝက်စီ ခွဲ။
+t02.069	နှစ်ခြမ်းကြား <b>FFFE</b> ထည့်။
+t02.070	ပထမ byte ရဲ့ <b>ဘယ်ကနေ 7 ခုမြောက် bit</b> ကို ပြောင်းပြန် (0↔1)။
+t02.072	<b>Flip အတွက် shortcut</b>အဲ့ bit က "locally administered" ကို ဆိုလိုတယ်။ ပြောင်းရင် ပထမ byte က hex မှာ ±2 ပြောင်းတယ်: 00↔02, 12↔10, CC↔CE, AB↔A9။ 0200.0101.0101 နဲ့ လေ့ကျင့် → link-local <b>FE80::1FF:FE01:101</b>။
+t02.073	Device တစ်ခု address ဘယ်လိုရလဲ
+t02.074	နည်းလမ်း
+t02.075	ဘယ်သူ ဆုံးဖြတ်လဲ
+t02.076	ပေးတာ
+t02.077	ကျန်တာ
+t02.078	Manual
+t02.079	သင်
+t02.080	အားလုံး
+t02.081	EUI-64
+t02.082	Router, သူ့ MAC ကနေ
+t02.083	Interface ID
+t02.084	SLAAC
+t02.085	Host ကိုယ်တိုင်
+t02.086	Prefix, interface ID, gateway
+t02.087	DNS
+t02.088	Stateful DHCPv6
+t02.089	Server, lease တွေ မှတ်ထား
+t02.090	အားလုံး
+t02.091	Stateless DHCPv6
+t02.092	Server, ဘာမှ မမှတ်
+t02.093	DNS နဲ့ အပိုတွေပဲ
+t02.094	address
+t02.095	<b>SLAAC ကို အဆင့် 3 ဆင့်နဲ့:</b> ① <b>NDP</b> သုံးပြီး link ပေါ်က subnet prefix ကို သင် ② ကိုယ်ပိုင် interface ID ရွေး (random ဒါမှမဟုတ် EUI-64) ③ <b>DAD</b> run ပြီး တခြားသူမှာ မရှိကြောင်း စစ်။ ကွက်လပ်က DNS — <b>stateless DHCPv6</b> ဒါမှမဟုတ် NDP ထဲ သယ်တဲ့ <b>RDNSS</b> နဲ့ ဖြည့်။
+t02.096	Link-local address များ
+t02.097	IPv6 interface တိုင်း အလိုအလျောက် တစ်ခုရတယ်: <b>FE80::/64</b>, Cisco မှာ interface ID ကို EUI-64 နဲ့။
+t02.098	အိမ်နီးချင်းတွေနဲ့ ပြောဖို့ သုံးတယ်: NDP, routing protocol hello နဲ့ <b>next-hop address</b>။
+t02.099	ဒါကြောင့် routing table တွေမှာ global address အစား <span class="mono">via FE80::CE01:AFF:FEAE:0</span> လို့ ပြတယ်။
+t02.100	IPv6 အတွက် routing protocol များ
+t02.101	Protocol
+t02.102	Spec
+t02.103	မှတ်ချက်
+t02.104	Static
+t02.106	RIPng
+t02.107	RFC 2080
+t02.108	RIPv2 နဲ့ တူပေမဲ့ <b>UDP 521</b>; next hop က link-local address
+t02.109	OSPFv3
+t02.110	RFC 2740
+t02.111	OSPFv2 က IPv4 ပဲ။ Router မှာ IPv4 address မရှိရင် <b>32-bit router-id</b> ကို manual ထည့်ရမယ်
+t02.112	EIGRPv6 / MP-BGP4
+t02.113	ဖော်ပြရုံသာ
+t02.114	IOS 15.1(3) ကစပြီး OSPFv3 syntax က address family တွေနဲ့ <code>router ospfv3</code> + <code>ospfv3 1 ipv6 area 0</code> အဖြစ် ပြောင်းတယ်။ Slide တွေမှာ ပုံစံ နှစ်မျိုးလုံး ပါတယ်။
+t02.115	▸ routing table ဖတ်ခြင်း
+t02.116	<b>C</b> connected · <b>L</b> local (ဒီ interface ရဲ့ ကိုယ်ပိုင် /128) · <b>LC</b> local connected loopback · <b>S</b> static · <b>O</b> OSPF intra-area · <b>OI</b> inter-area · <b>OE1/OE2</b> external · <b>ON1/ON2</b> NSSA external · <b>R</b> RIP · <b>B</b> BGP။
+t02.117	<span class="mono">L FE80::/10 via ::, Null0</span> နဲ့ <span class="mono">L FF00::/8 via ::, Null0</span> ကို အမြဲမြင်ရမယ် — ဒါတွေက link-local နဲ့ multicast catch-all, သင် configure လုပ်ထားတဲ့ route မဟုတ်ဘူး။
+t02.118	▸ command များ
+t02.119	▸ show ipv6 interface က ဘာပြောလဲ
+t02.120	<b>Link-local ကို အရင်</b>, ပြီးရင် global address, ပြီးရင် <b>join ထားတဲ့ group address</b> တွေ ပြတယ်: FF02::1 (node အားလုံး), FF02::2 (router အားလုံး, routing ဖွင့်ထားရင်) နဲ့ NDP/DAD သုံးတဲ့ solicited-node multicast FF02::1:FFxx:xxxx။ <b>ND DAD ဖွင့်ထားကြောင်း</b>လည်း အတည်ပြုတယ်။
+t02.121	စာမေးပွဲ ထောင်ချောက်များ
+t02.122	<code>::</code> တစ်ခါပဲ။ ရှေ့ zero ဖြုတ်, နောက် zero <b>မဖြုတ်</b>။
+t02.123	SLAAC က DNS မပေးဘူး။
+t02.124	IPv4 address မရှိတဲ့ OSPFv3 = router-id ကို manual ထည့်ရမယ်။
+t02.125	Prefix ဆိုတာ host bit အားလုံး 0: 2001:1234:5678:9ABC::/64။
+t02.126	<b>ရှေ့ရောက်အောင်</b>EUI-64 ကို အလွတ် 30 စက္ကန့်အောက်မှာ လုပ်နိုင်ရမယ်။ Drill tab မှာ အဆုံးမရှိ generator နဲ့ ပါတယ် — ငါးခါလုပ်ရင် အလိုအလျောက် ဖြစ်လာမယ်။
+t03.001	Switch အခြေခံ &amp; Security
+t03.002	Switching · SSH · Port Security
+t03.003	Switch က ဘယ်လိုသင်လဲ, ဘယ်လို ပိတ်ဆို့ကာကွယ်မလဲ။
+t03.004	Device သုံးမျိုး
+t03.005	Device
+t03.006	Layer
+t03.007	တကယ်တမ်း ဘာလဲ
+t03.008	Domain များ
+t03.009	Hub
+t03.010	Multiport repeater — bit တွေကို နေရာတိုင်း ကူး
+t03.011	လူတိုင်းအတွက် collision domain တစ်ခု
+t03.012	Switch
+t03.013	Collision domain အများကို ချိတ်
+t03.014	Port တစ်ခုစီ = ကိုယ်ပိုင် collision domain; switch တစ်ခုလုံး = broadcast domain တစ်ခု
+t03.015	Router
+t03.016	Broadcast domain အများကို ချိတ်
+t03.017	Interface တစ်ခုစီ = ကိုယ်ပိုင် broadcast domain
+t03.018	Transparent bridge ရဲ့ အပြုအမူ ငါးခု
+t03.019	<b>နားထောင်</b> — frame တိုင်းရဲ့ source MAC ကို ဖတ်ပြီး ရောက်လာတဲ့ port နဲ့ မှတ်။
+t03.020	<b>Update</b> — MAC က port အသစ်မှာ ပေါ်ရင် entry ကို ရွှေ့။
+t03.021	<b>Broadcast ကို flood</b> — ဝင်လာတဲ့ port ကလွဲပြီး port တိုင်းကို။
+t03.022	<b>Unknown unicast ကို flood</b> — destination table ထဲ မရှိဘူးလား? ဆက်ဆံပုံ တူတူ။
+t03.023	<b>Frame ကို ဘယ်တော့မှ မပြင်</b> — ဒါကြောင့် <i>transparent</i> လို့ ခေါ်တာ။
+t03.024	<b>နောက်ပိုင်း ဘာကြောင့် အရေးကြီးလဲ</b>အပြုအမူ 3 နဲ့ 4 က bridging loop ကို ကပ်ဆိုးဖြစ်စေတယ်။ Topic 10 က Spanning Tree ရဲ့ အကြောင်းရင်း တစ်ခုလုံး ဒါပဲ။
+t03.025	MAC table
+t03.026	Cisco က <b>CAM</b> (Content-Addressable Memory) လို့ ခေါ်တယ်။ Entry တွေ <b>300 s ပြီးရင် age out</b> ဖြစ်တယ်။
+t03.027	<b>TCAM</b> က ACL lookup အတွက် သုံးတဲ့ သီးခြား ternary version — "don't care" bit တွေကို match လုပ်နိုင်တယ်။
+t03.028	Cisco hardware မိသားစုများ (မှတ်မိသင့်တာ)
+t03.029	မိသားစု
+t03.030	OS
+t03.031	စွမ်းရည်
+t03.032	Catalyst 6500 / 4500 / 3750 / 3650 / 3560
+t03.033	IOS
+t03.034	Layer 2 + Layer 3
+t03.035	Catalyst 2960 / 2000 မိသားစု
+t03.036	IOS
+t03.037	L3 feature အနည်းငယ်ပါ Layer 2
+t03.038	Nexus 7000 / 5000 / 2000
+t03.039	NX-OS
+t03.040	Data center
+t03.041	သင့် lab တွေက 2960 (L2 သက်သက်) နဲ့ 3650 (multilayer) သုံးတယ်။ Lab 05 က SVI တွေကို 2960 မှာ မဟုတ်ဘဲ 3650 မှာ ထားရတဲ့ အကြောင်းက ဒီကွာခြားချက်ပဲ။
+t03.042	Access ကို လုံခြုံအောင် — ရိုက်တဲ့အစဉ်အတိုင်း
+t03.043	<b>Hostname</b> နဲ့ <code>enable password</code> အစား <code>enable secret</code> (hash လုပ်ထား)။
+t03.044	<code>login</code> နဲ့ <b>console line</b> password။
+t03.045	Remote access အတွက် <b>local user</b>, ပြီးရင် <code>line vty 0 4</code> + <code>login local</code>။ "0 4" ဆိုတာ session ငါးခု တပြိုင်နက် (n − m + 1)။
+t03.046	<b>SSH ကြိုတင်လိုအပ်ချက်:</b> domain name → RSA key (2048 အကြံပြု) → <code>ip ssh version 2</code>။ Domain + key မရှိရင် crypto က ထုတ်မပေးဘူး။
+t03.047	Telnet ကို လုံးဝ ငြင်းဖို့ <code>transport input ssh</code> (ရွေးစရာ: all / none / ssh / telnet)။
+t03.048	Plaintext password တွေ ဖုံးဖို့ <code>service password-encryption</code>။ <b>နောက်မှ ဖြုတ်ရင် သိမ်းပြီးသားတွေကို decrypt မလုပ်ဘူး</b>။
+t03.049	<b>Telnet မဟုတ်ဘဲ SSH ဘာကြောင့်လဲ</b>Telnet က password ကို ကြိုးပေါ် plain text နဲ့ ပို့တယ် — frame ဖမ်းသူတိုင်း ဖတ်နိုင်တယ်။ လက်တွေ့ audit မှာ အတွေ့ရအများဆုံး အချက်ပဲ။
+t03.050	Management IP
+t03.051	Switch မှာ ကိုယ်ပိုင် routable interface မရှိလို့ IP ကို <b>SVI</b> ပေါ် ထားတယ်: <code>interface vlan 1</code> + address + <code>no shutdown</code>, တခြား subnet ကို ပြန်ဖြေနိုင်အောင် <code>ip default-gateway</code>။ <b>Slide က security မှတ်ချက်:</b> production မှာ management အတွက် VLAN 1 မသုံးပါနဲ့။
+t03.052	Port security
+t03.053	ရွေးစရာ
+t03.054	အပြုအမူ
+t03.055	ဘယ်အချိန်သုံး
+t03.056	static
+t03.057	ခွင့်ပြု MAC တစ်ခုချင်း ရိုက်ထည့်
+t03.058	ဘယ်တော့မှ မရွေ့တဲ့ server
+t03.059	dynamic
+t03.060	Device ချိတ်တာနဲ့ သင်, reload ရင် ပျောက်
+t03.061	ယာယီ ထိန်းချုပ်မှု
+t03.062	sticky
+t03.063	သင်ပြီး <b>running-config ထဲ ရေး</b>
+t03.064	ပုံမှန် စားပွဲ port — လက်တွေ့ ရွေးချယ်မှု
+t03.065	maximum n
+t03.066	Port ကို MAC ဘယ်နှစ်ခု သုံးခွင့်ရှိလဲ။ <b>Default 1</b>
+t03.067	ဖုန်း + PC ပါ စားပွဲ → 2
+t03.068	▸ command များ
+t03.069	▸ GNS3 / IOU ကွာခြားချက်
+t03.070	IOU image တွေမှာ <code>copy running-config startup-config</code> အစား <code>copy running-config unix:initial-config.cfg</code> နဲ့ save လုပ်တယ်။
+t03.071	VPCS (virtual PC သေးသေး) က <code>ip 192.168.10.5 255.255.255.0 192.168.10.1</code>, <code>show ip</code> နဲ့ <code>save</code> သုံးတယ်။
+t03.072	စာမေးပွဲ ထောင်ချောက်များ
+t03.073	CAM aging <b>300 s</b> · port security default max <b>1</b>။
+t03.074	Sticky က <b>running</b>-config ထဲ ရေးတယ် — save ဆက်လုပ်ရမယ်။
+t03.075	SSH မှာ အစဉ်အရေးကြီး: key ထုတ်ခြင်းမတိုင်ခင် domain name။
+t03.076	Lab 01 က <b>/25</b> = 255.255.255.128 သုံးတယ်။
+t04.001	VLAN &amp; Trunking
+t04.002	VLAN · 802.1Q · DTP
+t04.003	Switch တစ်ခု, broadcast domain အများ။ Cable တစ်ချောင်း, VLAN အများ။
+t04.004	ပြဿနာ
+t04.005	LAN ဆိုတာ "broadcast domain တူထဲက လူအားလုံး" ဖြစ်ပြီး default အားဖြင့် switch တစ်ခုလုံးက LAN တစ်ခု။ ခွဲဖို့ physical switch နောက်တစ်လုံး လိုမယ် — စျေးကြီးပြီး ပြောင်းလွယ်မှုမရှိ။ <b>VLAN</b> က software နဲ့ လုပ်ပေးတယ်။
+t04.006	အကျိုး ငါးခု — ဘာလဲ သက်သက် မဟုတ်ဘဲ ဘာကြောင့်လဲ သိပါ
+t04.007	အကျိုး
+t04.008	Mechanism
+t04.009	CPU load နည်း
+t04.010	Broadcast frame တစ်ခုစီကို လက်ခံတဲ့ device နည်း
+t04.011	Security risk နည်း
+t04.012	Flood လုပ်တဲ့ (unknown unicast) traffic ကို မြင်တဲ့ host နည်း
+t04.013	ခွဲထားခြင်း
+t04.014	Group တွေ L2 မှာ အချင်းချင်း တကယ် မရောက်နိုင်
+t04.015	Troubleshoot လုပ်ရ ပိုလွယ်
+t04.016	Failure domain = broadcast domain
+t04.017	Spanning Tree ပေါ့
+t04.018	VLAN တစ်ခုချင်း တွက်ရမယ့် topology သေး
+t04.019	Trunking
+t04.020	VLAN 5 ခု မျှသုံးတဲ့ switch နှစ်ခုကို ချိတ်ရင် cable 5 ချောင်း လိုနိုင်တယ်။ အစား <b>trunk</b> တစ်ခုက အားလုံးကို သယ်ပြီး ထွက်ချိန် frame တစ်ခုစီကို VLAN ID နဲ့ tag လုပ်တယ်။ လက်ခံ switch က tag ဖတ်, ဖယ်, VLAN မှန်ထဲ ပို့တယ်။
+t04.021	802.1Q field
+t04.022	အရွယ်
+t04.023	တန်ဖိုး / အဓိပ္ပာယ်
+t04.024	TPID (EtherType)
+t04.025	2 byte
+t04.026	အမြဲ 0x8100 — "ဒီ frame မှာ tag ပါတယ်"
+t04.027	PRI
+t04.028	3 bit
+t04.029	Priority — QoS သုံး
+t04.030	CFI / DEI
+t04.031	1 bit
+t04.032	0 = Ethernet, 1 = Token Ring · ဒါမှမဟုတ် drop-eligible
+t04.033	VLAN ID
+t04.034	12 bit
+t04.035	1–4094 (2¹² = စုစုပေါင်း 4096)
+t04.036	နောက် protocol, Cisco ရဲ့ <b>ISL</b> က legacy — tag ထည့်မယ့်အစား frame တစ်ခုလုံးကို ထုပ်တယ်။ <b>Native VLAN</b> က trunk ကို tag မပါဘဲ ဖြတ်တဲ့ VLAN တစ်ခု။
+t04.037	VLAN range — ဇယားအပြည့်
+t04.038	Range
+t04.039	အမျိုးအစား
+t04.040	အသုံး
+t04.041	VTP က ပို့လား?
+t04.042	Reserved
+t04.043	System သီးသန့် — မမြင်, မသုံးနိုင်
+t04.044	Normal
+t04.045	Default VLAN — <b>ဖျက်လို့မရ</b>
+t04.046	ရ
+t04.047	Normal
+t04.048	နေ့စဉ်သုံး Ethernet VLAN
+t04.049	ရ
+t04.050	Normal
+t04.051	Legacy FDDI / Token Ring — ဖျက်လို့မရ
+t04.052	ရ
+t04.053	Reserved
+t04.054	System သီးသန့်
+t04.055	Extended
+t04.056	Ethernet VLAN
+t04.057	VTP v3 ဒါမှမဟုတ် transparent mode မှာပဲ
+t04.058	နာမည်မပေးဘဲ VLAN ဖန်တီးရင် နာမည်က <b>VLAN</b> + 4-digit ID ဖြစ်သွားတယ် — VLAN 10 က <span class="mono">VLAN0010</span> ဖြစ်တယ်။
+t04.059	ဒီဇိုင်း အတွေးအခေါ် နှစ်ခု
+t04.060	Model
+t04.061	အယူအဆ
+t04.062	Traffic ပုံစံ
+t04.063	လက်တွေ့
+t04.064	End-to-end
+t04.065	User က ဘယ်မှာထိုးထိုး သူ့ VLAN ကို ထိန်းထား
+t04.066	<b>80/20</b> — အများစု local
+t04.067	Model ဟောင်း; VLAN တွေ campus တစ်ခုလုံး ဖြန့်
+t04.068	Local
+t04.069	VLAN က ပထဝီ (floor/အဆောက်အဦ အလိုက်) ကို လိုက်
+t04.070	<b>20/80</b> — အများစု subnet အပြင်ထွက်
+t04.071	ခေတ်မီ; server နဲ့ internet က တခြားနေရာမှာ
+t04.072	DTP — link က trunk ဖြစ်မဖြစ် ဘယ်လိုဆုံးဖြတ်လဲ
+t04.073	switchport mode
+t04.074	အပြုအမူ
+t04.076	အမြဲ access port
+t04.078	အမြဲ trunk
+t04.079	dynamic desirable
+t04.080	တက်ကြွစွာ အဆိုပြု, အဆိုပြုချက်ကိုလည်း ဖြေ
+t04.081	dynamic auto
+t04.082	ဖြေရုံပဲ — ဘယ်တော့မှ မအဆိုပြု။ <b>ဒါက default</b>
+t04.090	မသုံးပါနဲ့
+t04.098	မသုံးပါနဲ့
+t04.107	<b>Slide မေးတဲ့ homework မေးခွန်း</b>"Switch နှစ်ခုကို default နဲ့ ချိတ်ရင် ဘယ် mode ဖြစ်မလဲ?" → နှစ်ခုလုံး <b>dynamic auto</b>, ဘယ်သူမှ မအဆိုပြုလို့ <b>access link</b> ရပြီး VLAN ဖြတ် traffic က တိတ်တဆိတ် ပျက်တယ်။ မှတ်ချက်: GNS3 IOU က DTP ကို လုံးဝ မထောက်ပံ့ဘူး။
+t04.108	▸ command များ
+t04.109	စာမေးပွဲ ထောင်ချောက်များ
+t04.110	TPID <b>0x8100</b>, VLAN ID <b>12 bit</b>။
+t04.111	Default နှစ်ခု ဆက်ချိတ် = <b>trunk မရှိ</b>။
+t04.112	VLAN 1 နဲ့ 1002–1005 ကို ဖျက်လို့မရ။
+t04.113	Lab 02 က ဖမ်းထားတဲ့ frame ကနေ TPID + TCI ဖတ်ခိုင်းတယ် — VLAN ID ကို hex အရင်ပြောင်း (261 = 0x105)။
