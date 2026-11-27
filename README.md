@@ -101,8 +101,8 @@ The console includes keyboard navigation, visible focus states, reduced-motion h
 
 ## Languages
 
-The header button switches between **EN / MY**. Burmese (MY) covers Home, Blueprint, Flow, all Topics 01–22, the Final tab (including its configuration tasks, analysis cases and five-day plan), and the 111 flashcards and 64 practice questions for Topics 16–22. Commands, CLI exhibits, the cheat sheet and its drill questions stay in English to match the exam paper. Technical terms (VLAN, DHCP, HSRP, CAPWAP, DSCP…) are kept in English inside the Burmese text.
+The header button switches between **EN / MY**. Burmese (MY) covers Home, Blueprint, Flow, all Topics 01–22, the lab guides for LAB 01–13 and the subnetting review, the Final tab (including its configuration tasks, analysis cases and five-day plan), and the 111 flashcards and 64 practice questions for Topics 16–22. Commands, CLI exhibits, the cheat sheet and its drill questions stay in English to match the exam paper. Technical terms (VLAN, DHCP, HSRP, CAPWAP, DSCP…) are kept in English inside the Burmese text.
 
-- Translations live in `i18n/my.js`, loaded only when MY is selected, with the Noto Sans Myanmar font. Strings for Home, Blueprint, Flow and Topics 01–15 are kept as `i18n/my/*.tsv` (key, tab, Burmese HTML) and merged into the bundle.
+- Translations live in `i18n/my.js`, loaded only when MY is selected, with the Noto Sans Myanmar font. Strings for Home, Blueprint, Flow, Topics 01–15 and the labs are kept as `i18n/my/*.tsv` (key, tab, Burmese HTML) and merged into the bundle.
 - Lesson elements carry `data-i18n` keys; `scripts/validate.mjs` fails if any key, card or question lacks a Burmese string.
 - Flashcard progress stays keyed to the English card text, so switching languages does not reset "known" cards.

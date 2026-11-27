@@ -1,0 +1,105 @@
+# Labs index, LAB 01, LAB 02
+labs.001	Lab များ
+labs.002	LAB 01–LAB 13 ကို မူရင်း နံပါတ်အတိုင်း။ IPv4 subnetting က နံပါတ်တပ် lab မဟုတ်ဘဲ သီးခြား ပြန်လှန်လေ့ကျင့်ခန်း။
+labs.003	Lab
+labs.004	ခေါင်းစဉ်
+labs.005	Platform / kit
+labs.006	နည်းပညာ အာရုံစိုက်ချက်
+labs.007	REVIEW
+labs.008	IPv4 Subnetting
+labs.009	လက်နဲ့
+labs.010	/24–/30 addressing
+labs.016	VLAN နဲ့ 802.1Q
+labs.024	LACP နဲ့ EtherChannel
+labs.026	active/passive bundle များ
+labs.036	Spanning Tree ကို ဆုံးဖြတ်ခြင်း
+labs.037	လက်နဲ့
+labs.038	root နဲ့ port-role တွက်ချက်
+labs.040	Spanning Tree ကို စစ်ဆေးခြင်း
+labs.044	Spanning Tree ကို configure လုပ်ခြင်း
+labs.046	priority · root primary
+labs.048	Topology ပြောင်းလဲမှုနဲ့ STP
+labs.064	Topology တစ်ခု, state လေးခု။ Scenario တစ်ခု နှိပ်ပြီး role တွေ ရွေ့တာ ကြည့်ပါ။
+labs.065	<span class="dot" style="background:#34d399"></span>R root port
+labs.066	<span class="dot" style="background:#6366f1"></span>D designated
+labs.067	<span class="dot" style="background:#f87171"></span>X blocked
+labs.068	မျဉ်းပြတ် = forward မလုပ်
+L01.001	Basic Switch
+L01.002	Packet Tracer 9.0 · SSH · Port Security
+L01.003	Switch နှစ်ခု, PC နှစ်လုံး, SSH ကပဲ ဝင်နိုင်အောင် switch ကို ပိတ်ဆို့ကာကွယ်ခြင်း။
+L01.004	ရည်မှန်းချက်
+L01.005	ဒီ lab ကစပြီး lab တိုင်းမှာ ရိုက်ရမယ့် command တွေနဲ့ switch ကို အစကနေ configure လုပ်ပါ: hostname, secret, local user, SSH, password encryption, management IP နဲ့ port security။
+L01.006	Topology &amp; addressing
+L01.008	Device
+L01.009	Port
+L01.010	Address
+L01.011	Cable
+L01.025	/25 → mask 255.255.255.128 → subnet 192.168.56.128–255။ Device လေးခုလုံး အဲ့ထဲမှာ ရှိလို့ အားလုံး အချင်းချင်း ping နိုင်တယ်။
+L01.026	Sheet ရဲ့ နံပါတ်အတိုင်း အဆင့်များ
+L01.027	ပေးထားတဲ့ topology file ကို <b>Packet Tracer 9.0</b> နဲ့ ဖွင့်။
+L01.028	ပုံထဲကအတိုင်း PC IP နှစ်ခုလုံး ထည့်။ File ထဲက တကယ့် interface နာမည်ကို စစ် — အမြဲ Fa0/1 မဟုတ်ဘူး။
+L01.029	ပြထားတဲ့အတိုင်း hostname <b>swA</b> နဲ့ <b>swB</b>။
+L01.030	Username <b>မပါဘဲ</b> console line password <b>netdes</b> — ရိုးရိုး <code>password</code> + <code>login</code>။
+L01.031	Secret <b>netdes</b> နဲ့ user <b>student</b> ဖန်တီး။
+L01.032	vty 0–4: အဲ့ username နဲ့ authenticate (<code>login local</code>) ပြီး <b>SSH သာ</b> လက်ခံ။
+L01.033	ကျန်တဲ့ plaintext password အားလုံးကို encrypt။
+L01.034	Management IP: swA <b>.251</b>, swB <b>.252</b>, နှစ်ခုလုံး /25, <code>interface vlan 1</code> ပေါ်မှာ, <code>no shutdown</code> လုပ်။
+L01.035	SSH ကို မှန်မှန်ဖွင့်: domain <b>cpe.eng.cmu.ac.th</b>, RSA key <b>2048</b>, <b>version 2</b>။
+L01.036	swA <b>Fa0/1</b> နဲ့ swB <b>Fa0/2</b> → access mode။
+L01.037	swA <b>Fa0/1</b> မှာ port security, ပြီးရင် <b>sticky</b> option ကို ပြောင်း။
+L01.038	PC1 → swA, swB, PC2 ကို ping။ လေးခုလုံး အောင်ရမယ်။
+L01.039	Show command တွေနဲ့ စစ်, ပြီးရင် နှစ်ခုလုံးမှာ <code>copy running-config startup-config</code>။
+L01.040	▸ config အပြည့် — swA
+L01.041	▸ config အပြည့် — swB (ကွာခြားချက်သာ)
+L01.042	စစ်ဆေး — ဖတ်ရမယ့် line အတိအကျ
+L01.043	Command
+L01.044	အလုပ်ဖြစ်ကြောင်း ဘာက သက်သေပြလဲ
+L01.046	<code>SSH Enabled - version 2.0</code>။ <i>disabled</i> လို့ ပြရင် RSA key ဘယ်တော့မှ မထုတ်ရသေး — domain name ကို စစ်။
+L01.048	PC1 က frame ပို့ပြီးတာနဲ့ <code>Port Security : Enabled</code>, <code>Maximum MAC Addresses : 1</code>, <code>Sticky MAC Addresses : 1</code>။
+L01.050	သင်ထားတဲ့ MAC က အခု <b>running config ထဲမှာ</b> static line အဖြစ် ရှိတယ် — "sticky" ရဲ့ အဓိပ္ပာယ် ဒါပဲ။
+L01.052	PC MAC တွေ <code>DYNAMIC</code> အဖြစ် ပေါ်; sticky ဟာက <code>STATIC</code> အဖြစ် ပေါ်။
+L01.054	Address မှန်နဲ့ <code>Vlan1 … up up</code>။ Down ဆိုရင် <code>no shutdown</code> မေ့သွားတာ။
+L01.055	ပြန်စစ်ရမယ့်အချက်များ
+L01.056	/25 ရဲ့ mask ကို ရိုက်ထုတ်: <b>255.255.255.128</b>။ PC နှစ်လုံးနဲ့ switch နှစ်ခုလုံး subnet တစ်ခုတည်းထဲ။
+L01.057	Key မထုတ်ခင် SSH မှာ ပါဝင်ပစ္စည်း <b>သုံးခု</b> လို: hostname ("Switch" မဟုတ်), <code>ip domain-name</code>, ပြီးရင် <code>crypto key generate rsa</code>။ တစ်ခုလွတ်ရင် SSH က တိတ်တဆိတ် ပိတ်နေဆဲ။
+L01.058	Telnet ကို တကယ်တားတာ <code>transport input ssh</code>။ <code>login local</code> က <i>ဘယ်</i> credential ကို သုံးမလဲ ရွေးရုံပဲ။
+L01.059	<code>service password-encryption</code> က type-7 password (console, vty) တွေကို ဖုံးတယ်။ <code>enable secret</code> ကို <b>မထိ</b>ဘူး — အဲ့ဒါက type-5 hash ဖြစ်ပြီးသား။
+L01.060	Sticky က MAC ကို တစ်ခါသင်ပြီး config ထဲ ရေးတယ်; အဲ့ port မှာ PC တခြား ထိုးရင် violation ဖြစ်တယ်။
+L01.061	Cable အမျိုးအစား: PC↔switch <b>straight-through</b>, switch↔switch <b>cross-over</b>။
+L01.062	<b>လက်တွေ့ကမ္ဘာမှာ</b>ဒီ config က rack တင်တဲ့ switch တိုင်းရဲ့ ပထမ ငါးမိနစ်။ ရှေ့မှာ ရပ်နေသူအတွက် console password, ကျန်သူအားလုံးအတွက် SSH-only, access port တွေမှာ port security — ကျောင်းသားတစ်ယောက်က printer ကို ဖြုတ်ပြီး နံရံ socket မှာ rogue AP ချိတ်လို့ မရအောင်။
+L02.001	VLAN နဲ့ 802.1Q Tag စစ်ဆေးခြင်း
+L02.002	VLAN · 802.1Q · Verification · Packet Tracer
+L02.003	အခန်းနှစ်ခန်းကို broadcast domain နှစ်ခု ခွဲ, ပြီးရင် Simulation mode မှာ တကယ့် frame ကို ဖွင့်ပြီး tag ကို ကိုယ့်မျက်စိနဲ့ ရှာ။
+L02.004	ရည်မှန်းချက်
+L02.005	Switch နှစ်ခုကြား trunk တစ်လျှောက် VLAN တွေ configure လုပ် — ပြီးရင် ဖမ်းထားတဲ့ frame ကနေ TPID နဲ့ TCI ကို decode လုပ်ပြီး tag ရှိကြောင်း သက်သေပြ။ အပိုင်း 1 က configuration; အပိုင်း 2 က frame ခွဲခြမ်းစိတ်ဖြာခြင်း။
+L02.006	Topology &amp; addressing
+L02.007	အခန်း 402 · swA &nbsp;<b>Gi0/1</b>═ trunk ═<b>Gi0/2</b>&nbsp; swB · အခန်း 413
+L02.009	Switch · port
+L02.010	VLAN
+L02.027	အပိုင်း 1 — configure
+L02.028	Topology ဆောက်။ ဆွဲမထည့်ခင် cable အမျိုးအစား စဉ်းစား: PC↔switch straight, switch↔switch cross။
+L02.029	PC လေးလုံးရဲ့ address အားလုံး ထည့်, PC0 နဲ့ PC1 ပေါ်က IPv6 address နှစ်ခု အပါအဝင်။
+L02.030	Switch နှစ်ခုလုံးမှာ VLAN database ဖန်တီး: <b>261 staffs</b>, <b>434 students</b>။
+L02.031	Access port: swA Fa0/1 → 261, swA Fa0/2 → 434, swB Fa0/3 → 261, swB Fa0/4 → 434။
+L02.032	Trunk, <b>ဒီအစဉ်အတိုင်း</b>: <code>switchport trunk encapsulation dot1q</code> <i>အရင်</i>, ပြီးရင် <code>switchport mode trunk</code>။ Switch က encapsulation command ကို ငြင်းရင် အဲ့ model က dot1q ပဲ ပြောတတ်လို့ ကျော်လိုက်။
+L02.033	VLAN အတွင်း ping: PC0→PC1 နဲ့ PC2→PC3။ နှစ်ခုလုံး အလုပ်ဖြစ်ရမယ်။
+L02.034	VLAN ဖြတ် ping: PC0→PC2။ ဒါ <b>မအောင်ရ</b> — အမှား မဟုတ်ဘဲ lab ရဲ့ ရည်ရွယ်ချက်။
+L02.035	VLAN show command တွေ ဖတ်ပြီး sheet ရဲ့ အပိုင်း 1 ကို ဖြေ။
+L02.036	▸ config အပြည့် — switch နှစ်ခုလုံး
+L02.037	အပိုင်း 2 — frame ကို ဖွင့်
+L02.038	<b>Simulation</b> mode ပြောင်း။
+L02.039	Packet list ပြည့်အောင် <b>Show All/None</b> နှိပ်။
+L02.040	<b>Edit Filters</b> → အားလုံး ဖြုတ်, ပြီးရင် IPv4 အောက်က <b>ICMP သာ</b> အမှန်ခြစ်။
+L02.041	<b>Add Simple PDU</b> ရွေး, <b>PC0</b> (source) ပြီးရင် <b>PC1</b> (destination) ကို နှိပ်။
+L02.042	<b>Play</b> နှိပ်။ PC1 က PC0 ကို ပြန်ဖြေတဲ့အထိ စောင့်, ပြီးရင် ရပ်ဖို့ Play ထပ်နှိပ်။
+L02.043	Event list ထဲမှာ <b>Last Device = PC0</b> နဲ့ <b>At Device = swA</b> ဖြစ်တဲ့ row ကို ရှာ။
+L02.044	Packet ဖွင့်ဖို့ ICMP လေးထောင့်ကို နှိပ်, ပြီးရင် <b>Outbound PDU Details</b> tab — ဒါက <i>trunk ပေါ် swA ကနေ ထွက်နေတဲ့</i> frame, ဒါကြောင့် tag ပါတယ်။
+L02.045	<b>TPID</b> နဲ့ <b>TCI</b> ဖတ်ပြီး အပိုင်း 2 ကို ဖြေ။
+L02.046	<b>Tag ကို decode လုပ်ခြင်း</b> 802.1Q tag က source MAC နောက်မှာ ထည့်ထားတဲ့ <b>4 byte</b>။ <b>TPID</b> က အမြဲ <code>0x8100</code> — "tag နောက်မှာ လိုက်လာတယ်" ဆိုတဲ့ flag။ <b>TCI</b> က နောက် 16 bit, <b>PRI (3) · CFI/DEI (1) · VLAN ID (12)</b> ခွဲ။ Default priority 0 နဲ့ CFI 0 ဆို TCI က VLAN number ကို hex နဲ့ ရေးတာ သက်သက်: <br>VLAN <b>261</b> = 0x105 → TCI <code>0x0105</code> &nbsp;·&nbsp; VLAN <b>434</b> = 0x1B2 → TCI <code>0x01B2</code>။ <br>12 bit ဖြစ်လို့ VLAN range က <b>4094</b> မှာ ရပ်တယ်: 0 နဲ့ 4095 က reserved။
+L02.047	ပြန်စစ်ရမယ့်အချက်များ
+L02.048	TPID တန်ဖိုး — <b>0x8100</b>, အသေ, ဘယ်တော့မှ မပြောင်း။
+L02.049	VLAN ID ကို hex ပြောင်းပြီး ပြန်ပြောင်း။ 261 ↔ 0x105 နဲ့ 434 ↔ 0x1B2 ကို ချက်ချင်းရအောင် လေ့ကျင့်။
+L02.050	Tag က <b>trunk ပေါ်မှာသာ</b> ရှိတယ်။ PC1 ဆီ ရောက်တဲ့ frame က ဖယ်ပြီးသား — PC မှာ မဟုတ်ဘဲ switch မှာ စစ်။
+L02.051	<b>Native VLAN</b> က trunk ကို tag မပါဘဲ ဖြတ်ပြီး နှစ်ဖက်လုံး ကိုက်ရမယ်, မဟုတ်ရင် VLAN တွေကြား traffic ပေါက်ကြားတယ်။
+L02.052	VLAN ဖြတ် ping မအောင်တာ မှန်ကန်တဲ့ အပြုအမူ။ ပြင်ဖို့ router လို — အဲ့ဒါ Lab 05။
+L02.053	Frame က 4 byte ကြီးလာလို့ tag ပါ frame အများဆုံးက 1518 မဟုတ်ဘဲ <b>1522</b>။

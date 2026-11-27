@@ -1,0 +1,65 @@
+# LAB 09-10
+L09.001	Spanning Tree ကို configure လုပ်ခြင်း
+L09.002	STP · Bridge Priority · Root Primary · Packet Tracer
+L09.003	MAC address တွေကို network ဆုံးဖြတ်ခွင့် မပေးတော့ပါနဲ့။ Priority တွေကို ရည်ရွယ်ချက်ရှိရှိ သတ်မှတ်ပြီး Cisco ရဲ့ <code>root primary</code> shortcut က တကယ် ဘာတွက်လဲ ကြည့်ပါ။
+L09.005	STP bridge priority ကို configure, Cisco shortcut နဲ့ root bridge ကို configure, ရလာတဲ့ tree ကို စစ်ပါ။
+L09.006	Configure လုပ်ရမယ့် priority — VLAN 10 သာ
+L09.012	root, အဆင့် 5 မတိုင်ခင်
+L09.014	→ အဆင့် 5 ပြီးရင် 16384 ဖြစ်
+L09.018	root နဲ့ အဝေးဆုံး
+L09.019	Sheet ရဲ့ နံပါတ်အတိုင်း အဆင့်များ
+L09.020	Lab 08 file ကို ဖွင့်။
+L09.021	1 မိနစ် စောင့် ဒါမှမဟုတ် Fast Forward Time။
+L09.022	အထက်က VLAN 10 priority လေးခု configure။ ထပ်စောင့်။
+L09.024	SW2 ပေါ်: <code>spanning-tree vlan 10 root primary</code>။ ထပ်စောင့်။
+L09.027	အတည်ပြုထားတဲ့ ဆင်ခြင်ချက် key
+L09.028	<b>Q1 · VLAN 10 priority</b> — SW1 <b>20490</b> · SW2 <b>24586</b> · SW3 <b>32778</b> · SW4 <b>40970</b>။ Configure + 10, comma မပါ။
+L09.029	<b>Q2 · VLAN အလိုက် root</b> — VLAN 1 → <b>SW1</b>, VLAN 10 → <b>SW1</b>။ နိုင်သူတူ, အကြောင်းနှစ်မျိုး: VLAN 1 ကို မထိလို့ အားလုံး 32769 မှာ တူပြီး MAC အနိမ့်ဆုံး နိုင်; VLAN 10 မှာ priority တွေရှိပြီး SW1 က အနိမ့်ဆုံး ကိုင်ထားတယ်။
+L09.030	<b>Q3 · Port role, VLAN 10, <code>root primary</code> မတိုင်ခင်</b>
+L09.067	Root SW1 → သူ့ port အားလုံး Designated။ SW2 ရဲ့ တန်းတူလမ်း နှစ်ခုကို sender port ID (128.1 က 128.2 ကို နိုင်) နဲ့ ခွဲ → Fa0/4 Root, Fa0/3 block။ SW3 နဲ့ SW4 နှစ်ခုလုံး root ကို 38 နဲ့ ရောက်။ SW3–SW4 မှာ BID ပိုနိမ့်တာ နိုင်: SW3 (32778) က SW4 (40970) ကို နိုင်လို့ Fa0/8 Designated, Fa0/10 block။ Blocked = 5 − 3 = 2 ✓
+L09.068	<b>Q4 · VLAN 1 နဲ့ VLAN 10 ပုံစံတူလား?</b> — <b>False</b>။ Root နှစ်ခုလုံး SW1 ဖြစ်နေပေမဲ့ SW3–SW4 link က ပြောင်းပြန်: VLAN 1 က MAC နဲ့ ခွဲ (SW4 နိုင်, SW3 Fa0/8 block); VLAN 10 က priority နဲ့ ခွဲ (SW3 နိုင်, SW4 Fa0/10 block)။
+L09.069	<b>Q5 · SW2 ပေါ် <code>root primary</code> ပြီးနောက် root</b> — VLAN 1 → <b>SW1</b> (မထိ), VLAN 10 → <b>SW2</b>။
+L09.070	<b>Q6 · SW2 ရဲ့ VLAN 10 priority အခု</b> — <b>16394</b>, ဆိုလိုတာ configure 16384။
+L09.071	စည်းမျဉ်း: လက်ရှိ priority အနိမ့်ဆုံးက 24576 <b>အထက်</b>ဆိုရင် 24576 ယူ; မဟုတ်ရင် <b>သူ့အောက် 4096</b> သွား။ SW1 က 20480 ကိုင်ထားပြီး 24576 အထက် မဟုတ်လို့ SW2 က 20480 − 4096 = 16384 ယူ → 16394 ပြ။ Lab ထဲမှာ အလွဲများဆုံး မေးခွန်း။
+L09.072	<b>Q7 · <code>root primary</code> ထပ် run — priority အခု?</b> — <b>16394, မပြောင်း</b>။ Command က အကြိမ်တိုင်း တခြား switch တွေနဲ့ ပြန်တွက်တယ်; <b>စုပေါင်းမဟုတ်ဘူး</b>။ အနိမ့်ဆုံး ပြိုင်ဘက်က SW1 20480 ဖြစ်နေဆဲလို့ အဖြေက 20480 − 4096 ပဲ။
+L09.073	<b>Q8 · Port role, VLAN 10, <code>root primary</code> ပြီးနောက်</b>
+L09.110	Root က အခု SW2, ဒါကြောင့် SW2 port လေးခုလုံး Designated။ SW1 က သူ့ link နှစ်ခုကြား ရွေး — sender SW2 Fa0/3 (128.3) က Fa0/4 (128.4) ကို နိုင်ပြီး အဲ့ cable က SW1 Fa0/2 ပေါ် ကျလို့ Fa0/2 Root, Fa0/1 block။ Q3 ရဲ့ မှန်ကြည့်ပုံ တိတိ။ SW3 နဲ့ SW4 က Fa0/7 နဲ့ Fa0/9 ကို ဆက်ထား, အခု root ဆီ တိုက်ရိုက် cost 19; SW3–SW4 တူညီမှု မပြောင်း။
+L09.111	ပြန်စစ်ရမယ့်အချက်များ
+L09.112	Priority က <b>4096 ရဲ့ ဆတိုးကိန်း</b> ဖြစ်ရမယ်။ 20000 ကို ငြင်း; 20480 ကို လက်ခံ။
+L09.113	<b>ပြတာ = configure + VLAN ID။</b> Priority မေးခွန်းတိုင်း ဒါကို ဖုံးထားတယ်။ VLAN 10 အတွက် 16384 → 16394။
+L09.114	<code>root primary</code> = "လက်ရှိ အနိမ့်ဆုံး 24576 အထက် → 24576 ယူ, မဟုတ်ရင် အနိမ့်ဆုံး − 4096", တစ်ခါပဲ တွက်, ဘယ်တော့မှ မစု။ <code>root secondary</code> က 28672 မှာ အမြဲ ကျတယ်။
+L09.115	VLAN 10 အတွက် priority ပြောင်းတာက VLAN 1 ကို လုံးဝ မထိဘူး။ မေးခွန်းက ဘယ် VLAN အကြောင်းလဲ အမြဲ စစ်ပါ။
+L09.116	Tie-break အစဉ် ဘယ်တော့မှ မပြောင်း: <b>cost → sender BID → sender port priority → sender port number</b>။
+L10.001	Topology ပြောင်းလဲမှုနဲ့ STP
+L10.002	STP · Convergence · PortFast · Packet Tracer
+L10.003	တမင် ဖျက်ပြီး ပြန်ကောင်းချိန်ကို တိုင်း။ 15+15 စက္ကန့် forward-delay ကို slide ပေါ်က ဂဏန်းကနေ မျက်မြင် ဖြစ်ပျက်တာအဖြစ် ပြောင်းပေးတဲ့ စမ်းသပ်မှု ငါးခု။
+L10.005	STP က topology change ကို ဘယ်လို တုံ့ပြန်လဲ ကြည့်, ကူးပြောင်းချိန် <i>အတွင်း</i> port state တွေ စစ်, PortFast က access port မှာ ဘာကြောင့် ရှိသင့်လဲ ရှင်းပြပါ။
+L10.007	Lab 09 file <b>အဆင့် 5 ပြီးနောက်</b> · SW1 20480 · <b>SW2 16384 (root)</b> · SW3 32768 · SW4 40960
+L10.018	PCB ကို အရင်ထည့်, တစ်မိနစ်စောင့်, ပြီးရင် မစခင် priority လေးခုလုံးကို ပုံနဲ့ ပြန်စစ် — tree က သင်ထင်တာ မဟုတ်ရင် lab တစ်ခုလုံး အဓိပ္ပာယ်မဲ့တယ်။
+L10.019	Baseline — စမ်းသပ်မှု 1 မတိုင်ခင် ဒါကို အတည်ပြု
+L10.020	စမ်းသပ်မှု ငါးခု
+L10.022	29 s အတွင်း ဖတ်
+L10.024	PCA ကို <b>off</b> → <b>on</b>
+L10.026	Fa0/11 က <b>LIS → LRN → FWD</b> တွား, port သေ ~30 s
+L10.027	Fa0/11 ပေါ် <code>spanning-tree portfast</code>, ထပ်လုပ်
+L10.029	Fa0/11 က <b>ချက်ချင်း FWD</b> — PortFast အတွက် အကြောင်းပြချက် တစ်ခုလုံး
+L10.030	ကြည့်ရုံ
+L10.032	Fa0/9 <b>Root FWD</b> · Fa0/10 <b>Altn BLK</b>
+L10.035	Fa0/10 က <b>Root</b> ဖြစ်လာ, LIS → LRN ≈ 30 s ဖြတ်
+L10.038	Fa0/9 က ကူးပြောင်းနေဆဲ Root ပြန်ယူ (<b>LIS ဒါမှမဟုတ် LRN</b>, capture အချိန်ပေါ် မူတည်); Fa0/10 က <b>Altn BLK</b> ကို ချက်ချင်း ကျ
+L10.039	အပိုင်းတွေကြား အနည်းဆုံး တစ်မိနစ် စောင့်။ အဆုံးမှာ switch လေးခုလုံးရဲ့ running configuration ကို save ပြီး Packet Tracer project ကို filename အသစ်နဲ့ save; LAB 11 က ဒီ file ကနေ စတယ်။
+L10.040	<b>29 စက္ကန့် window ကို ဖမ်းခြင်း</b> <b>1.</b> Show command ကို ရိုက်ထားပေမဲ့ <b>Enter မနှိပ်ပါနဲ့</b> — event ကို trigger လုပ်, ပြန်လာ, Enter နှိပ်။ <b>2.</b> shut / no-shut အတွဲအတွက် config mode ထဲမှာပဲနေပြီး <code>do show spanning-tree vlan 10</code> သုံး — ရွှေ့စရာ မလို။ <b>3.</b> Window အတွင်း Fast Forward Time <b>ဘယ်တော့မှ</b> မနှိပ်ပါနဲ့; 30 s ခုန်ပြီး FWD ပေါ် ကျသွားမယ်။ အပိုင်းတွေ <i>ကြား</i>မှာ နှိပ်ပါ။ <b>4.</b> <code>no shutdown</code> ပြီးနောက် show မလုပ်ခင် <b>5 စက္ကန့်လောက် စောင့်</b>။ Link တက်ဖို့ ခဏလိုပြီး SW2 ရဲ့ နောက် hello မရောက်မချင်း Fa0/9 ပိုကောင်းကြောင်း SW4 မသိနိုင်ဘူး။ ချက်ချင်းလုပ်ရင် <code>Fa0/9 Desg LIS</code> / <code>Fa0/10 Root FWD</code> ကို ဖမ်းမိမယ် — တကယ့် snapshot ပေမဲ့ မေးနေတာ မဟုတ်ဘူး။
+L10.042	အတည်ပြုထားတဲ့ ဆင်ခြင်ချက် key
+L10.045	Fa0/11 role · state
+L10.047	Fa0/11 role · state
+L10.049	Fa0/9 role · Fa0/10 role · Fa0/9 state · Fa0/10 state
+L10.051	Fa0/10 role · state
+L10.053	Fa0/9 role · Fa0/10 role · Fa0/9 state · Fa0/10 state
+L10.055	ဒီ capture ဥပမာက ကူးပြောင်းမှု စစ်ချက် သုံးခုအတွက် <b>LRN</b> ပြတယ်။ ရင်းမြစ်က 29 စက္ကန့်အတွင်း ဖတ်ခိုင်းလို့ ပိုစောတဲ့ capture က LIS ပြနိုင်သေးတယ်: Listening က ပထမ 15 စက္ကန့်, Learning က နောက် 15။ Device တကယ်ပြတာကို မှတ်ပါ။ Role ကို state နဲ့ သီးခြား တွက်လို့ Fa0/9 က Learning ဖြစ်နေဆဲ <b>Root</b> လို့ ဖတ်ရနိုင်တယ်။
+L10.056	ပြန်စစ်ရမယ့်အချက်များ
+L10.057	Status code: <b>LIS</b> listening · <b>LRN</b> learning · <b>FWD</b> forwarding · <b>BLK</b> blocking။ Role code: <b>Root</b> · <b>Desg</b> · <b>Altn</b>။ Output က ပုံနှိပ်တဲ့အတိုင်း အတိုကောက်ကို အတိအကျ ရိုက်ပါ။
+L10.058	<b>Role နဲ့ state က သီးခြား။</b> BPDU သင်္ချာက ပြောတာနဲ့ port က Root ချက်ချင်းဖြစ်ပြီး <i>အဲ့နောက်မှ</i> forward ခွင့်ရဖို့ 30 s ကုန်တယ်။
+L10.059	စမ်းသပ်မှု 5 က အဓိက ရိုက်ချက်: <code>Fa0/9 Root LRN</code> နဲ့ <code>Fa0/10 Altn BLK</code> တချိန်တည်းဆိုတာ SW4 မှာ <b>root ဆီ forwarding လမ်း လုံးဝ မရှိဘူး</b>။ PCB က 30 စက္ကန့် ပြတ်နေတယ်။
+L10.060	PortFast က <b>host port မှာသာ</b> ရှိသင့်တယ်။ Switch-to-switch link မှာ loop check ကို ကျော်ပြီး loop ဆောက်တယ် — ဒါကြောင့် BPDU Guard နဲ့ တွဲသုံးတယ်။
+L10.061	Direct link failure (စမ်းသပ်မှု 4) က 30 s ကုန်: Max Age မစောင့်ရ, 15 + 15 သက်သက်။ <i>Indirect</i> failure က 20 s Max Age ထပ်ပေါင်း — 50 s ဂဏန်းက ဒါ, BackboneFast ဖယ်ရှားတာလည်း ဒါ။
+L10.062	<b>RSTP ရှိရတဲ့ အကြောင်း ဒါပဲ</b>Link flap တိုင်း 30 စက္ကန့် အမှောင်ကျတာ ခေတ်မီ network မှာ လက်မခံနိုင်ဘူး။ 802.1w က timer တွေကို proposal/agreement handshake နဲ့ အစားထိုးပြီး တစ်စက္ကန့်အောက် converge ဖြစ်တယ် — PortFast ကိုလည်း <b>edge port</b> လို့ခေါ်တဲ့ ပထမတန်း အယူအဆ အဖြစ် ပြောင်းတယ်။ Topic 13 က ဒီကနေ ဆက်တယ်။

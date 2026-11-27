@@ -1,0 +1,95 @@
+# LAB 03-05
+L03.002	VTPv2 · Server · Client · Transparent
+L03.003	Switch လေးခု, mode သုံးမျိုး။ VLAN တစ်ခုချင်း ဖန်တီးပြီး ဘယ်မှာ ပေါ်လဲ, ဘယ်မှာ မပေါ်လဲ အတိအကျ ကြည့်ပါ။
+L03.005	VTP server, client နဲ့ transparent mode တွေ configure လုပ်ပြီး show command တွေနဲ့ ပျံ့နှံ့မှုကို စစ်ပါ။ Lab ကို သီးခြား စမ်းသပ်မှု ငါးခုအဖြစ် ဒီဇိုင်းထားတယ် — တစ်ခုစီက switch မတူပေါ်မှာ VLAN ဖန်တီးပြီး ဘယ်ကို ရောက်သွားလဲ မေးတယ်။
+L03.006	Topology — ထပ် 4 ထပ် အဆောက်အဦ
+L03.027	Domain <b>ENG</b> · password <b>261434</b> · လေးခုလုံးမှာ VTP <b>version 2</b>။ Catalyst 2960။
+L03.028	Sheet ရဲ့ နံပါတ်အတိုင်း အဆင့်များ
+L03.029	ပုံထဲက trunk interface တွေ configure။
+L03.030	Switch အားလုံး: VTP <b>version 2</b>, ပုံထဲက mode, domain <b>ENG</b>, password <b>261434</b>။
+L03.031	<b>swA</b> ပေါ်: VLAN 30 <b>bachelor</b> နဲ့ VLAN 40 <b>grad</b> ဖန်တီး။ လေးခုလုံးမှာ စစ်။
+L03.032	<b>swC</b> ပေါ်: VLAN 100 <b>faculty</b> ဖန်တီး။ လေးခုလုံးမှာ စစ်။
+L03.033	Show command တွေနဲ့ VTP ကို စစ်။
+L03.034	Switch အားလုံးမှာ VLAN စစ် → <b>Q1–4</b> ဖြေ။
+L03.035	<b>swD</b> ပေါ်: VLAN 50 <b>guests</b> ဖန်တီး → <b>Q5–8</b> ဖြေ။
+L03.036	<b>swC</b> ပေါ်: VLAN 200 <b>CMU</b> ဖန်တီး → <b>Q9–12</b> ဖြေ။
+L03.037	<b>swB</b> ပေါ်: VLAN 80 <b>visitors</b> ဖန်တီး → <b>Q13</b> ဖြေ။
+L03.039	တကယ်ဘာဖြစ်လဲ — lab တစ်ခုလုံး ဇယားတစ်ခုတည်းမှာ
+L03.067	ငြင်းပယ် — လုံးဝ ဖန်တီးလို့ မရ
+L03.068	swC က ကိုယ့် VLAN တွေကို private ထားပေမဲ့ တခြား switch တွေရဲ့ advertisement တွေကို ကိုယ့်ကိုဖြတ်ပြီး ဆက်ပို့ဆဲ။
+L03.069	ပြန်စစ်ရမယ့်အချက်များ
+L03.070	<b>Client mode က VLAN မဖန်တီးနိုင်ဘူး။</b> swB က <code>VTP VLAN configuration not allowed when device is in CLIENT mode.</code> နဲ့ ဖြေတယ်။ Q13 တစ်ခုလုံး ဒါပဲ။
+L03.071	Transparent = local VLAN database, <b>revision က အမြဲ 0</b>, ဒါပေမဲ့ ကိုယ့် domain အတွက် advertisement တွေကို relay လုပ်တယ်။
+L03.072	Server နှစ်ခုလုံး ဖန်တီးနိုင်ပြီး ပြောင်းလဲမှုတိုင်း <b>revision number ကို တိုးတယ်</b>။ Domain ထဲမှာ revision အမြင့်ဆုံး နိုင်တယ် — configure မှားထားတဲ့ switch က production VLAN database ကို ဖျက်ပစ်နိုင်တာ ဒီလိုပဲ။
+L03.073	Domain name နဲ့ password က <b>အတိအကျ</b> ကိုက်ရမယ်, case-sensitive, မဟုတ်ရင် ဘာမှ မပျံ့ဘဲ error လည်း မပေါ်ဘူး။
+L03.074	VTP က <b>VLAN database</b> ကိုပဲ သယ်တယ်။ Port assignment ကို ဘယ်တော့မှ မသယ်ဘူး — <code>switchport access vlan</code> က အမြဲ local။
+L03.075	Mode, domain, revision နဲ့ version အားလုံး <code>show vtp status</code> မှာ ရှိတယ်။ တစ်ချက်ကြည့်ရုံနဲ့ ဖတ်တတ်အောင် သင်ပါ။
+L03.076	<b>လက်တွေ့ကမ္ဘာမှာ</b>Network အများစု အခု VTP transparent run ဒါမှမဟုတ် VTP ကို လုံးဝ ပိတ်ထားတယ်။ Revision မြင့်ပြီး database ဟောင်းနေတဲ့ switch တစ်ခုကို စေတနာကောင်းတဲ့ technician တစ်ယောက် ထိုးလိုက်ရင် campus တစ်ခုလုံးက VLAN တိုင်းကို ဖျက်ပစ်နိုင်တယ်။ ဒီ lab က feature လောက် ပျက်ကွက်ပုံကိုလည်း သင်ပေးနေတာ။
+L04.001	LACP နဲ့ EtherChannel
+L04.002	LACP · EtherChannel · Catalyst 3650
+L04.003	Switch နှစ်ခုကြား cable သုံးချောင်း။ မစည်းခင် STP က နှစ်ချောင်းကို လွှင့်ပစ်တယ်။ စည်းပြီးနောက် သုံးချောင်းလုံး traffic သယ်တယ်။ ကြိုးတူ, bandwidth သုံးဆ။
+L04.005	LACP သုံးပြီး EtherChannel configure, show command တွေနဲ့ စစ်, ပြီးရင် — တကယ့်သင်ခန်းစာ — EtherChannel က Spanning Tree ကို ဘာလုပ်လဲ ကြည့်ပါ။
+L04.010	bundle member 1
+L04.013	bundle member 2
+L04.016	bundle member 3
+L04.019	host port · VLAN 100
+L04.022	Catalyst <b>3650</b> — multilayer switch။ VLAN <b>100</b> နာမည် <b>Net</b>။ PC တွေကို <b>IP address မပေး</b>; VLAN 100 ကို active ဖြစ်စေဖို့သက်သက် ရှိတာ။
+L04.023	<b>ဘာမှ မ configure ခင်</b>3650 က power slot ဗလာနဲ့ boot တက်တယ်။ Switch ရဲ့ <b>Physical</b> tab ဖွင့်ပြီး <b>power supply module</b> ကို bay ဗလာထဲ ဆွဲထည့်, မဟုတ်ရင် device ဘယ်တော့မှ မတက်ဘူး။ Production မှာ redundancy အတွက် module နှစ်ခု ထည့်တယ်။
+L04.024	အဆင့် 1 — မစည်းခင် STP ကို ကြည့်
+L04.025	Switch ကြား link သုံးခုကို <b>trunk</b> port အဖြစ် configure, command ရှိရင် dot1q encapsulation နဲ့။
+L04.026	နှစ်ခုလုံးမှာ VLAN <b>100</b> နာမည် <b>Net</b> ဖန်တီး။ Lab 03 ကို ပြန်လှန်ချင်ရင် VTP (domain <b>netdes</b>, password <b>261434</b>) သုံးနိုင်တယ်။
+L04.027	Switch နှစ်ခုလုံးမှာ <code>Gi1/0/21</code> → VLAN 100 ထဲ access port။ PC တွေမှာ IP မထည့်။
+L04.028	SWA ပေါ်: <code>spanning-tree vlan 100 root primary</code>, ပြီးရင် <b>Fast Forward Time ×4</b> နှိပ်။
+L04.029	SWB ပေါ်: <code>show spanning-tree vlan 100</code> run ပြီး <b>Sts</b> column ဖတ်။
+L04.031	<b>မြင်ရမှာ</b>Parallel trunk သုံးခုက loop ဖြစ်လို့ STP က <b>တစ်ခုတိတိ</b>ကို forward ထားပြီး ကျန်နှစ်ခုကို block လုပ်တယ်။ SWB မှာ <code>Root FWD</code> တစ်ခုနဲ့ <code>Altn BLK</code> နှစ်ခု ပြတယ်။ ငွေပေးဝယ်ထားတဲ့ cable ရဲ့ သုံးပုံနှစ်ပုံ ဘာမှမလုပ်ဘူး — EtherChannel ဖြေရှင်းဖို့ ရှိတဲ့ ပြဿနာ ဒါပဲ။
+L04.032	အဆင့် 2 — စည်း
+L04.033	Link သုံးခုလုံးကို <b>LACP</b> နဲ့ EtherChannel ဆောက်: SWA <b>active</b> mode, channel-group <b>3</b>; SWB <b>passive</b> mode, channel-group <b>4</b>။
+L04.034	<b>Port-Channel</b> interface အသစ်တွေကို trunk အဖြစ် configure, ရရင် dot1q။
+L04.035	Packet Tracer က Port-Channel ကို up မလုပ်နိုင်ရင် — save, ပိတ်, ပြန်ဖွင့်။ သိပြီးသား bug, သင့် config မဟုတ်ဘူး။
+L04.036	Fast Forward Time <b>×4</b>။ STP က bundle ကို forwarding ဆီ ရွှေ့ဖို့ ~30 s လိုဆဲ။
+L04.037	Show command တွေနဲ့ စစ်။
+L04.039	▸ config အပြည့် — switch နှစ်ခုလုံး
+L04.040	စစ်ဆေး — Packet Tracer က command နှစ်ခုပဲ ထောက်ပံ့
+L04.041	<b>Lab ရဲ့ အဓိကအချက်, တစ်ကြောင်းတည်းနဲ့</b><code>show spanning-tree vlan 100</code> ကို အရင်နဲ့ အပြီး run။ အရင်: physical port သုံးခု, တစ်ခု forwarding, နှစ်ခု blocked။ အပြီး: <b>logical port တစ်ခု</b> <code>Po4</code>, forwarding, link သုံးခုလုံးရဲ့ bandwidth သယ်။ Interface တစ်ခုတည်းလို့ မြင်တဲ့ bundle ကနေ STP က loop မဖန်တီးနိုင်ဘူး။
+L04.042	ပြန်စစ်ရမယ့်အချက်များ
+L04.043	<b>Channel-group number တွေက local အဓိပ္ပာယ်ပဲ ရှိတယ်။</b> SWA က 3, SWB က 4 သုံးပြီး bundle ဖြစ်ဆဲ။ LACP mode တွေပဲ ကိုက်ရမယ်။
+L04.044	LACP mode အတွဲ: <b>active+passive ✓</b>, active+active ✓, <b>passive+passive ✗</b> (ဘယ်သူမှ စကားမစ)။
+L04.045	LACP က IEEE standard <b>802.3ad</b>; PAgP က Cisco-only ညီမျှ။ <code>on</code> mode က protocol လုံးဝ မသုံးဘဲ တစ်ဖက်ကို configure မှားရင် loop ကို ပျော်ပျော်ရွှင်ရွှင် ဆောက်လိမ့်မယ်။
+L04.046	Member port တိုင်း speed, duplex, mode (access/trunk) နဲ့ allowed VLAN ကိုက်ရမယ် — မကိုက်ရင် အဲ့ port က bundle ထဲကနေ တိတ်တဆိတ် ထွက်သွားတယ်။
+L04.047	<b>Port-channel</b> interface ပေါ် သုံးတဲ့ configuration က member တွေဆီ ပျံ့; member တစ်ခုတည်းကို ပြောင်းရင် bundle ထဲကနေ ခွဲထွက်သွားတယ်။
+L04.048	မှတ်မိရမယ့် Sts flag: <b>SU</b> = Layer 2 နဲ့ သုံးနေ, <b>P</b> = bundle ထဲ, <b>D</b> = down, <b>s</b> = suspended။
+L05.001	Inter-VLAN Routing
+L05.002	Router-on-a-Stick · Layer 3 Switch · OSPF
+L05.003	ဘယ်တစ်ခြမ်းက router-on-a-stick နဲ့ route လုပ်တယ်။ ညာတစ်ခြမ်းက Layer 3 switch ထဲက SVI တွေနဲ့ route လုပ်တယ်။ OSPF က နှစ်ခြမ်းကို ကပ်ပေးတယ်။ Lab တစ်ခု, နည်းလမ်း နှစ်ခုလုံး, ဘေးချင်းယှဉ်။
+L05.005	Inter-VLAN routing ကို နည်းလမ်း နှစ်မျိုးနဲ့ configure, router ဘက်မှာ IPv6 နဲ့ OSPFv3 ထည့်, VLAN လေးခုလုံးကြား end-to-end connectivity စစ်ပါ။
+L05.006	Topology &amp; addressing
+L05.013	Gateway ရှိတဲ့နေရာ
+L05.030	PC1 နဲ့ PC2 က IPv6 <b>Automatic</b> (router ဆီက SLAAC) လည်း ယူတယ်။ Router-to-switch link: rC <b>192.168.100.1/30</b> ↔ swB <b>192.168.100.2/30</b>။
+L05.031	Sheet ရဲ့ နံပါတ်အတိုင်း အဆင့်များ
+L05.032	Packet Tracer 9.0 မှာ <code>2026CPE434Lab05InterVLANBase.pkt</code> ဖွင့်။
+L05.033	PC လေးလုံးရဲ့ address နဲ့ gateway အားလုံး ထည့်။ PC1 နဲ့ PC2 မှာ IPv6 = <b>Automatic</b> လည်း ထား။
+L05.034	<b>swA</b> — Layer 2 သက်သက်: VLAN 10 နဲ့ 20 ဖန်တီး, Fa0/1 နဲ့ Fa0/2 ကို အဲ့ထဲ access port, router ဆီ <b>Gi0/1 ကို trunk</b>။
+L05.035	<b>rC</b> — router-on-a-stick: G0/1 (the /30) ကို address ပေး, G0/0 နဲ့ G0/1 <b>နှစ်ခုလုံး</b> <code>no shutdown</code>, ပြီးရင် subinterface နှစ်ခု ဆောက်, ပြီးရင် area 0 မှာ OSPF နဲ့ OSPFv3။
+L05.036	<b>swB</b> — Layer 3 switch: VLAN 30 နဲ့ 40 ဖန်တီး, access port, gateway အဖြစ် <b>SVI</b>, Gi1/0/24 ကို <b>routed port</b> အဖြစ်ပြောင်း, <code>ip routing</code> ဖွင့်, OSPF run။
+L05.037	Sheet ကို ဖြေ။ <b>Q6 ကစပြီး PC တိုင်းကနေ PC တိုင်းကို 300 စက္ကန့်အတွင်း ping</b> — မေးခွန်းတချို့ MAC address table ကို ဖတ်ပြီး entry တွေ 300 s ပြီးရင် age out ဖြစ်တယ်။
+L05.038	ရွေးချယ်ခွင့်: PC3/PC4 မှာ IPv6 နဲ့ swB မှာ OSPFv3 ကို ကိုယ်ပိုင် scheme နဲ့ ထည့်။
+L05.039	▸ config အပြည့် — rC, router-on-a-stick
+L05.040	▸ config အပြည့် — swB, Layer 3 switch
+L05.041	▸ config အပြည့် — swA, Layer 2 သာ
+L05.042	စစ်ဆေး — ဒီအစဉ်အတိုင်း
+L05.045	ရှာရမှာ
+L05.048	Neighbour တစ်ခု, state <code>FULL</code>။ ဒါမဖြစ်မချင်း ဘာမှ အလုပ်မလုပ်ဘူး။
+L05.051	swB ဆီက သင်ထားတဲ့ 192.168.30.0 နဲ့ .40.0 အတွက် <code>O</code> route များ။
+L05.054	192.168.10.0 နဲ့ .20.0 အတွက် <code>O</code> route များ, ကိုယ့် SVI တွေအတွက် <code>C</code>။
+L05.057	Subinterface နှစ်ခုလုံး <code>up up</code>။ Subinterface down ဆိုတာ များသောအားဖြင့် G0/0 ကိုယ်တိုင် <code>no shutdown</code> မလုပ်ရသေးလို့။
+L05.060	Link-local <code>FE80::FACE:10</code> နဲ့ global <code>CAFE:1::1</code> နှစ်ခုလုံး ရှိ။
+L05.063	Q6 ကစပြီး ဒါကို ဖတ်တယ် — အရင် အားလုံး ping, entry တွေ <b>300 s</b> ပြီးရင် သက်တမ်းကုန်။
+L05.064	ပြန်စစ်ရမယ့်အချက်များ
+L05.065	<b>Router-on-a-stick vs SVI။</b> Tag ပါ subinterface တွေ သယ်တဲ့ physical port တစ်ခု vs routing ASIC ရှိပြီးသား switch ထဲက virtual interface များ။ ရလဒ်တူ, performance အလွန်ကွာ။
+L05.066	Subinterface number (<code>.1010</code>) က <b>အလှသက်သက်</b>။ အရေးကြီးတာက <code>encapsulation dot1Q 10</code> — အဲ့ number က VLAN နဲ့ ကိုက်ရမယ်။
+L05.067	Layer 3 switch ပေါ် <code>ip routing</code> က default off။ မပါရင် SVI တွေ up ပေမဲ့ သူတို့ကြား ဘာမှ route မလုပ်ဘူး။
+L05.068	<code>no switchport</code> က switchport ကို IP တိုက်ရိုက်ကိုင်နိုင်တဲ့ routed port အဖြစ် ပြောင်းတယ်။
+L05.069	ချေးယူစရာ IPv4 address မရှိရင် OSPFv3 က <b>router-id ကို manual configure လုပ်ဖို့ လိုတယ်</b>။
+L05.070	/30 က သုံးလို့ရတဲ့ address နှစ်ခုတိတိ — .1 နဲ့ .2 — ပေးတယ်, point-to-point link အတွက် တိတိကျကျ။
+L05.071	PC1/PC2 က IPv6 ကို <b>SLAAC</b> နဲ့ ရတယ်, router က prefix ကို ကြော်ငြာလို့သာ အလုပ်ဖြစ်တာ။ PC မှာ address မပြရင် Packet Tracer ကို save/ပိတ်/ပြန်ဖွင့် — sheet က သတိပေးထားတဲ့ သိပြီးသား ထူးခြားချက်။
+L05.072	<b>လက်တွေ့ကမ္ဘာမှာ</b>Router-on-a-stick က budget နဲ့ Layer 2 switch ဝယ်ထားပြီး router ရှိပြီးသားဆိုရင် ဆောက်တာ။ VLAN 10 နဲ့ VLAN 20 ကြား packet တိုင်း trunk ကနေ တက်, router ထဲဝင်, cable တူကနေ ပြန်ဆင်း — ဒါကြောင့် အဲ့ link တစ်ခုက traffic ကို နှစ်ခါ သယ်တယ်။ ညာဘက် Layer 3 switch က box ထဲက မထွက်ဘဲ silicon ထဲမှာ line rate နဲ့ အလုပ်တူကို လုပ်တယ်။ ဒီ lab က ဘာအတွက် ငွေပေးနေလဲ အတိအကျ မြင်ရအောင် နှစ်ခုလုံးကို topology တစ်ခုထဲ ထည့်ထားတယ်။

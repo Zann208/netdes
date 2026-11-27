@@ -1,0 +1,144 @@
+# Subnet review, LAB 11-13
+subnet-review.002	IPv4 · prefix · လက်နဲ့တွက်
+subnet-review.003	ဝင်ခွင့်စစ်ဆေးချက်။ ဒီနောက်က lab တိုင်းက prefix တစ်ခုပေးပြီး ဘယ် address တွေ တရားဝင်လဲ ချက်ချင်း သိလိမ့်မယ်လို့ မျှော်လင့်တယ်။
+subnet-review.005	Address နဲ့ prefix ဘာမဆို ပေးရင် network address, broadcast address, သုံးလို့ရတဲ့ host range နဲ့ host အရေအတွက်ကို calculator မပါဘဲ ထုတ်ပါ။ ပြီးရင် ပြောင်းပြန်: host လိုအပ်ချက် ပေးရင် prefix ကို ရွေးပါ။
+subnet-review.006	အလွတ်ရရမယ့် ဇယား တစ်ခုတည်း
+subnet-review.008	Mask (နောက်ဆုံး octet)
+subnet-review.009	Block size
+subnet-review.010	သုံးလို့ရတဲ့ host
+subnet-review.011	Block size = 256 − mask octet။ သုံးလို့ရ = block − 2 (network + broadcast)။ /30 က host 2 ခုတိတိ ပေးလို့ router-to-router link တွေမှာ သုံးတယ် — Lab 05 ကြည့်ပါ။
+subnet-review.012	အဆင့် လေးဆင့် နည်းလမ်း
+subnet-review.013	<b>စိတ်ဝင်စားစရာ octet ကို ရှာ</b> — prefix က ဖြတ်သွားတဲ့ octet။ /25–/30 က octet 4 ကို ဖြတ်, /17–/24 က octet 3 ကို ဖြတ်။
+subnet-review.014	<b>Block size</b> = 256 − အဲ့ octet ရဲ့ mask တန်ဖိုး။
+subnet-review.015	Host address ကို ကျော်တဲ့အထိ 0 ကနေ <b>block အလိုက် ရေတွက်</b>။ မကျော်ခဲ့တဲ့ နောက်ဆုံး ဆတိုးကိန်းက <b>network address</b>။
+subnet-review.016	<b>Broadcast</b> = နောက် network − 1။ <b>သုံးလို့ရ</b> = network + 1 ကနေ broadcast − 1 အထိ။
+subnet-review.017	▸ နောက်ပိုင်း lab တွေကနေ ယူထားတဲ့ ဥပမာများ
+subnet-review.019	Mask ကို <b>/25</b> လို့ ရေးပေမဲ့ <code>255.255.255.128</code> လို့ ရိုက်တယ်။ Packet Tracer က PC တွေမှာ dotted ပုံစံ, <code>ip address</code> line တွေမှာ dotted ပုံစံ လိုချင်တယ်။
+subnet-review.020	Switch management IP က physical port ပေါ် မဟုတ်ဘဲ <b>interface vlan 1</b> ပေါ်မှာ နေတယ် — Lab 01 ကြည့်ပါ။
+subnet-review.021	/24 တူထဲက address နှစ်ခုက mask ပိုရှည်ရင် subnet တူထဲ အလိုလို မရှိဘူး။ Reachability ကို မယူဆခင် network address ကို အမြဲ တွက်ပါ။
+subnet-review.022	Point-to-point link တွေက /30 (တကယ့်ပစ္စည်းမှာ /31) ယူတယ်။ အဲ့မှာ /24 သုံးရင် address 252 ဖြုန်းတယ်။
+subnet-review.023	<b>ဘာကြောင့် အရေးကြီးလဲ</b>နောက်ဆက်တွဲ lab တိုင်း ဒါကို တိတ်တဆိတ် ယူဆတယ်။ /25 ကို /24 လို့ ဖတ်ရင် Lab 01 က ping မရဘူး။ /30 က ဘယ်ဘက်မှာမဆို မှားရင် Lab 05 ရဲ့ OSPF adjacency မဖြစ်ဘူး။ ဒီ lab တိုတာ ခေါင်းစဉ်မဟုတ်ဘဲ ဂိတ်ဖြစ်လို့။
+L11.001	Rapid Spanning Tree ကို configure လုပ်ခြင်း
+L11.002	RSTP · 802.1w · Compatibility · Packet Tracer
+L11.003	Link failure တူ, လေးကြိမ်, protocol ကိုပဲ ပြောင်း။ 30 စက္ကန့် ပြတ်တောက်မှု ဘာမှမရှိအထိ ပြိုကျတာကို ကြည့်ပါ — network တစ်ဝက်ပဲ upgrade လုပ်ထားရင် ဘာဖြစ်လဲလည်း ကြည့်ပါ။
+L11.005	RSTP က IEEE 802.1D နဲ့ backward compatible ဖြစ်ကြောင်း စစ်ပြီး နှစ်ခုရဲ့ convergence ကြာချိန်ကို ယှဉ်ပါ။ 802.1w အတွက် အကြောင်းပြချက်ကို slide နဲ့ မဟုတ်ဘဲ stopwatch နဲ့ ပြတဲ့ lab ပဲ။
+L11.006	<b>Lab sheet အကြောင်း မှတ်ချက်</b>Title slide မှာ "Lab 10 — Configure Rapid Spanning Tree" လို့ ရေးထားတယ်။ ယခင် deck ကနေ ပါလာတဲ့ စာလုံးပေါင်းမှား; Section 1 က "From Lab 10" လို့ ပြောလို့ ဒါက <b>Lab 11</b>။
+L11.007	Setup — Lab 10 ကနေ တိုက်ရိုက် ယူ
+L11.009	Lab 10 အဆုံးမှာ save ထားတဲ့ file ကို ဖွင့်။ <b>Interface တစ်ခုမှ shut down မကျန်စေနဲ့</b> — Lab 10 က SW4 Fa0/9 ပေါ် shut/no-shut cycle နဲ့ ပြီးခဲ့တယ်။ တစ်မိနစ်စောင့်ပြီး priority လေးခုလုံးကို ပုံနဲ့ ပြန်စစ်။
+L11.010	SW1 ပေါ် baseline — Section 1 က ဒါကို မေးတယ်
+L11.011	SW1 မှာ root ဆီ cost တူ link နှစ်ခု ရှိလို့ တူညီမှုကို <b>sender</b> ရဲ့ port ID နဲ့ ဖြေရှင်းတယ်။ SW2 ရဲ့ Fa0/3 (128.3) က Fa0/4 (128.4) ကို နိုင်ပြီး Fa0/3 က SW1 ရဲ့ Fa0/2 ပေါ် ကျလို့ <b>Fa0/2 က root port, Fa0/1 က alternate</b>။ အောက်က စမ်းသပ်မှုတိုင်း Fa0/2 ကို သတ်ပြီး Fa0/1 တာဝန်ယူတာ ကြည့်တယ်။
+L11.012	Section ငါးခု
+L11.017	baseline, ဘာမှ မပြောင်း
+L11.025	လေးခုလုံး
+L11.028	လေးခုလုံး
+L11.031	Reading တိုင်းကို event ရဲ့ <b>ပထမ 29 စက္ကန့်အတွင်း</b>, <b>SW1</b> ပေါ်, <b>VLAN 10</b> အတွက် ယူပါ။ Section တွေကြား တစ်မိနစ်အပြည့် စောင့်။
+L11.033	အတည်ပြုထားတဲ့ ဆင်ခြင်ချက် key
+L11.034	မေးခွန်းတိုင်းက ပထမ 29 စက္ကန့်အတွင်း <b>SW1</b>, <b>VLAN 10</b> ကို ဖတ်တယ်။
+L11.039	VLAN 10 အတွက် root bridge
+L11.041	Fa0/1 role · state
+L11.043	SW1 ပေါ်က protocol, <i>SW2 → RSTP ပြီးနောက်</i>
+L11.045	Fa0/1 role · state
+L11.047	Fa0/1 role · Fa0/2 role · Fa0/1 state · Fa0/2 state
+L11.049	Fa0/1 role · state
+L11.051	Fa0/1 role · Fa0/2 role · Fa0/1 state · Fa0/2 state
+L11.053	<b>Q4 က ထောင်ချောက်။</b> SW2 ကိုပဲ RSTP ပြောင်းထားလို့ မေးခွန်းက မေးနေတဲ့ SW1 က <b>ieee</b> ပဲ ပြနေဆဲ။ Switch မှားရဲ့ output ကို ဖတ်ရင် နိဂုံးမှား။ Protocol မေးခွန်း နှစ်ခုလုံးရဲ့ အဖြေ <b>ieee</b>။
+L11.054	<b>Q5 vs Q7 က lab တစ်ခုလုံး။</b> Event တူ, topology တူ။ SW1 က 802.1D မှာ ရှိနေဆဲဆို ရာထူးတိုးလာတဲ့ alternate က <b>LIS</b> ကို တွားဖြတ်; switch တိုင်း 802.1w ပေါ်ဆို <b>FWD</b> ဖြစ်ပြီးသား။ ပြတ်တောက်မှု 30 စက္ကန့် vs မရှိ။
+L11.055	<b>Q6 နဲ့ Q8 က မညီမျှမှုကို ပြတယ်။</b> Blocking ဆီ ရာထူးချတာ protocol နှစ်ခုလုံးမှာ ချက်ချင်း — blocking <i>ထဲ</i> ဝင်တဲ့လမ်းမှာ timer မရှိဘူး။ အချိန်ကုန်တာက ရာထူးတိုးတာ, 802.1D အောက်မှာသာ။
+L11.056	<b>Timing — Lab 10 ရဲ့ စည်းမျဉ်းကို ယူမလာနဲ့</b> ဒီ capture ဥပမာက <b>LIS</b> ပြတယ်; LAB 10 capture က <b>LRN</b> ပြတယ်။ 29 စက္ကန့် window အတွင်း နှစ်ခုလုံး ဖြစ်နိုင်တယ် — port က ပထမ 15 စက္ကန့် Listening, နောက် 15 စက္ကန့် Learning။ ကိုယ့် reading ကို မြန်မြန်ယူပြီး device တကယ်ပြတာကို အစီရင်ခံပါ။
+L11.057	RSTP ဘာကြောင့် ချက်ချင်းလဲ — mechanism နှစ်ခု
+L11.060	Alternate က LIS 15 s + LRN 15 s ဖြတ်
+L11.061	<b>Alternate က ကြိုတွက်ထားတဲ့ backup</b>, ချက်ချင်း forwarding ဆီ ပြောင်း — သိမ်းထားပြီးသား BPDU က လမ်းကြောင်း loop-free ဖြစ်ကြောင်း သက်သေပြ
+L11.063	Port တိုင်း 30 s အတူတူ ခံရ
+L11.064	Point-to-point link ကို ဖြတ်တဲ့ <b>Proposal / agreement handshake</b>: ဖလှယ်မှု တစ်ခု, ပြီးရင် forward
+L11.065	ပြန်စစ်ရမယ့်အချက်များ
+L11.066	Output ထဲက mode စကားလုံး: <b><code>ieee</code></b> = 802.1D/PVST+, <b><code>rstp</code></b> = rapid-PVST။ "ဒီ switch က ဘယ် protocol run နေလဲ" ကို ဒီစကားလုံး တစ်လုံးက ဖြေတယ်။
+L11.067	Cisco command က <code>spanning-tree mode <b>rapid-pvst</b></code> — "rstp" မဟုတ်ဘူး။
+L11.068	<b>Backward compatibility က switch အလိုက် မဟုတ်ဘဲ port အလိုက်။</b> Port တစ်ခုပေါ် legacy BPDU ကြားတဲ့ RSTP bridge က <i>အဲ့ port မှာသာ</i> 802.1D ကို ပြန်ကျတယ်။ Cisco က Type column မှာ <code>P2p <b>Peer(STP)</b></code> လို့ မှတ်တယ်။
+L11.069	ဆိုလိုတာ <b>တစ်ဝက် upgrade လုပ်ထားတဲ့ network က ရောနှော link တွေပေါ်မှာ အဟောင်းလောက် နှေးတယ်</b>။ Section 2 နဲ့ 3 ရဲ့ အဓိကအချက် တစ်ခုလုံး ဒါပဲ။
+L11.070	RSTP မှာ state သုံးခု — <b>Discarding, Learning, Forwarding</b> — ဒါပေမဲ့ Cisco က Sts column မှာ discarding ကို <code>BLK</code> လို့ ပုံနှိပ်ဆဲလို့ output က ရင်းနှီးပုံပေါ်တယ်။
+L11.071	RSTP port role တွေမှာ Root, Designated နဲ့ Alternate အပြင် <b>Backup</b> (segment တူပေါ် ဒုတိယ port) ထပ်ပါတယ်။
+L11.072	Rapid transition က <b>point-to-point</b> link လို, Cisco က full duplex ကနေ ခန့်မှန်းတယ်။ Half-duplex ဒါမှမဟုတ် shared link က RSTP အောက်မှာတောင် timer ကို ပြန်ကျတယ်။
+L11.073	<b>လက်တွေ့ကမ္ဘာမှာ</b>ဘယ်သူမှ 802.1D ကို ကိုယ်တိုင်ရွေးပြီး မ run တော့ဘူး — ဒါပေမဲ့ campus အများအပြား ရောနှောပြီး run နေတယ်, မေ့နေတဲ့ access switch တစ်ခုက mode မပြောင်းရသေးလို့။ ဒီ lab က အဲ့ဒါ ဘာကုန်ကျလဲ အတိအကျပြတယ်: လမ်းကြောင်းပေါ်က <i>နောက်ဆုံး</i> switch ကို မပြောင်းမချင်း upgrade က ဘာမှ မရဘူး။
+L12.001	Multiple Spanning Tree ကို configure လုပ်ခြင်း
+L12.003	VLAN နှစ်ဆယ်။ PVST+ က သီးခြား spanning tree နှစ်ဆယ် တွက်မယ်။ MST က နှစ်ခုအဖြစ် ချုံ့ပြီး network ရဲ့ တစ်ဝက်စီကို လမ်းမတူ ပို့ခွင့်ပေးတယ်။
+L12.005	MST ကို configure လုပ်ပြီး စစ်ပါ။ လမ်းတစ်လျှောက်: region ဆောက်, VLAN တွေကို instance နဲ့ map, instance တစ်ခုစီအတွက် root မတူ ရွေး, instance တစ်ခုကို instance အလိုက် cost နဲ့ link တစ်ခုကနေ လမ်းလွှဲ။
+L12.006	<b>ဒီ lab မှာ tool မတူ လိုတယ်</b> <b>GNS3 + GNS3 VM + Cisco IOU Layer 2 switch။</b> Packet Tracer မသုံးဘူး, သူ့ 2960 image က MST ကို မှန်မှန် မထောက်ပံ့ဘူး။ <br><br>Switch တွေကို <b>IOU1 ကနေ IOU4 အထိ အစဉ်လိုက်</b> ထည့်ပါ။ မှန်မှန်ထည့်ရင် ဒီ MAC address တွေ ရမယ် — root ရွေးကောက်ပွဲတွေ အဲ့ဒါပေါ် မူတည်လို့ ဘာမှ မ configure ခင် စစ်ပါ: <br><span class="mono">IOU1 aabb.cc00.<b>0100</b> · IOU2 aabb.cc00.<b>0200</b> · IOU3 aabb.cc00.<b>0300</b> · IOU4 aabb.cc00.<b>0400</b></span> <br>မကိုက်ရင် project ကို ဖျက်ပြီး အစဉ်လိုက် ပြန်ထည့်ပါ။ နောက်မှ ပြင်လို့ မရဘူး။
+L12.007	Topology — ထောင့်ဖြတ်တစ်ခုပါ လေးထောင့်
+L12.008	IOU1 အပေါ် · IOU2 ဘယ် · IOU4 ညာ · IOU3 အောက် · ထောင့်ဖြတ် IOU2 ↔ IOU4
+L12.012	ဘယ်အပေါ်
+L12.015	ညာအပေါ်
+L12.018	ဘယ်အောက်
+L12.021	ညာအောက်
+L12.025	— အဆင့် 6 က ချိုးဖျက်တဲ့ဟာ
+L12.028	Switch-to-switch link 5, switch 4 → <b>instance တစ်ခုလျှင် blocked port 2</b>။ STP lab တိုင်းနဲ့ ဂဏန်းတူ: link − (switch − 1)။
+L12.029	Sheet ရဲ့ နံပါတ်အတိုင်း အဆင့်များ
+L12.030	Switch လေးခုလုံးမှာ <b>VLAN 51–70</b> ဖန်တီး။
+L12.031	Switch ကြား link တိုင်းကို <b>trunk</b> အဖြစ် configure, command ရှိရင် dot1q encapsulation နဲ့။
+L12.032	လေးခုလုံးမှာ MST ကို <b>name <code>netdes</code></b>, <b>revision 1</b>, <b>instance 1 = VLAN 51–60</b>, <b>instance 2 = VLAN 61–70</b> နဲ့ configure။
+L12.033	<b>IOU2</b> က <b>instance 1</b> အတွက် root ဖြစ်။
+L12.034	<b>IOU4</b> က <b>instance 2</b> အတွက် root ဖြစ်။
+L12.035	<b>IOU2 e2/0</b> နဲ့ <b>IOU4 e2/1</b> ရဲ့ <b>instance 2</b> path cost ကို <b>10,000,000</b> သတ်မှတ်။
+L12.036	မေးခွန်းတွေ ဖြေ။
+L12.037	▸ config အပြည့်
+L12.038	စစ်ဆေး — ဒီအစဉ်အတိုင်း
+L12.040	အလုပ်ဖြစ်ကြောင်း ဘာက သက်သေပြလဲ
+L12.042	<b>ဒါကို လေးခုလုံးမှာ အရင် run ပါ။</b> Name, revision နဲ့ VLAN-to-instance map က <b>byte တိုင်း တူ</b>ရမယ်။ စာလုံးတစ်လုံး ကွာရင် အဲ့ switch က ကိုယ်ပိုင် region ဖြစ်သွားတယ်။
+L12.044	Instance သုံးခုလုံးကို တစ်ချက်ကြည့် — <b>MST0</b> (IST), <b>MST1</b>, <b>MST2</b> — root နဲ့ port တစ်ခုစီရဲ့ role နဲ့။
+L12.046	Root က <b>IOU2</b> ဖြစ်ရမယ်။ <code>This bridge is the root</code> ကို ရှာ။
+L12.048	Root က <b>IOU4</b> ဖြစ်ရမယ်, အဆင့် 6 ပြီးနောက် ထောင့်ဖြတ်က instance 2 ကို <b>မ</b>သယ်ရ။
+L12.050	Port တူကို instance တစ်ခုလျှင် တစ်ခါ စာရင်းပြ, တစ်ခုစီမှာ <b>cost မတူ, role လည်း မတူနိုင်</b>။ ဒီ command တစ်ခုက MST ရဲ့ အယူအဆ တစ်ခုလုံး။
+L12.052	10,000,000 cost တကယ် သက်ရောက်ကြောင်း အတည်ပြု။
+L12.053	မြင်ရမှာ, ဘာကြောင့်လဲ
+L12.054	<b>Instance နှစ်ဆယ် မဟုတ်ဘဲ သုံးခု ရှိတယ်။</b> MST0 က <b>IST</b> — အမြဲရှိပြီး map မလုပ်ထားတဲ့ VLAN တိုင်းကို သယ်တယ်, VLAN 1–50 နဲ့ 71–4094 အပါအဝင်။ MST1 က 51–60, MST2 က 61–70 သယ်တယ်။ VLAN နှစ်ဆယ်, သီးခြားတွက်ချက်မှု နှစ်ဆယ်အစား tree နှစ်ခု + IST။
+L12.055	<b>Physical topology တစ်ခုပေါ် root နှစ်ခု မတူ။</b> Instance 1 က IOU2 ဘက် ခေါက်, instance 2 က IOU4 ဘက် ခေါက်။ VLAN 51–60 နဲ့ VLAN 61–70 က cable တူကို ဖြတ်ပြီး တကယ်ကွဲတဲ့ လမ်းကြောင်းတွေ ယူတယ် — ဒါ <b>load sharing</b>, common tree တစ်ခုအစား MST ကို ဒုက္ခခံသုံးရတဲ့ အကြောင်း။
+L12.056	<b>အဆင့် 6 က သရုပ်ပြ။</b> IOU2–IOU4 ထောင့်ဖြတ်က root နှစ်ခုကြား အတိုဆုံး hop။ သူ့ instance-2 cost ကို <b>10,000,000</b> — default long-path cost ဘာမဆိုထက် အများကြီး မြင့် — သတ်မှတ်ရင် instance 2 ကို IOU1 ဒါမှမဟုတ် IOU3 ကနေ လမ်းလွှဲခိုင်းပြီး <b>instance 1 က ထောင့်ဖြတ်ကို ပုံမှန် cost နဲ့ ဆက်သုံး</b>တယ်။ Cable တစ်ချောင်း, cost နှစ်မျိုး, အပြုအမူ နှစ်မျိုး, instance အလိုက် ဆုံးဖြတ်။
+L12.057	Path cost ကို လက်ခံဘက်မှာ အကဲဖြတ်လို့ cost ကို အစွန်း <b>နှစ်ဖက်လုံး</b>မှာ သတ်မှတ်တယ်; တစ်ဖက်ကို စျေးပေါထားရင် switch နှစ်ခုက ထောင့်ဖြတ်အကြောင်း သဘောမတူဘူး။
+L12.058	ပြန်စစ်ရမယ့်အချက်များ
+L12.059	<b>Region ကို ဘာက ဖွဲ့လဲ။</b> Switch တိုင်းမှာ သုံးခု အတိအကျ ကိုက်ရမယ်: <b>name</b>, <b>revision number</b> နဲ့ <b>VLAN-to-instance map</b>။ Priority မဟုတ်, cost မဟုတ်။ <code>netdes</code> ကို <code>Netdes</code> လို့ ရိုက်မှားရင် ရိုးရိုး 802.1D ကနေ ပြောသလို အချင်းချင်း ပြောတဲ့ region နှစ်ခု ဖြစ်သွားမယ်။
+L12.060	<b>Instance 0 က IST</b>, ဖျက်လို့မရ။ Map မလုပ်ထားတဲ့ VLAN တိုင်း သူ့ပေါ် စီးတယ်။
+L12.061	MST က <b>RSTP</b> ပေါ် တည်ဆောက်ထားလို့ Lab 11 ရဲ့ rapid transition တွေကို အမွေဆက်ခံတယ် — proposal/agreement, alternate port တွေ ချက်ချင်း ရာထူးတိုး။
+L12.062	MST config က <b>staged</b>: <code>spanning-tree mst configuration</code> mode ထဲက မထွက်မချင်း <code>instance</code> line တွေ ဘာမှ မလုပ်ဘူး။ ထွက်တာနဲ့ အားလုံး တပြိုင်နက် သက်ရောက်ပြီး tree ပြန် converge ဖြစ်တယ်။
+L12.063	Root ရွေးကောက်ပွဲက instance အလိုက်: <code>spanning-tree <b>mst 1</b> root primary</code> က instance 1 ကိုပဲ ထိတယ်။
+L12.064	Path cost လည်း instance အလိုက်: <code>spanning-tree <b>mst 2</b> cost 10000000</code> က interface တူပေါ်က instance 1 ကို မထိဘူး။
+L12.065	MST က default <b>long (32-bit) path cost</b> နည်းလမ်း သုံးလို့ 10,000,000 က ဒီမှာ ဖြစ်နိုင်တဲ့ ဂဏန်း — 16-bit short cost ဟောင်းအောက်မှာ အများဆုံး 65,535။
+L12.066	Region အပြင်ကနေကြည့်ရင် region တစ်ခုလုံးက network ရဲ့ ကျန်တဲ့အပိုင်းအတွက် <b>bridge တစ်ခုတည်း</b>လို ပေါ်တယ်။
+L12.067	<b>လက်တွေ့ကမ္ဘာမှာ</b>PVST+ run နေတဲ့ VLAN 500 ပါ data centre က spanning-tree process 500 run နေပြီး switch CPU က တစ်ခုချင်းစီကို ခံစားရတယ်။ MST က uplink နှစ်ခုလုံး သုံးနေဆဲ tree နှစ်ခု သုံးခုအထိ လျှော့ပေးတယ် — VLAN တစ်ဝက် ဘယ်, တစ်ဝက် ညာ, ဘာမှ အလကားမဖြစ်။ ပေးရတာက region ထဲက switch တိုင်း တူညီစွာ configure လုပ်ရမယ်, ဒီ lab က အရင်ဆုံး စစ်ခိုင်းတဲ့ ပျက်ကွက်မှုက အဲ့ဒါပဲ။
+L13.002	DHCP · L3 Switch · Router-on-a-Stick · IPv6
+L13.003	VLAN နှစ်ခုကို multilayer switch ကနေ တိုက်ရိုက်, နောက်နှစ်ခုကို router-on-a-stick ကနေ ဝန်ဆောင်, allocation range အတိအကျနဲ့ client တိုင်းမှာ IPv6 SLAAC။
+L13.004	ရည်မှန်းချက် နဲ့ ရင်းမြစ် file
+L13.005	DHCP ကို Layer 3 switch ပေါ်မှာ အရင်, ပြီးရင် router-on-a-stick သုံးတဲ့ router ပေါ်မှာ configure ပြီး စစ်ပါ။ <code>2026CPE434Lab13DHCPTopo.pkt</code> ကို <b>Packet Tracer 9.0</b> နဲ့ ဖွင့်။ <b>swA</b> နဲ့ <b>rC</b> နှစ်ခုလုံးမှာ IPv6 routing ဖွင့်။
+L13.008	Device / interface
+L13.011	Layer 3 switch DHCP
+L13.018	Router-on-a-stick DHCP
+L13.027	DHCP plan — ဒီတန်ဖိုးတွေ အတိအကျ သုံး
+L13.029	Network / gateway
+L13.031	ခွင့်ပြု lease
+L13.039	IOS excluded-address range တွေက အစွန်း နှစ်ဖက်လုံး ပါဝင်တယ်။ DHCP pool နာမည်တွေက ပြထားတဲ့အတိုင်း စာလုံးသေး အတိအကျ။
+L13.040	အပိုင်း 1 — swA ပေါ် Layer 3 switch DHCP
+L13.041	VLAN 10 <b>DHL1</b> နဲ့ VLAN 20 <b>DHL2</b> ဖန်တီး။
+L13.042	IPv4 နဲ့ IPv6 routing ဖွင့်။
+L13.043	Gi1/0/1 ကို VLAN 10 access port, Gi1/0/2 ကို VLAN 20 access port လုပ်; နှစ်ခုလုံးမှာ PortFast ဖွင့်။
+L13.044	SVI VLAN 10 ကို <b>200.10.1.1/24</b> နဲ့ <b>CAFE:10::1/64</b> အဖြစ် configure။
+L13.045	SVI VLAN 20 ကို <b>200.20.1.1/24</b> နဲ့ <b>CAFE:20::1/64</b> အဖြစ် configure။
+L13.046	အထက်က range အတိအကျနဲ့ pool <b>vlnet10</b> နဲ့ <b>vlnet20</b> ဆောက်။
+L13.047	SVI နှစ်ခုလုံးမှာ <code>ipv6 enable</code> run။ IPv6 Neighbor Discovery ကို မပိတ်ပါနဲ့။
+L13.048	PC1 နဲ့ PC2 မှာ IPv4 အတွက် <b>DHCP</b>, IPv6 အတွက် <b>Automatic</b> ရွေး။
+L13.049	▸ swA configuration အပြည့်
+L13.050	အပိုင်း 2 — swB နဲ့ rC ပေါ် Router-on-a-Stick DHCP
+L13.051	swB ပေါ် VLAN 30 <b>DHL3</b> နဲ့ VLAN 40 <b>DHL4</b> ဖန်တီး။
+L13.052	Fa0/1 ကို VLAN 30 access port, Fa0/2 ကို VLAN 40 access port လုပ်; နှစ်ခုလုံးမှာ PortFast ဖွင့်။
+L13.053	swB Gi0/1 ကို trunk အဖြစ် configure။ Switch model က ထောက်ပံ့ရင် dot1q encapsulation command ကို အရင်ထည့်။
+L13.054	rC Gi0/1 ကို <code>no shutdown</code> နဲ့ ဖွင့်။
+L13.055	rC Gi0/1.30 ကို dot1q VLAN 30, <b>200.30.1.1/24</b> နဲ့ <b>BEEF:30::1/64</b> နဲ့ ဖန်တီး။
+L13.056	rC Gi0/1.40 ကို dot1q VLAN 40, <b>200.40.1.1/24</b> နဲ့ <b>BEEF:40::1/64</b> နဲ့ ဖန်တီး။
+L13.057	အထက်က exclusion အတိအကျနဲ့ pool <b>vlnet30</b> နဲ့ <b>vlnet40</b> ဆောက်။ IPv6 Neighbor Discovery ကို မပိတ်ပါနဲ့။
+L13.058	PC3 နဲ့ PC4 မှာ IPv4 အတွက် <b>DHCP</b>, IPv6 အတွက် <b>Automatic</b> ရွေး။
+L13.059	▸ swB နဲ့ rC configuration အပြည့်
+L13.062	မျှော်လင့်ထားတဲ့ အထောက်အထား
+L13.064	Pool တစ်ခုစီက network မှန်နဲ့ exclusion တွေကြောင့် ကန့်သတ်ထားတဲ့ ရနိုင်တဲ့ address အရေအတွက် ပြတယ်။
+L13.066	PC lease တွေက သူတို့ VLAN အတွက် ခွင့်ပြုထားတဲ့ range အတွင်းမှာသာ ပေါ်တယ်။
+L13.068	swA VLAN 10/20 နဲ့ rC Gi0/1.30/.40 က IPv4 gateway မှန်နဲ့ up ဖြစ်နေတယ်။
+L13.070	Gateway လေးခုက CAFE:10, CAFE:20, BEEF:30 နဲ့ BEEF:40 prefix တွေ ပြတယ်။
+L13.071	PC Desktop → IP Configuration
+L13.072	IPv4 က သတ်မှတ်ထားတဲ့ gateway/DNS နဲ့ DHCP သုံး; IPv6 က Automatic သုံး။
+L13.073	<b>Range စစ်ဆေးချက်</b>Client address က သတ်မှတ်ထားတဲ့ ကြားကာလ အပြင်မှာ ရှိရင် exclusion တစ်ခု ပျောက် ဒါမှမဟုတ် ရိုက်မှားနေတာ။ Pool ကို မဖျက် မပြန်ဆောက်ခင် ပါဝင်တဲ့ exclusion range တိုင်းရဲ့ အစွန်း နှစ်ဖက်လုံးကို ပြန်စစ်ပါ။

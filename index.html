@@ -3260,22 +3260,22 @@ no monitor session all               <span class="c">! or: no monitor session lo
 
 <!-- ============ LABS ============ -->
 <section class="tab" id="labs"><div class="wrap">
-  <h1>Labs</h1>
-  <p class="lede">LAB 01–LAB 13 in original numbering. IPv4 subnetting is a separate review, not a numbered lab.</p>
+  <h1 data-i18n="labs.001">Labs</h1>
+  <p data-i18n="labs.002" class="lede">LAB 01–LAB 13 in original numbering. IPv4 subnetting is a separate review, not a numbered lab.</p>
 
   <div class="tscroll" style="margin-top:16px"><table>
-    <tr><th>Lab</th><th>Title</th><th>Platform / kit</th><th>Technical focus</th></tr>
-    <tr><td class="mono">REVIEW</td><td>IPv4 Subnetting</td><td>Manual</td><td>/24–/30 addressing</td></tr>
+    <tr><th data-i18n="labs.003">Lab</th><th data-i18n="labs.004">Title</th><th data-i18n="labs.005">Platform / kit</th><th data-i18n="labs.006">Technical focus</th></tr>
+    <tr><td data-i18n="labs.007" class="mono">REVIEW</td><td data-i18n="labs.008">IPv4 Subnetting</td><td data-i18n="labs.009">Manual</td><td data-i18n="labs.010">/24–/30 addressing</td></tr>
     <tr><td class="mono ok">LAB 01</td><td>Basic Switch</td><td>Packet Tracer · 2 × 2960</td><td>SSH · management SVI · port security</td></tr>
-    <tr><td class="mono ok">LAB 02</td><td>VLAN and 802.1Q</td><td>Packet Tracer · 2 × 2960</td><td>access ports · trunk · tag inspection</td></tr>
+    <tr><td class="mono ok">LAB 02</td><td data-i18n="labs.016">VLAN and 802.1Q</td><td>Packet Tracer · 2 × 2960</td><td>access ports · trunk · tag inspection</td></tr>
     <tr><td class="mono ok">LAB 03</td><td>VTP</td><td>Packet Tracer · 4 × 2960</td><td>server · client · transparent</td></tr>
-    <tr><td class="mono ok">LAB 04</td><td>EtherChannel with LACP</td><td>Packet Tracer · 2 × 3650</td><td>active/passive bundles</td></tr>
+    <tr><td class="mono ok">LAB 04</td><td data-i18n="labs.024">EtherChannel with LACP</td><td>Packet Tracer · 2 × 3650</td><td data-i18n="labs.026">active/passive bundles</td></tr>
     <tr><td class="mono ok">LAB 05</td><td>Inter-VLAN Routing</td><td>Packet Tracer · 1941 · 2960 · 3650</td><td>router-on-a-stick · L3 switch · OSPF</td></tr>
     <tr><td class="mono ok">LAB 06</td><td>Private VLAN</td><td>GNS3 · L2/L3 IOU · VPCS</td><td>community · isolated · promiscuous</td></tr>
-    <tr><td class="mono ok">LAB 07</td><td>Determine Spanning Tree</td><td>Manual</td><td>root and port-role calculation</td></tr>
-    <tr><td class="mono ok">LAB 08</td><td>Verifying Spanning Tree</td><td>Packet Tracer · 4 × 2960</td><td>PVST+ output</td></tr>
-    <tr><td class="mono ok">LAB 09</td><td>Configuring Spanning Tree</td><td>Packet Tracer · 4 × 2960</td><td>priorities · root primary</td></tr>
-    <tr><td class="mono ok">LAB 10</td><td>STP with Topology Changes</td><td>Packet Tracer · 4 × 2960</td><td>convergence · PortFast</td></tr>
+    <tr><td class="mono ok">LAB 07</td><td data-i18n="labs.036">Determine Spanning Tree</td><td data-i18n="labs.037">Manual</td><td data-i18n="labs.038">root and port-role calculation</td></tr>
+    <tr><td class="mono ok">LAB 08</td><td data-i18n="labs.040">Verifying Spanning Tree</td><td>Packet Tracer · 4 × 2960</td><td>PVST+ output</td></tr>
+    <tr><td class="mono ok">LAB 09</td><td data-i18n="labs.044">Configuring Spanning Tree</td><td>Packet Tracer · 4 × 2960</td><td data-i18n="labs.046">priorities · root primary</td></tr>
+    <tr><td class="mono ok">LAB 10</td><td data-i18n="labs.048">STP with Topology Changes</td><td>Packet Tracer · 4 × 2960</td><td>convergence · PortFast</td></tr>
     <tr><td class="mono ok">LAB 11</td><td>Rapid Spanning Tree</td><td>Packet Tracer · 4 × 2960</td><td>RSTP · backward compatibility</td></tr>
     <tr><td class="mono ok">LAB 12</td><td>Multiple Spanning Tree</td><td>GNS3 · 4 × IOU</td><td>regions · instances · cost</td></tr>
     <tr><td class="mono ok">LAB 13</td><td>DHCP</td><td>Packet Tracer · L3 switch · router</td><td>pools · exclusions · SLAAC</td></tr>
@@ -3283,15 +3283,15 @@ no monitor session all               <span class="c">! or: no monitor session lo
 
   <!-- REVIEW -->
   <article class="item" id="subnet-review">
-    <div class="ph"><span class="badge gr">REVIEW</span><h3>IPv4 Subnetting</h3><span class="tag">IPv4 · prefixes · manual calculation</span></div>
-    <p class="tldr">The entry check. Every lab after this one hands you a prefix and expects you to know instantly which addresses are legal.</p>
+    <div class="ph"><span class="badge gr">REVIEW</span><h3>IPv4 Subnetting</h3><span data-i18n="subnet-review.002" class="tag">IPv4 · prefixes · manual calculation</span></div>
+    <p data-i18n="subnet-review.003" class="tldr">The entry check. Every lab after this one hands you a prefix and expects you to know instantly which addresses are legal.</p>
 
     <h4>Objective</h4>
-    <p>Given any address and prefix, produce the network address, broadcast address, usable host range, and host count — without a calculator. Then do it backwards: given a host requirement, choose the prefix.</p>
+    <p data-i18n="subnet-review.005">Given any address and prefix, produce the network address, broadcast address, usable host range, and host count — without a calculator. Then do it backwards: given a host requirement, choose the prefix.</p>
 
-    <h4>The only table you need to memorise</h4>
+    <h4 data-i18n="subnet-review.006">The only table you need to memorise</h4>
     <div class="tscroll"><table>
-      <tr><th>Prefix</th><th>Mask (last octet)</th><th>Block size</th><th>Usable hosts</th></tr>
+      <tr><th>Prefix</th><th data-i18n="subnet-review.008">Mask (last octet)</th><th data-i18n="subnet-review.009">Block size</th><th data-i18n="subnet-review.010">Usable hosts</th></tr>
       <tr><td class="mono">/24</td><td class="mono">0</td><td class="mono">256</td><td class="mono">254</td></tr>
       <tr><td class="mono">/25</td><td class="mono">128</td><td class="mono">128</td><td class="mono">126</td></tr>
       <tr><td class="mono">/26</td><td class="mono">192</td><td class="mono">64</td><td class="mono">62</td></tr>
@@ -3300,17 +3300,17 @@ no monitor session all               <span class="c">! or: no monitor session lo
       <tr><td class="mono">/29</td><td class="mono">248</td><td class="mono">8</td><td class="mono">6</td></tr>
       <tr><td class="mono">/30</td><td class="mono">252</td><td class="mono">4</td><td class="mono">2</td></tr>
     </table></div>
-    <p class="sub2">Block size = 256 − mask octet. Usable = block − 2 (network + broadcast). A /30 giving exactly 2 hosts is why router-to-router links use it — see Lab 05.</p>
+    <p data-i18n="subnet-review.011" class="sub2">Block size = 256 − mask octet. Usable = block − 2 (network + broadcast). A /30 giving exactly 2 hosts is why router-to-router links use it — see Lab 05.</p>
 
-    <h4>The four-step method</h4>
+    <h4 data-i18n="subnet-review.012">The four-step method</h4>
     <ol class="steps">
-      <li><b>Find the interesting octet</b> — the one the prefix cuts through. /25–/30 cuts octet 4, /17–/24 cuts octet 3.</li>
-      <li><b>Block size</b> = 256 − that octet's mask value.</li>
-      <li><b>Count up in blocks</b> from 0 until you pass the host address. The last multiple you did not pass is the <b>network address</b>.</li>
-      <li><b>Broadcast</b> = next network − 1. <b>Usable</b> = network + 1 through broadcast − 1.</li>
+      <li data-i18n="subnet-review.013"><b>Find the interesting octet</b> — the one the prefix cuts through. /25–/30 cuts octet 4, /17–/24 cuts octet 3.</li>
+      <li data-i18n="subnet-review.014"><b>Block size</b> = 256 − that octet's mask value.</li>
+      <li data-i18n="subnet-review.015"><b>Count up in blocks</b> from 0 until you pass the host address. The last multiple you did not pass is the <b>network address</b>.</li>
+      <li data-i18n="subnet-review.016"><b>Broadcast</b> = next network − 1. <b>Usable</b> = network + 1 through broadcast − 1.</li>
     </ol>
 
-    <details><summary>▸ worked examples, taken from the later labs</summary><div class="dbody"><pre>192.168.56.130/25          <span class="c">! Lab 01 — PC1</span>
+    <details><summary data-i18n="subnet-review.017">▸ worked examples, taken from the later labs</summary><div class="dbody"><pre>192.168.56.130/25          <span class="c">! Lab 01 — PC1</span>
   mask 255.255.255.128 → block 128 → boundaries 0, 128
   130 sits in the 128 block
   network   192.168.56.128
@@ -3328,56 +3328,56 @@ no monitor session all               <span class="c">! or: no monitor session lo
   network 192.168.10.0 · usable .1 – .254 · broadcast .255</pre></div></details>
 
     <div class="box trap"><b>Traps</b><ul>
-      <li>The mask is written <b>/25</b> but typed <code>255.255.255.128</code>. Packet Tracer wants the dotted form on PCs and the dotted form on <code>ip address</code> lines.</li>
-      <li>A switch management IP lives on <b>interface vlan 1</b>, not on a physical port — see Lab 01.</li>
-      <li>Two addresses in the same /24 are not automatically in the same subnet if the mask is longer. Always compute the network address before assuming reachability.</li>
-      <li>Point-to-point links take /30 (or /31 on real gear). Using /24 there wastes 252 addresses.</li>
+      <li data-i18n="subnet-review.019">The mask is written <b>/25</b> but typed <code>255.255.255.128</code>. Packet Tracer wants the dotted form on PCs and the dotted form on <code>ip address</code> lines.</li>
+      <li data-i18n="subnet-review.020">A switch management IP lives on <b>interface vlan 1</b>, not on a physical port — see Lab 01.</li>
+      <li data-i18n="subnet-review.021">Two addresses in the same /24 are not automatically in the same subnet if the mask is longer. Always compute the network address before assuming reachability.</li>
+      <li data-i18n="subnet-review.022">Point-to-point links take /30 (or /31 on real gear). Using /24 there wastes 252 addresses.</li>
     </ul></div>
 
-    <div class="box wild"><b>Why it matters</b>Every subsequent lab silently assumes this. Lab 01 fails to ping if you read /25 as /24. Lab 05's OSPF adjacency will not form if the /30 is wrong on either end. This lab is short because it is a gate, not a topic.</div>
+    <div data-i18n="subnet-review.023" class="box wild"><b>Why it matters</b>Every subsequent lab silently assumes this. Lab 01 fails to ping if you read /25 as /24. Lab 05's OSPF adjacency will not form if the /30 is wrong on either end. This lab is short because it is a gate, not a topic.</div>
 
     <div class="foot"><button class="btn" data-goto="t02">IPv6 topic →</button></div>
   </article>
 
   <!-- L01 -->
   <article class="item lab" id="L01">
-    <div class="ph"><span class="badge gr">LAB 01</span><h3>Basic Switch</h3><span class="tag">Packet Tracer 9.0 · SSH · Port Security</span></div>
-    <p class="tldr">Two switches, two PCs, and locking the switch down so only SSH gets in.</p>
+    <div class="ph"><span class="badge gr">LAB 01</span><h3 data-i18n="L01.001">Basic Switch</h3><span data-i18n="L01.002" class="tag">Packet Tracer 9.0 · SSH · Port Security</span></div>
+    <p data-i18n="L01.003" class="tldr">Two switches, two PCs, and locking the switch down so only SSH gets in.</p>
 
-    <h4>Objective</h4>
-    <p>Configure a switch from bare metal with the commands you will type in every lab from here on: hostname, secrets, local users, SSH, password encryption, a management IP, and port security.</p>
+    <h4 data-i18n="L01.004">Objective</h4>
+    <p data-i18n="L01.005">Configure a switch from bare metal with the commands you will type in every lab from here on: hostname, secrets, local users, SSH, password encryption, a management IP, and port security.</p>
 
-    <h4>Topology &amp; addressing</h4>
+    <h4 data-i18n="L01.006">Topology &amp; addressing</h4>
     <p class="mono" style="color:var(--dim)">PC1 —straight— swA <b>Gig0/1</b> ═cross═ <b>Gig0/1</b> swB —straight— PC2</p>
     <div class="tscroll"><table>
-      <tr><th>Device</th><th>Port</th><th>Address</th><th>Cable</th></tr>
+      <tr><th data-i18n="L01.008">Device</th><th data-i18n="L01.009">Port</th><th data-i18n="L01.010">Address</th><th data-i18n="L01.011">Cable</th></tr>
       <tr><td class="mono">PC1</td><td class="mono">Fa0</td><td class="mono">192.168.56.130/25</td><td>straight</td></tr>
       <tr><td class="mono">PC2</td><td class="mono">Fa0</td><td class="mono">192.168.56.131/25</td><td>straight</td></tr>
       <tr><td class="mono">swA</td><td class="mono">vlan 1</td><td class="mono">192.168.56.251/25</td><td>—</td></tr>
       <tr><td class="mono">swB</td><td class="mono">vlan 1</td><td class="mono">192.168.56.252/25</td><td>—</td></tr>
       <tr><td class="mono">swA↔swB</td><td class="mono">Gig0/1</td><td>—</td><td><b>cross-over</b></td></tr>
     </table></div>
-    <p class="sub2">/25 → mask 255.255.255.128 → subnet 192.168.56.128–255. All four devices sit inside it, so everything can ping everything.</p>
+    <p data-i18n="L01.025" class="sub2">/25 → mask 255.255.255.128 → subnet 192.168.56.128–255. All four devices sit inside it, so everything can ping everything.</p>
 
-    <h4>Steps, as the sheet numbers them</h4>
+    <h4 data-i18n="L01.026">Steps, as the sheet numbers them</h4>
     <ol class="steps">
-      <li>Open the supplied topology file with <b>Packet Tracer 9.0</b>.</li>
-      <li>Set both PC IPs from the figure. Check the real interface names in the file — they are not always Fa0/1.</li>
-      <li>Hostnames <b>swA</b> and <b>swB</b> as shown.</li>
+      <li data-i18n="L01.027">Open the supplied topology file with <b>Packet Tracer 9.0</b>.</li>
+      <li data-i18n="L01.028">Set both PC IPs from the figure. Check the real interface names in the file — they are not always Fa0/1.</li>
+      <li data-i18n="L01.029">Hostnames <b>swA</b> and <b>swB</b> as shown.</li>
       <li><code>enable secret netdes</code>.</li>
-      <li>Console line password <b>netdes</b>, <b>without</b> a username — plain <code>password</code> + <code>login</code>.</li>
-      <li>Create user <b>student</b> with secret <b>netdes</b>.</li>
-      <li>vty 0–4: authenticate against that username (<code>login local</code>) and accept <b>SSH only</b>.</li>
-      <li>Encrypt all remaining plaintext passwords.</li>
-      <li>Management IPs: swA <b>.251</b>, swB <b>.252</b>, both /25, on <code>interface vlan 1</code>, and <code>no shutdown</code> it.</li>
-      <li>Enable SSH properly: domain <b>cpe.eng.cmu.ac.th</b>, RSA key <b>2048</b>, <b>version 2</b>.</li>
-      <li>swA <b>Fa0/1</b> and swB <b>Fa0/2</b> → access mode.</li>
-      <li>Port security on swA <b>Fa0/1</b>, then switch it to the <b>sticky</b> option.</li>
-      <li>Ping PC1 → swA, swB, PC2. All four must succeed.</li>
-      <li>Verify with show commands, then <code>copy running-config startup-config</code> on both.</li>
+      <li data-i18n="L01.030">Console line password <b>netdes</b>, <b>without</b> a username — plain <code>password</code> + <code>login</code>.</li>
+      <li data-i18n="L01.031">Create user <b>student</b> with secret <b>netdes</b>.</li>
+      <li data-i18n="L01.032">vty 0–4: authenticate against that username (<code>login local</code>) and accept <b>SSH only</b>.</li>
+      <li data-i18n="L01.033">Encrypt all remaining plaintext passwords.</li>
+      <li data-i18n="L01.034">Management IPs: swA <b>.251</b>, swB <b>.252</b>, both /25, on <code>interface vlan 1</code>, and <code>no shutdown</code> it.</li>
+      <li data-i18n="L01.035">Enable SSH properly: domain <b>cpe.eng.cmu.ac.th</b>, RSA key <b>2048</b>, <b>version 2</b>.</li>
+      <li data-i18n="L01.036">swA <b>Fa0/1</b> and swB <b>Fa0/2</b> → access mode.</li>
+      <li data-i18n="L01.037">Port security on swA <b>Fa0/1</b>, then switch it to the <b>sticky</b> option.</li>
+      <li data-i18n="L01.038">Ping PC1 → swA, swB, PC2. All four must succeed.</li>
+      <li data-i18n="L01.039">Verify with show commands, then <code>copy running-config startup-config</code> on both.</li>
     </ol>
 
-    <details><summary>▸ complete config — swA</summary><div class="dbody"><pre>enable
+    <details><summary data-i18n="L01.040">▸ complete config — swA</summary><div class="dbody"><pre>enable
 configure terminal
 hostname swA
 enable secret netdes
@@ -3415,7 +3415,7 @@ interface FastEthernet0/1            <span class="c">! steps 11–12</span>
 end
 copy running-config startup-config</pre></div></details>
 
-    <details><summary>▸ complete config — swB (differences only)</summary><div class="dbody"><pre>hostname swB
+    <details><summary data-i18n="L01.041">▸ complete config — swB (differences only)</summary><div class="dbody"><pre>hostname swB
 !
 interface vlan 1
  ip address 192.168.56.252 255.255.255.128
@@ -3426,61 +3426,61 @@ interface FastEthernet0/2            <span class="c">! swB's access port is Fa0/
 !
 <span class="c">! everything else — secret, console, user, SSH, encryption — is identical to swA</span></pre></div></details>
 
-    <h4>Verify — the exact line to read</h4>
+    <h4 data-i18n="L01.042">Verify — the exact line to read</h4>
     <div class="tscroll"><table>
-      <tr><th>Command</th><th>What proves it worked</th></tr>
-      <tr><td class="mono">show ip ssh</td><td><code>SSH Enabled - version 2.0</code>. If it says <i>disabled</i>, the RSA key never generated — check the domain name.</td></tr>
-      <tr><td class="mono">show port-security interface Fa0/1</td><td><code>Port Security : Enabled</code>, <code>Maximum MAC Addresses : 1</code>, <code>Sticky MAC Addresses : 1</code> once PC1 has sent a frame.</td></tr>
-      <tr><td class="mono">show run | include sticky</td><td>The learned MAC now sits <b>inside the running config</b> as a static line — that is what "sticky" means.</td></tr>
-      <tr><td class="mono">show mac address-table</td><td>PC MACs appear as <code>DYNAMIC</code>; the sticky one appears as <code>STATIC</code>.</td></tr>
-      <tr><td class="mono">show ip interface brief</td><td><code>Vlan1 … up up</code> with the right address. Down means you forgot <code>no shutdown</code>.</td></tr>
+      <tr><th data-i18n="L01.043">Command</th><th data-i18n="L01.044">What proves it worked</th></tr>
+      <tr><td class="mono">show ip ssh</td><td data-i18n="L01.046"><code>SSH Enabled - version 2.0</code>. If it says <i>disabled</i>, the RSA key never generated — check the domain name.</td></tr>
+      <tr><td class="mono">show port-security interface Fa0/1</td><td data-i18n="L01.048"><code>Port Security : Enabled</code>, <code>Maximum MAC Addresses : 1</code>, <code>Sticky MAC Addresses : 1</code> once PC1 has sent a frame.</td></tr>
+      <tr><td class="mono">show run | include sticky</td><td data-i18n="L01.050">The learned MAC now sits <b>inside the running config</b> as a static line — that is what "sticky" means.</td></tr>
+      <tr><td class="mono">show mac address-table</td><td data-i18n="L01.052">PC MACs appear as <code>DYNAMIC</code>; the sticky one appears as <code>STATIC</code>.</td></tr>
+      <tr><td class="mono">show ip interface brief</td><td data-i18n="L01.054"><code>Vlan1 … up up</code> with the right address. Down means you forgot <code>no shutdown</code>.</td></tr>
     </table></div>
 
-    <div class="box trap"><b>Review checks</b><ul>
-      <li>The mask for /25 typed out: <b>255.255.255.128</b>. Both PCs and both switches are inside one subnet.</li>
-      <li>SSH needs <b>three</b> ingredients before the key will generate: hostname (not "Switch"), <code>ip domain-name</code>, then <code>crypto key generate rsa</code>. Miss one and SSH silently stays off.</li>
-      <li><code>transport input ssh</code> is what actually blocks Telnet. <code>login local</code> only chooses <i>which</i> credentials.</li>
-      <li><code>service password-encryption</code> hides type-7 passwords (console, vty). It does <b>not</b> touch <code>enable secret</code> — that is already a type-5 hash.</li>
-      <li>Sticky learns the MAC once and writes it to the config; a different PC on that port triggers a violation.</li>
-      <li>Cable types: PC↔switch <b>straight-through</b>, switch↔switch <b>cross-over</b>.</li>
+    <div class="box trap"><b data-i18n="L01.055">Review checks</b><ul>
+      <li data-i18n="L01.056">The mask for /25 typed out: <b>255.255.255.128</b>. Both PCs and both switches are inside one subnet.</li>
+      <li data-i18n="L01.057">SSH needs <b>three</b> ingredients before the key will generate: hostname (not "Switch"), <code>ip domain-name</code>, then <code>crypto key generate rsa</code>. Miss one and SSH silently stays off.</li>
+      <li data-i18n="L01.058"><code>transport input ssh</code> is what actually blocks Telnet. <code>login local</code> only chooses <i>which</i> credentials.</li>
+      <li data-i18n="L01.059"><code>service password-encryption</code> hides type-7 passwords (console, vty). It does <b>not</b> touch <code>enable secret</code> — that is already a type-5 hash.</li>
+      <li data-i18n="L01.060">Sticky learns the MAC once and writes it to the config; a different PC on that port triggers a violation.</li>
+      <li data-i18n="L01.061">Cable types: PC↔switch <b>straight-through</b>, switch↔switch <b>cross-over</b>.</li>
     </ul></div>
 
-    <div class="box wild"><b>In the real world</b>This config is the first five minutes of every switch that ever gets racked. Console password for the person standing in front of it, SSH-only for everyone else, and port security on the access ports so a student cannot unplug a printer and hang a rogue AP off the wall socket.</div>
+    <div data-i18n="L01.062" class="box wild"><b>In the real world</b>This config is the first five minutes of every switch that ever gets racked. Console password for the person standing in front of it, SSH-only for everyone else, and port security on the access ports so a student cannot unplug a printer and hang a rogue AP off the wall socket.</div>
 
     <div class="foot"><label class="chk"><input type="checkbox" class="dn" data-k="L01"><span> mark done</span></label><button class="btn" data-goto="t03">Switch Basics topic →</button></div>
   </article>
 
   <!-- L02 -->
   <article class="item lab" id="L02">
-    <div class="ph"><span class="badge gr">LAB 02</span><h3>VLAN and 802.1Q Tag Inspection</h3><span class="tag">VLAN · 802.1Q · Verification · Packet Tracer</span></div>
-    <p class="tldr">Split two rooms into two broadcast domains, then open a real frame in Simulation mode and find the tag with your own eyes.</p>
+    <div class="ph"><span class="badge gr">LAB 02</span><h3 data-i18n="L02.001">VLAN and 802.1Q Tag Inspection</h3><span data-i18n="L02.002" class="tag">VLAN · 802.1Q · Verification · Packet Tracer</span></div>
+    <p data-i18n="L02.003" class="tldr">Split two rooms into two broadcast domains, then open a real frame in Simulation mode and find the tag with your own eyes.</p>
 
-    <h4>Objective</h4>
-    <p>Configure VLANs across a trunk between two switches — and then prove the tag exists by decoding TPID and TCI out of a captured frame. Part 1 is configuration; Part 2 is frame analysis.</p>
+    <h4 data-i18n="L02.004">Objective</h4>
+    <p data-i18n="L02.005">Configure VLANs across a trunk between two switches — and then prove the tag exists by decoding TPID and TCI out of a captured frame. Part 1 is configuration; Part 2 is frame analysis.</p>
 
-    <h4>Topology &amp; addressing</h4>
-    <p class="mono" style="color:var(--dim)">Room 402 · swA &nbsp;<b>Gi0/1</b>═ trunk ═<b>Gi0/2</b>&nbsp; swB · Room 413</p>
+    <h4 data-i18n="L02.006">Topology &amp; addressing</h4>
+    <p data-i18n="L02.007" class="mono" style="color:var(--dim)">Room 402 · swA &nbsp;<b>Gi0/1</b>═ trunk ═<b>Gi0/2</b>&nbsp; swB · Room 413</p>
     <div class="tscroll"><table>
-      <tr><th>PC</th><th>Switch · port</th><th>VLAN</th><th>IPv4</th><th>IPv6</th></tr>
+      <tr><th>PC</th><th data-i18n="L02.009">Switch · port</th><th data-i18n="L02.010">VLAN</th><th>IPv4</th><th>IPv6</th></tr>
       <tr><td class="mono">PC0</td><td class="mono">swA Fa0/1</td><td class="mono">261 <span class="ok">staffs</span></td><td class="mono">192.168.10.11/24</td><td class="mono">CAFE:10::11/64</td></tr>
       <tr><td class="mono">PC1</td><td class="mono">swB Fa0/3</td><td class="mono">261 <span class="ok">staffs</span></td><td class="mono">192.168.10.12/24</td><td class="mono">CAFE:10::12/64</td></tr>
       <tr><td class="mono">PC2</td><td class="mono">swA Fa0/2</td><td class="mono">434 <span class="ok">students</span></td><td class="mono">192.168.20.21/24</td><td>—</td></tr>
       <tr><td class="mono">PC3</td><td class="mono">swB Fa0/4</td><td class="mono">434 <span class="ok">students</span></td><td class="mono">192.168.20.22/24</td><td>—</td></tr>
     </table></div>
 
-    <h4>Part 1 — configure</h4>
+    <h4 data-i18n="L02.027">Part 1 — configure</h4>
     <ol class="steps">
-      <li>Build the topology. Think about cable types before you drag: PC↔switch straight, switch↔switch cross.</li>
-      <li>Set all four PC addresses, including the two IPv6 addresses on PC0 and PC1.</li>
-      <li>Create the VLAN database on both switches: <b>261 staffs</b>, <b>434 students</b>.</li>
-      <li>Access ports: swA Fa0/1 → 261, swA Fa0/2 → 434, swB Fa0/3 → 261, swB Fa0/4 → 434.</li>
-      <li>Trunk, <b>in this order</b>: <code>switchport trunk encapsulation dot1q</code> <i>first</i>, then <code>switchport mode trunk</code>. If the switch rejects the encapsulation command, that model only speaks dot1q anyway — skip it.</li>
-      <li>Ping inside a VLAN: PC0→PC1 and PC2→PC3. Both must work.</li>
-      <li>Ping across VLANs: PC0→PC2. This must <b>fail</b> — that is the point of the lab, not a mistake.</li>
-      <li>Read the VLAN show commands, answer Part 1 of the sheet.</li>
+      <li data-i18n="L02.028">Build the topology. Think about cable types before you drag: PC↔switch straight, switch↔switch cross.</li>
+      <li data-i18n="L02.029">Set all four PC addresses, including the two IPv6 addresses on PC0 and PC1.</li>
+      <li data-i18n="L02.030">Create the VLAN database on both switches: <b>261 staffs</b>, <b>434 students</b>.</li>
+      <li data-i18n="L02.031">Access ports: swA Fa0/1 → 261, swA Fa0/2 → 434, swB Fa0/3 → 261, swB Fa0/4 → 434.</li>
+      <li data-i18n="L02.032">Trunk, <b>in this order</b>: <code>switchport trunk encapsulation dot1q</code> <i>first</i>, then <code>switchport mode trunk</code>. If the switch rejects the encapsulation command, that model only speaks dot1q anyway — skip it.</li>
+      <li data-i18n="L02.033">Ping inside a VLAN: PC0→PC1 and PC2→PC3. Both must work.</li>
+      <li data-i18n="L02.034">Ping across VLANs: PC0→PC2. This must <b>fail</b> — that is the point of the lab, not a mistake.</li>
+      <li data-i18n="L02.035">Read the VLAN show commands, answer Part 1 of the sheet.</li>
     </ol>
 
-    <details><summary>▸ complete config — both switches</summary><div class="dbody"><pre><span class="c">! ---------- swA ----------</span>
+    <details><summary data-i18n="L02.036">▸ complete config — both switches</summary><div class="dbody"><pre><span class="c">! ---------- swA ----------</span>
 configure terminal
 vlan 261
  name staffs
@@ -3512,19 +3512,19 @@ interface GigabitEthernet0/2
  switchport trunk encapsulation dot1q
  switchport mode trunk</pre></div></details>
 
-    <h4>Part 2 — open the frame</h4>
+    <h4 data-i18n="L02.037">Part 2 — open the frame</h4>
     <ol class="steps">
-      <li>Switch to <b>Simulation</b> mode.</li>
-      <li>Press <b>Show All/None</b> so the packet list is populated.</li>
-      <li><b>Edit Filters</b> → untick everything, then tick <b>only ICMP</b> under IPv4.</li>
-      <li>Choose <b>Add Simple PDU</b>, click <b>PC0</b> (source) then <b>PC1</b> (destination).</li>
-      <li>Press <b>Play</b>. Wait until PC1 replies to PC0, then press Play again to stop.</li>
-      <li>In the event list find the row where <b>Last Device = PC0</b> and <b>At Device = swA</b>.</li>
-      <li>Click the ICMP square to open the packet, then the <b>Outbound PDU Details</b> tab — this is the frame <i>leaving swA on the trunk</i>, so it carries the tag.</li>
-      <li>Read <b>TPID</b> and <b>TCI</b> and answer Part 2.</li>
+      <li data-i18n="L02.038">Switch to <b>Simulation</b> mode.</li>
+      <li data-i18n="L02.039">Press <b>Show All/None</b> so the packet list is populated.</li>
+      <li data-i18n="L02.040"><b>Edit Filters</b> → untick everything, then tick <b>only ICMP</b> under IPv4.</li>
+      <li data-i18n="L02.041">Choose <b>Add Simple PDU</b>, click <b>PC0</b> (source) then <b>PC1</b> (destination).</li>
+      <li data-i18n="L02.042">Press <b>Play</b>. Wait until PC1 replies to PC0, then press Play again to stop.</li>
+      <li data-i18n="L02.043">In the event list find the row where <b>Last Device = PC0</b> and <b>At Device = swA</b>.</li>
+      <li data-i18n="L02.044">Click the ICMP square to open the packet, then the <b>Outbound PDU Details</b> tab — this is the frame <i>leaving swA on the trunk</i>, so it carries the tag.</li>
+      <li data-i18n="L02.045">Read <b>TPID</b> and <b>TCI</b> and answer Part 2.</li>
     </ol>
 
-    <div class="box wild"><b>Decoding the tag</b>
+    <div data-i18n="L02.046" class="box wild"><b>Decoding the tag</b>
     The 802.1Q tag is <b>4 bytes</b> inserted after the source MAC.
     <b>TPID</b> is always <code>0x8100</code> — it is the flag that says "a tag follows".
     <b>TCI</b> is the next 16 bits, split <b>PRI (3) · CFI/DEI (1) · VLAN ID (12)</b>.
@@ -3532,13 +3532,13 @@ interface GigabitEthernet0/2
     <br>VLAN <b>261</b> = 0x105 → TCI <code>0x0105</code> &nbsp;·&nbsp; VLAN <b>434</b> = 0x1B2 → TCI <code>0x01B2</code>.
     <br>12 bits is why the VLAN range stops at <b>4094</b>: 0 and 4095 are reserved.</div>
 
-    <div class="box trap"><b>Review checks</b><ul>
-      <li>TPID value — <b>0x8100</b>, fixed, never changes.</li>
-      <li>Convert the VLAN ID to hex and back. Practise 261 ↔ 0x105 and 434 ↔ 0x1B2 until it is instant.</li>
-      <li>The tag exists <b>only on the trunk</b>. The frame arriving at PC1 has already been stripped — inspect at the switch, not the PC.</li>
-      <li>The <b>native VLAN</b> crosses the trunk untagged, and must match on both ends or traffic leaks between VLANs.</li>
-      <li>Cross-VLAN ping failing is correct behaviour. Fixing it needs a router — that is Lab 05.</li>
-      <li>Frame grows by 4 bytes, so the maximum tagged frame is <b>1522</b>, not 1518.</li>
+    <div class="box trap"><b data-i18n="L02.047">Review checks</b><ul>
+      <li data-i18n="L02.048">TPID value — <b>0x8100</b>, fixed, never changes.</li>
+      <li data-i18n="L02.049">Convert the VLAN ID to hex and back. Practise 261 ↔ 0x105 and 434 ↔ 0x1B2 until it is instant.</li>
+      <li data-i18n="L02.050">The tag exists <b>only on the trunk</b>. The frame arriving at PC1 has already been stripped — inspect at the switch, not the PC.</li>
+      <li data-i18n="L02.051">The <b>native VLAN</b> crosses the trunk untagged, and must match on both ends or traffic leaks between VLANs.</li>
+      <li data-i18n="L02.052">Cross-VLAN ping failing is correct behaviour. Fixing it needs a router — that is Lab 05.</li>
+      <li data-i18n="L02.053">Frame grows by 4 bytes, so the maximum tagged frame is <b>1522</b>, not 1518.</li>
     </ul></div>
 
     <div class="foot"><label class="chk"><input type="checkbox" class="dn" data-k="L02"><span> mark done</span></label><button class="btn" data-goto="t04">VLAN topic →</button></div>
@@ -3546,13 +3546,13 @@ interface GigabitEthernet0/2
 
   <!-- L03 -->
   <article class="item lab" id="L03">
-    <div class="ph"><span class="badge gr">LAB 03</span><h3>VTP</h3><span class="tag">VTPv2 · Server · Client · Transparent</span></div>
-    <p class="tldr">Four switches, three modes. Create one VLAN at a time and watch exactly where it does and does not appear.</p>
+    <div class="ph"><span class="badge gr">LAB 03</span><h3>VTP</h3><span data-i18n="L03.002" class="tag">VTPv2 · Server · Client · Transparent</span></div>
+    <p data-i18n="L03.003" class="tldr">Four switches, three modes. Create one VLAN at a time and watch exactly where it does and does not appear.</p>
 
     <h4>Objective</h4>
-    <p>Configure VTP server, client and transparent modes, and verify propagation with show commands. The lab is designed as five separate experiments — each one creates a VLAN on a different switch and asks you where it landed.</p>
+    <p data-i18n="L03.005">Configure VTP server, client and transparent modes, and verify propagation with show commands. The lab is designed as five separate experiments — each one creates a VLAN on a different switch and asks you where it landed.</p>
 
-    <h4>Topology — a 4-floor building</h4>
+    <h4 data-i18n="L03.006">Topology — a 4-floor building</h4>
     <div class="tscroll"><table>
       <tr><th>Switch</th><th>Floor</th><th>VTP mode</th><th>Trunk to</th></tr>
       <tr><td class="mono">swA</td><td>5th</td><td class="ok">server</td><td class="mono">Gi0/2 → swB Gi0/1 · Gi0/1 → swC Gi0/1</td></tr>
@@ -3560,19 +3560,19 @@ interface GigabitEthernet0/2
       <tr><td class="mono">swC</td><td>6th</td><td>transparent</td><td class="mono">Gi0/1 → swA · Gi0/2 → swD Gi0/1</td></tr>
       <tr><td class="mono">swD</td><td>7th</td><td class="ok">server</td><td class="mono">Gi0/1 → swC Gi0/2</td></tr>
     </table></div>
-    <p class="sub2">Domain <b>ENG</b> · password <b>261434</b> · VTP <b>version 2</b> on all four. Catalyst 2960.</p>
+    <p data-i18n="L03.027" class="sub2">Domain <b>ENG</b> · password <b>261434</b> · VTP <b>version 2</b> on all four. Catalyst 2960.</p>
 
-    <h4>Steps, as the sheet numbers them</h4>
+    <h4 data-i18n="L03.028">Steps, as the sheet numbers them</h4>
     <ol class="steps">
-      <li>Configure the trunk interfaces shown in the figure.</li>
-      <li>All switches: VTP <b>version 2</b>, the mode from the figure, domain <b>ENG</b>, password <b>261434</b>.</li>
-      <li>On <b>swA</b>: create VLAN 30 <b>bachelor</b> and VLAN 40 <b>grad</b>. Verify on all four.</li>
-      <li>On <b>swC</b>: create VLAN 100 <b>faculty</b>. Verify on all four.</li>
-      <li>Verify VTP with the show commands.</li>
-      <li>Verify VLANs on all switches → answer <b>Q1–4</b>.</li>
-      <li>On <b>swD</b>: create VLAN 50 <b>guests</b> → answer <b>Q5–8</b>.</li>
-      <li>On <b>swC</b>: create VLAN 200 <b>CMU</b> → answer <b>Q9–12</b>.</li>
-      <li>On <b>swB</b>: create VLAN 80 <b>visitors</b> → answer <b>Q13</b>.</li>
+      <li data-i18n="L03.029">Configure the trunk interfaces shown in the figure.</li>
+      <li data-i18n="L03.030">All switches: VTP <b>version 2</b>, the mode from the figure, domain <b>ENG</b>, password <b>261434</b>.</li>
+      <li data-i18n="L03.031">On <b>swA</b>: create VLAN 30 <b>bachelor</b> and VLAN 40 <b>grad</b>. Verify on all four.</li>
+      <li data-i18n="L03.032">On <b>swC</b>: create VLAN 100 <b>faculty</b>. Verify on all four.</li>
+      <li data-i18n="L03.033">Verify VTP with the show commands.</li>
+      <li data-i18n="L03.034">Verify VLANs on all switches → answer <b>Q1–4</b>.</li>
+      <li data-i18n="L03.035">On <b>swD</b>: create VLAN 50 <b>guests</b> → answer <b>Q5–8</b>.</li>
+      <li data-i18n="L03.036">On <b>swC</b>: create VLAN 200 <b>CMU</b> → answer <b>Q9–12</b>.</li>
+      <li data-i18n="L03.037">On <b>swB</b>: create VLAN 80 <b>visitors</b> → answer <b>Q13</b>.</li>
     </ol>
 
     <details><summary>▸ commands</summary><div class="dbody"><pre><span class="c">! ---- every switch: trunk first, VTP second ----</span>
@@ -3602,73 +3602,73 @@ show vtp status              <span class="c">! mode, domain, revision, version</
 show vtp password
 show vlan brief              <span class="c">! run this on ALL FOUR after each step</span></pre></div></details>
 
-    <div class="box rl"><b>What actually happens — the whole lab in one table</b>
+    <div class="box rl"><b data-i18n="L03.039">What actually happens — the whole lab in one table</b>
     <div class="tscroll" style="margin-top:8px"><table>
       <tr><th>Created on</th><th>VLAN</th><th class="mono">swA</th><th class="mono">swB</th><th class="mono">swC</th><th class="mono">swD</th></tr>
       <tr><td class="mono">swA <span class="ok">server</span></td><td class="mono">30, 40</td><td class="ok">yes</td><td class="ok">yes</td><td>no</td><td class="ok">yes</td></tr>
       <tr><td class="mono">swC <span>transparent</span></td><td class="mono">100</td><td>no</td><td>no</td><td class="ok">yes</td><td>no</td></tr>
       <tr><td class="mono">swD <span class="ok">server</span></td><td class="mono">50</td><td class="ok">yes</td><td class="ok">yes</td><td>no</td><td class="ok">yes</td></tr>
       <tr><td class="mono">swC <span>transparent</span></td><td class="mono">200</td><td>no</td><td>no</td><td class="ok">yes</td><td>no</td></tr>
-      <tr><td class="mono">swB <span>client</span></td><td class="mono">80</td><td colspan="4" class="mono">rejected — cannot be created at all</td></tr>
+      <tr><td class="mono">swB <span>client</span></td><td class="mono">80</td><td data-i18n="L03.067" colspan="4" class="mono">rejected — cannot be created at all</td></tr>
     </table></div>
-    The transparent switch is the trick: <b>swC keeps its own VLANs private, but still forwards other switches' advertisements through itself.</b> That is why swD receives VLAN 30/40 from swA even though swC — sitting between them — never installs them.</div>
+    The transparent switch is the trick: <b data-i18n="L03.068">swC keeps its own VLANs private, but still forwards other switches' advertisements through itself.</b> That is why swD receives VLAN 30/40 from swA even though swC — sitting between them — never installs them.</div>
 
-    <div class="box trap"><b>Review checks</b><ul>
-      <li><b>Client mode cannot create VLANs.</b> swB answers with <code>VTP VLAN configuration not allowed when device is in CLIENT mode.</code> That is the whole of Q13.</li>
-      <li>Transparent = local VLAN database, <b>revision stays 0 forever</b>, but it relays advertisements for its domain.</li>
-      <li>Both servers can create, and each change <b>increments the revision number</b>. Highest revision in the domain wins — which is how a wrongly-configured switch can wipe a production VLAN database.</li>
-      <li>Domain name and password must match <b>exactly</b>, case-sensitive, or nothing propagates and no error appears.</li>
-      <li>VTP only carries the <b>VLAN database</b>. It never carries port assignments — <code>switchport access vlan</code> is always local.</li>
-      <li><code>show vtp status</code> is where the mode, domain, revision and version all live. Learn to read it in one glance.</li>
+    <div class="box trap"><b data-i18n="L03.069">Review checks</b><ul>
+      <li data-i18n="L03.070"><b>Client mode cannot create VLANs.</b> swB answers with <code>VTP VLAN configuration not allowed when device is in CLIENT mode.</code> That is the whole of Q13.</li>
+      <li data-i18n="L03.071">Transparent = local VLAN database, <b>revision stays 0 forever</b>, but it relays advertisements for its domain.</li>
+      <li data-i18n="L03.072">Both servers can create, and each change <b>increments the revision number</b>. Highest revision in the domain wins — which is how a wrongly-configured switch can wipe a production VLAN database.</li>
+      <li data-i18n="L03.073">Domain name and password must match <b>exactly</b>, case-sensitive, or nothing propagates and no error appears.</li>
+      <li data-i18n="L03.074">VTP only carries the <b>VLAN database</b>. It never carries port assignments — <code>switchport access vlan</code> is always local.</li>
+      <li data-i18n="L03.075"><code>show vtp status</code> is where the mode, domain, revision and version all live. Learn to read it in one glance.</li>
     </ul></div>
 
-    <div class="box wild"><b>In the real world</b>Most networks now run VTP transparent or turn VTP off entirely. One switch with a high revision number and a stale database, plugged in by a well-meaning technician, can delete every VLAN in a campus. This lab is teaching you the failure mode as much as the feature.</div>
+    <div data-i18n="L03.076" class="box wild"><b>In the real world</b>Most networks now run VTP transparent or turn VTP off entirely. One switch with a high revision number and a stale database, plugged in by a well-meaning technician, can delete every VLAN in a campus. This lab is teaching you the failure mode as much as the feature.</div>
 
     <div class="foot"><label class="chk"><input type="checkbox" class="dn" data-k="L03"><span> mark done</span></label><button class="btn" data-goto="t05">VTP topic →</button></div>
   </article>
 
   <!-- L04 -->
   <article class="item lab" id="L04">
-    <div class="ph"><span class="badge gr">LAB 04</span><h3>EtherChannel with LACP</h3><span class="tag">LACP · EtherChannel · Catalyst 3650</span></div>
-    <p class="tldr">Three cables between two switches. Before bundling, STP throws two of them away. After bundling, all three carry traffic. Same wires, triple the bandwidth.</p>
+    <div class="ph"><span class="badge gr">LAB 04</span><h3 data-i18n="L04.001">EtherChannel with LACP</h3><span data-i18n="L04.002" class="tag">LACP · EtherChannel · Catalyst 3650</span></div>
+    <p data-i18n="L04.003" class="tldr">Three cables between two switches. Before bundling, STP throws two of them away. After bundling, all three carry traffic. Same wires, triple the bandwidth.</p>
 
     <h4>Objective</h4>
-    <p>Configure an EtherChannel using LACP, verify it with show commands, and — the real lesson — observe what EtherChannel does to Spanning Tree.</p>
+    <p data-i18n="L04.005">Configure an EtherChannel using LACP, verify it with show commands, and — the real lesson — observe what EtherChannel does to Spanning Tree.</p>
 
     <h4>Topology</h4>
     <div class="tscroll"><table>
       <tr><th>Link</th><th class="mono">SWA</th><th class="mono">SWB</th></tr>
-      <tr><td>bundle member 1</td><td class="mono">Gi1/0/1</td><td class="mono">Gi1/0/11</td></tr>
-      <tr><td>bundle member 2</td><td class="mono">Gi1/0/2</td><td class="mono">Gi1/0/12</td></tr>
-      <tr><td>bundle member 3</td><td class="mono">Gi1/0/3</td><td class="mono">Gi1/0/13</td></tr>
-      <tr><td>host port · VLAN 100</td><td class="mono">Gi1/0/21 → pcX</td><td class="mono">Gi1/0/21 → pcY</td></tr>
+      <tr><td data-i18n="L04.010">bundle member 1</td><td class="mono">Gi1/0/1</td><td class="mono">Gi1/0/11</td></tr>
+      <tr><td data-i18n="L04.013">bundle member 2</td><td class="mono">Gi1/0/2</td><td class="mono">Gi1/0/12</td></tr>
+      <tr><td data-i18n="L04.016">bundle member 3</td><td class="mono">Gi1/0/3</td><td class="mono">Gi1/0/13</td></tr>
+      <tr><td data-i18n="L04.019">host port · VLAN 100</td><td class="mono">Gi1/0/21 → pcX</td><td class="mono">Gi1/0/21 → pcY</td></tr>
     </table></div>
-    <p class="sub2">Catalyst <b>3650</b> — multilayer switches. VLAN <b>100</b> named <b>Net</b>. The PCs get <b>no IP addresses</b>; they exist purely to make VLAN 100 active.</p>
+    <p data-i18n="L04.022" class="sub2">Catalyst <b>3650</b> — multilayer switches. VLAN <b>100</b> named <b>Net</b>. The PCs get <b>no IP addresses</b>; they exist purely to make VLAN 100 active.</p>
 
-    <div class="box trap"><b>Before you can configure anything</b>The 3650 boots with an empty power slot. Open the switch's <b>Physical</b> tab and drag a <b>power supply module</b> into the empty bay, or the device never comes up. In production two modules go in, for redundancy.</div>
+    <div data-i18n="L04.023" class="box trap"><b>Before you can configure anything</b>The 3650 boots with an empty power slot. Open the switch's <b>Physical</b> tab and drag a <b>power supply module</b> into the empty bay, or the device never comes up. In production two modules go in, for redundancy.</div>
 
-    <h4>Phase 1 — look at STP before bundling</h4>
+    <h4 data-i18n="L04.024">Phase 1 — look at STP before bundling</h4>
     <ol class="steps">
-      <li>Configure the three inter-switch links as <b>trunk</b> ports, with dot1q encapsulation if the command exists.</li>
-      <li>Create VLAN <b>100</b> named <b>Net</b> on both. Optionally use VTP (domain <b>netdes</b>, password <b>261434</b>) to review Lab 03.</li>
-      <li><code>Gi1/0/21</code> on both switches → access port in VLAN 100. No IPs on the PCs.</li>
-      <li>On SWA: <code>spanning-tree vlan 100 root primary</code>, then press <b>Fast Forward Time ×4</b>.</li>
-      <li>On SWB: <code>show spanning-tree vlan 100</code> and read the <b>Sts</b> column.</li>
+      <li data-i18n="L04.025">Configure the three inter-switch links as <b>trunk</b> ports, with dot1q encapsulation if the command exists.</li>
+      <li data-i18n="L04.026">Create VLAN <b>100</b> named <b>Net</b> on both. Optionally use VTP (domain <b>netdes</b>, password <b>261434</b>) to review Lab 03.</li>
+      <li data-i18n="L04.027"><code>Gi1/0/21</code> on both switches → access port in VLAN 100. No IPs on the PCs.</li>
+      <li data-i18n="L04.028">On SWA: <code>spanning-tree vlan 100 root primary</code>, then press <b>Fast Forward Time ×4</b>.</li>
+      <li data-i18n="L04.029">On SWB: <code>show spanning-tree vlan 100</code> and read the <b>Sts</b> column.</li>
       <li>Answer <b>Q1–2</b>.</li>
     </ol>
-    <div class="box wild"><b>What you should see</b>Three parallel trunks form a loop, so STP leaves exactly <b>one</b> forwarding and blocks the other two. SWB shows one <code>Root FWD</code> and two <code>Altn BLK</code>. Two thirds of the cabling you paid for is doing nothing — which is the problem EtherChannel exists to solve.</div>
+    <div data-i18n="L04.031" class="box wild"><b>What you should see</b>Three parallel trunks form a loop, so STP leaves exactly <b>one</b> forwarding and blocks the other two. SWB shows one <code>Root FWD</code> and two <code>Altn BLK</code>. Two thirds of the cabling you paid for is doing nothing — which is the problem EtherChannel exists to solve.</div>
 
-    <h4>Phase 2 — bundle them</h4>
+    <h4 data-i18n="L04.032">Phase 2 — bundle them</h4>
     <ol class="steps" start="7">
-      <li>Build the EtherChannel across all three links with <b>LACP</b>: SWA <b>active</b> mode, channel-group <b>3</b>; SWB <b>passive</b> mode, channel-group <b>4</b>.</li>
-      <li>Configure the new <b>Port-Channel</b> interfaces as trunks, dot1q if available.</li>
-      <li>If Packet Tracer fails to bring the Port-Channel up — save, close, reopen. Known bug, not your config.</li>
-      <li>Fast Forward Time <b>×4</b>. STP still needs ~30 s to move the bundle to forwarding.</li>
-      <li>Verify with the show commands.</li>
+      <li data-i18n="L04.033">Build the EtherChannel across all three links with <b>LACP</b>: SWA <b>active</b> mode, channel-group <b>3</b>; SWB <b>passive</b> mode, channel-group <b>4</b>.</li>
+      <li data-i18n="L04.034">Configure the new <b>Port-Channel</b> interfaces as trunks, dot1q if available.</li>
+      <li data-i18n="L04.035">If Packet Tracer fails to bring the Port-Channel up — save, close, reopen. Known bug, not your config.</li>
+      <li data-i18n="L04.036">Fast Forward Time <b>×4</b>. STP still needs ~30 s to move the bundle to forwarding.</li>
+      <li data-i18n="L04.037">Verify with the show commands.</li>
       <li>Answer <b>Q3–10</b>.</li>
     </ol>
 
-    <details><summary>▸ complete config — both switches</summary><div class="dbody"><pre><span class="c">! ---------- SWA ----------</span>
+    <details><summary data-i18n="L04.039">▸ complete config — both switches</summary><div class="dbody"><pre><span class="c">! ---------- SWA ----------</span>
 vlan 100
  name Net
 !
@@ -3701,7 +3701,7 @@ interface GigabitEthernet1/0/21
  switchport mode access
  switchport access vlan 100</pre></div></details>
 
-    <h4>Verify — Packet Tracer only supports two commands</h4>
+    <h4 data-i18n="L04.040">Verify — Packet Tracer only supports two commands</h4>
     <pre>SWB# show etherchannel summary
 Flags:  D - down        P - in port-channel
         I - stand-alone s - suspended
@@ -3716,15 +3716,15 @@ Group  Port-channel  Protocol    Ports
 SWB# show etherchannel port-channel        <span class="c">! no port number, or PT rejects it</span>
 SWB# show spanning-tree vlan 100           <span class="c">! now shows Po4 as ONE port, not three</span></pre>
 
-    <div class="box rl"><b>The point of the lab, in one line</b>Run <code>show spanning-tree vlan 100</code> before and after. Before: three physical ports, one forwarding, two blocked. After: <b>one logical port</b> <code>Po4</code>, forwarding, carrying all three links' bandwidth. STP cannot create a loop out of a bundle it sees as a single interface.</div>
+    <div data-i18n="L04.041" class="box rl"><b>The point of the lab, in one line</b>Run <code>show spanning-tree vlan 100</code> before and after. Before: three physical ports, one forwarding, two blocked. After: <b>one logical port</b> <code>Po4</code>, forwarding, carrying all three links' bandwidth. STP cannot create a loop out of a bundle it sees as a single interface.</div>
 
-    <div class="box trap"><b>Review checks</b><ul>
-      <li><b>Channel-group numbers are locally significant.</b> SWA uses 3, SWB uses 4, and the bundle still forms. Only the LACP modes have to be compatible.</li>
-      <li>LACP mode pairs: <b>active+passive ✓</b>, active+active ✓, <b>passive+passive ✗</b> (nobody starts the conversation).</li>
-      <li>LACP is the IEEE standard <b>802.3ad</b>; PAgP is the Cisco-only equivalent. <code>on</code> mode uses no protocol at all and will happily build a loop if you misconfigure one side.</li>
-      <li>Every member port must match on speed, duplex, mode (access/trunk) and allowed VLANs — a mismatch drops that port out of the bundle silently.</li>
-      <li>Configuration applied to the <b>Port-channel</b> interface propagates to members; changing a single member breaks it out of the bundle.</li>
-      <li>Sts flags to recognise: <b>SU</b> = Layer 2 and in use, <b>P</b> = bundled, <b>D</b> = down, <b>s</b> = suspended.</li>
+    <div class="box trap"><b data-i18n="L04.042">Review checks</b><ul>
+      <li data-i18n="L04.043"><b>Channel-group numbers are locally significant.</b> SWA uses 3, SWB uses 4, and the bundle still forms. Only the LACP modes have to be compatible.</li>
+      <li data-i18n="L04.044">LACP mode pairs: <b>active+passive ✓</b>, active+active ✓, <b>passive+passive ✗</b> (nobody starts the conversation).</li>
+      <li data-i18n="L04.045">LACP is the IEEE standard <b>802.3ad</b>; PAgP is the Cisco-only equivalent. <code>on</code> mode uses no protocol at all and will happily build a loop if you misconfigure one side.</li>
+      <li data-i18n="L04.046">Every member port must match on speed, duplex, mode (access/trunk) and allowed VLANs — a mismatch drops that port out of the bundle silently.</li>
+      <li data-i18n="L04.047">Configuration applied to the <b>Port-channel</b> interface propagates to members; changing a single member breaks it out of the bundle.</li>
+      <li data-i18n="L04.048">Sts flags to recognise: <b>SU</b> = Layer 2 and in use, <b>P</b> = bundled, <b>D</b> = down, <b>s</b> = suspended.</li>
     </ul></div>
 
     <div class="foot"><label class="chk"><input type="checkbox" class="dn" data-k="L04"><span> mark done</span></label><button class="btn" data-goto="t06">EtherChannel topic →</button></div>
@@ -3732,35 +3732,35 @@ SWB# show spanning-tree vlan 100           <span class="c">! now shows Po4 as ON
 
   <!-- L05 -->
   <article class="item lab" id="L05">
-    <div class="ph"><span class="badge gr">LAB 05</span><h3>Inter-VLAN Routing</h3><span class="tag">Router-on-a-Stick · Layer 3 Switch · OSPF</span></div>
-    <p class="tldr">The left half routes with a router-on-a-stick. The right half routes with SVIs inside a Layer 3 switch. OSPF glues the two halves together. One lab, both techniques, side by side.</p>
+    <div class="ph"><span class="badge gr">LAB 05</span><h3 data-i18n="L05.001">Inter-VLAN Routing</h3><span data-i18n="L05.002" class="tag">Router-on-a-Stick · Layer 3 Switch · OSPF</span></div>
+    <p data-i18n="L05.003" class="tldr">The left half routes with a router-on-a-stick. The right half routes with SVIs inside a Layer 3 switch. OSPF glues the two halves together. One lab, both techniques, side by side.</p>
 
     <h4>Objective</h4>
-    <p>Configure inter-VLAN routing two different ways, add IPv6 and OSPFv3 to the router side, and verify end-to-end connectivity between all four VLANs.</p>
+    <p data-i18n="L05.005">Configure inter-VLAN routing two different ways, add IPv6 and OSPFv3 to the router side, and verify end-to-end connectivity between all four VLANs.</p>
 
-    <h4>Topology &amp; addressing</h4>
+    <h4 data-i18n="L05.006">Topology &amp; addressing</h4>
     <p class="mono" style="color:var(--dim)">PC1 PC2 — swA(2960) —trunk Gi0/1— <b>rC</b>(1941) G0/1 ═192.168.100.0/30═ G1/0/24 <b>swB</b>(3650) — PC3 PC4</p>
     <div class="tscroll"><table>
-      <tr><th>PC</th><th>VLAN</th><th>Name</th><th>Port</th><th>Address</th><th>Gateway lives on</th></tr>
+      <tr><th>PC</th><th>VLAN</th><th>Name</th><th>Port</th><th>Address</th><th data-i18n="L05.013">Gateway lives on</th></tr>
       <tr><td class="mono">PC1</td><td class="mono">10</td><td>year1</td><td class="mono">swA Fa0/1</td><td class="mono">192.168.10.11/24</td><td class="mono">rC G0/0.1010 → .10.1</td></tr>
       <tr><td class="mono">PC2</td><td class="mono">20</td><td>year2</td><td class="mono">swA Fa0/2</td><td class="mono">192.168.20.11/24</td><td class="mono">rC G0/0.2020 → .20.1</td></tr>
       <tr><td class="mono">PC3</td><td class="mono">30</td><td>year3</td><td class="mono">swB Gi1/0/3</td><td class="mono">192.168.30.11/24</td><td class="mono">swB SVI vlan30 → .30.1</td></tr>
       <tr><td class="mono">PC4</td><td class="mono">40</td><td>year4</td><td class="mono">swB Gi1/0/4</td><td class="mono">192.168.40.11/24</td><td class="mono">swB SVI vlan40 → .40.1</td></tr>
     </table></div>
-    <p class="sub2">PC1 and PC2 also take IPv6 <b>Automatic</b> (SLAAC from the router). Router-to-switch link: rC <b>192.168.100.1/30</b> ↔ swB <b>192.168.100.2/30</b>.</p>
+    <p data-i18n="L05.030" class="sub2">PC1 and PC2 also take IPv6 <b>Automatic</b> (SLAAC from the router). Router-to-switch link: rC <b>192.168.100.1/30</b> ↔ swB <b>192.168.100.2/30</b>.</p>
 
-    <h4>Steps, as the sheet numbers them</h4>
+    <h4 data-i18n="L05.031">Steps, as the sheet numbers them</h4>
     <ol class="steps">
-      <li>Open <code>2026CPE434Lab05InterVLANBase.pkt</code> in Packet Tracer 9.0.</li>
-      <li>Set all four PC addresses and gateways. PC1 and PC2 also get IPv6 = <b>Automatic</b>.</li>
-      <li><b>swA</b> — pure Layer 2: create VLAN 10 and 20, Fa0/1 and Fa0/2 as access ports in them, <b>Gi0/1 as trunk</b> up to the router.</li>
-      <li><b>rC</b> — router-on-a-stick: address G0/1 (the /30), <code>no shutdown</code> <b>both</b> G0/0 and G0/1, then build the two subinterfaces, then OSPF and OSPFv3 in area 0.</li>
-      <li><b>swB</b> — Layer 3 switch: create VLAN 30 and 40, access ports, <b>SVIs</b> as the gateways, turn Gi1/0/24 into a <b>routed port</b>, enable <code>ip routing</code>, run OSPF.</li>
-      <li>Answer the sheet. From <b>Q6 onward, ping every PC from every PC within 300 seconds</b> — some questions read the MAC address table, and entries age out after 300 s.</li>
-      <li>Optional: add IPv6 to PC3/PC4 and OSPFv3 to swB with your own scheme.</li>
+      <li data-i18n="L05.032">Open <code>2026CPE434Lab05InterVLANBase.pkt</code> in Packet Tracer 9.0.</li>
+      <li data-i18n="L05.033">Set all four PC addresses and gateways. PC1 and PC2 also get IPv6 = <b>Automatic</b>.</li>
+      <li data-i18n="L05.034"><b>swA</b> — pure Layer 2: create VLAN 10 and 20, Fa0/1 and Fa0/2 as access ports in them, <b>Gi0/1 as trunk</b> up to the router.</li>
+      <li data-i18n="L05.035"><b>rC</b> — router-on-a-stick: address G0/1 (the /30), <code>no shutdown</code> <b>both</b> G0/0 and G0/1, then build the two subinterfaces, then OSPF and OSPFv3 in area 0.</li>
+      <li data-i18n="L05.036"><b>swB</b> — Layer 3 switch: create VLAN 30 and 40, access ports, <b>SVIs</b> as the gateways, turn Gi1/0/24 into a <b>routed port</b>, enable <code>ip routing</code>, run OSPF.</li>
+      <li data-i18n="L05.037">Answer the sheet. From <b>Q6 onward, ping every PC from every PC within 300 seconds</b> — some questions read the MAC address table, and entries age out after 300 s.</li>
+      <li data-i18n="L05.038">Optional: add IPv6 to PC3/PC4 and OSPFv3 to swB with your own scheme.</li>
     </ol>
 
-    <details><summary>▸ complete config — rC, the router-on-a-stick</summary><div class="dbody"><pre>ipv6 unicast-routing                    <span class="c">! without this, IPv6 routing is off</span>
+    <details><summary data-i18n="L05.039">▸ complete config — rC, the router-on-a-stick</summary><div class="dbody"><pre>ipv6 unicast-routing                    <span class="c">! without this, IPv6 routing is off</span>
 !
 interface GigabitEthernet0/1            <span class="c">! link to swB</span>
  ip address 192.168.100.1 255.255.255.252
@@ -3791,7 +3791,7 @@ router ospf 1
 ipv6 router ospf 1
  router-id 192.168.100.1                <span class="c">! OSPFv3 has no IPv4 to borrow an ID from</span></pre></div></details>
 
-    <details><summary>▸ complete config — swB, the Layer 3 switch</summary><div class="dbody"><pre>ip routing                              <span class="c">! THE line people forget. Without it swB is a hub with SVIs.</span>
+    <details><summary data-i18n="L05.040">▸ complete config — swB, the Layer 3 switch</summary><div class="dbody"><pre>ip routing                              <span class="c">! THE line people forget. Without it swB is a hub with SVIs.</span>
 !
 vlan 30
  name year3
@@ -3820,7 +3820,7 @@ interface GigabitEthernet1/0/24
 router ospf 1
  network 0.0.0.0 255.255.255.255 area 0</pre></div></details>
 
-    <details><summary>▸ complete config — swA, Layer 2 only</summary><div class="dbody"><pre>vlan 10
+    <details><summary data-i18n="L05.041">▸ complete config — swA, Layer 2 only</summary><div class="dbody"><pre>vlan 10
  name year1
 vlan 20
  name year2
@@ -3836,28 +3836,28 @@ interface GigabitEthernet0/1            <span class="c">! the trunk carrying bot
  switchport mode trunk
 <span class="c">! 2960 is dot1q-only, so no encapsulation command exists here</span></pre></div></details>
 
-    <h4>Verify — in this order</h4>
+    <h4 data-i18n="L05.042">Verify — in this order</h4>
     <div class="tscroll"><table>
-      <tr><th>Command</th><th>Where</th><th>Look for</th></tr>
-      <tr><td class="mono">show ip ospf neighbor</td><td>rC and swB</td><td>One neighbour, state <code>FULL</code>. Nothing else works until this does.</td></tr>
-      <tr><td class="mono">show ip route</td><td>rC</td><td><code>O</code> routes for 192.168.30.0 and .40.0 learned from swB.</td></tr>
-      <tr><td class="mono">show ip route</td><td>swB</td><td><code>O</code> routes for 192.168.10.0 and .20.0, plus <code>C</code> for its own SVIs.</td></tr>
-      <tr><td class="mono">show ip interface brief</td><td>rC</td><td>Both subinterfaces <code>up up</code>. A down subinterface usually means G0/0 itself was never <code>no shutdown</code>.</td></tr>
-      <tr><td class="mono">show ipv6 interface brief</td><td>rC</td><td>The link-local <code>FE80::FACE:10</code> and the global <code>CAFE:1::1</code> both present.</td></tr>
-      <tr><td class="mono">show mac address-table</td><td>swA, swB</td><td>Q6 onward reads this — ping everything first, entries expire after <b>300 s</b>.</td></tr>
+      <tr><th>Command</th><th>Where</th><th data-i18n="L05.045">Look for</th></tr>
+      <tr><td class="mono">show ip ospf neighbor</td><td>rC and swB</td><td data-i18n="L05.048">One neighbour, state <code>FULL</code>. Nothing else works until this does.</td></tr>
+      <tr><td class="mono">show ip route</td><td>rC</td><td data-i18n="L05.051"><code>O</code> routes for 192.168.30.0 and .40.0 learned from swB.</td></tr>
+      <tr><td class="mono">show ip route</td><td>swB</td><td data-i18n="L05.054"><code>O</code> routes for 192.168.10.0 and .20.0, plus <code>C</code> for its own SVIs.</td></tr>
+      <tr><td class="mono">show ip interface brief</td><td>rC</td><td data-i18n="L05.057">Both subinterfaces <code>up up</code>. A down subinterface usually means G0/0 itself was never <code>no shutdown</code>.</td></tr>
+      <tr><td class="mono">show ipv6 interface brief</td><td>rC</td><td data-i18n="L05.060">The link-local <code>FE80::FACE:10</code> and the global <code>CAFE:1::1</code> both present.</td></tr>
+      <tr><td class="mono">show mac address-table</td><td>swA, swB</td><td data-i18n="L05.063">Q6 onward reads this — ping everything first, entries expire after <b>300 s</b>.</td></tr>
     </table></div>
 
-    <div class="box trap"><b>Review checks</b><ul>
-      <li><b>Router-on-a-stick vs SVI.</b> One physical port carrying tagged subinterfaces, versus virtual interfaces inside a switch that already has a routing ASIC. Same result, very different performance.</li>
-      <li>The subinterface number (<code>.1010</code>) is <b>cosmetic</b>. What matters is <code>encapsulation dot1Q 10</code> — that number must match the VLAN.</li>
-      <li><code>ip routing</code> on a Layer 3 switch is off by default. Without it, SVIs come up but nothing routes between them.</li>
-      <li><code>no switchport</code> converts a switchport into a routed port so it can hold an IP directly.</li>
-      <li>OSPFv3 <b>requires a manually configured router-id</b> when there is no IPv4 address to borrow one from.</li>
-      <li>The /30 gives exactly two usable addresses — .1 and .2 — which is precisely a point-to-point link.</li>
-      <li>PC1/PC2 get their IPv6 by <b>SLAAC</b>, which only works because the router advertises the prefix. If the PC shows no address, save/close/reopen Packet Tracer — a known quirk the sheet warns about.</li>
+    <div class="box trap"><b data-i18n="L05.064">Review checks</b><ul>
+      <li data-i18n="L05.065"><b>Router-on-a-stick vs SVI.</b> One physical port carrying tagged subinterfaces, versus virtual interfaces inside a switch that already has a routing ASIC. Same result, very different performance.</li>
+      <li data-i18n="L05.066">The subinterface number (<code>.1010</code>) is <b>cosmetic</b>. What matters is <code>encapsulation dot1Q 10</code> — that number must match the VLAN.</li>
+      <li data-i18n="L05.067"><code>ip routing</code> on a Layer 3 switch is off by default. Without it, SVIs come up but nothing routes between them.</li>
+      <li data-i18n="L05.068"><code>no switchport</code> converts a switchport into a routed port so it can hold an IP directly.</li>
+      <li data-i18n="L05.069">OSPFv3 <b>requires a manually configured router-id</b> when there is no IPv4 address to borrow one from.</li>
+      <li data-i18n="L05.070">The /30 gives exactly two usable addresses — .1 and .2 — which is precisely a point-to-point link.</li>
+      <li data-i18n="L05.071">PC1/PC2 get their IPv6 by <b>SLAAC</b>, which only works because the router advertises the prefix. If the PC shows no address, save/close/reopen Packet Tracer — a known quirk the sheet warns about.</li>
     </ul></div>
 
-    <div class="box wild"><b>In the real world</b>Router-on-a-stick is what you build when the budget bought a Layer 2 switch and a router you already own. Every packet between VLAN 10 and VLAN 20 goes up the trunk, into the router, and back down the same cable — so that one link carries the traffic twice. The Layer 3 switch on the right does the same job in silicon at line rate without leaving the box. This lab puts both in one topology so you can see exactly what you are paying for.</div>
+    <div data-i18n="L05.072" class="box wild"><b>In the real world</b>Router-on-a-stick is what you build when the budget bought a Layer 2 switch and a router you already own. Every packet between VLAN 10 and VLAN 20 goes up the trunk, into the router, and back down the same cable — so that one link carries the traffic twice. The Layer 3 switch on the right does the same job in silicon at line rate without leaving the box. This lab puts both in one topology so you can see exactly what you are paying for.</div>
 
     <div class="foot"><label class="chk"><input type="checkbox" class="dn" data-k="L05"><span> mark done</span></label><button class="btn" data-goto="t08">Inter-VLAN topic →</button></div>
   </article>
@@ -3865,39 +3865,39 @@ interface GigabitEthernet0/1            <span class="c">! the trunk carrying bot
   <!-- L06 -->
   <article class="item lab" id="L06">
     <div class="ph"><span class="badge gr">LAB 06</span><h3>Private VLAN</h3><span class="tag">PVLAN · GNS3 · IOU · Verification</span></div>
-    <p class="tldr">Place community and isolated hosts behind one primary VLAN, then prove the isolation policy through the promiscuous router port.</p>
+    <p data-i18n="L06.003" class="tldr">Place community and isolated hosts behind one primary VLAN, then prove the isolation policy through the promiscuous router port.</p>
 
-    <h4>Objective and platform</h4>
-    <p>Configure and verify Private VLAN operation while reviewing router addressing and Layer 2 switch configuration. This lab requires <b>GNS3 with the GNS3 VM</b>, <b>Layer 2 and Layer 3 IOU images</b>, and <b>VPCS</b> hosts. Only Layer 2 functions of SWA are used.</p>
+    <h4 data-i18n="L06.004">Objective and platform</h4>
+    <p data-i18n="L06.005">Configure and verify Private VLAN operation while reviewing router addressing and Layer 2 switch configuration. This lab requires <b>GNS3 with the GNS3 VM</b>, <b>Layer 2 and Layer 3 IOU images</b>, and <b>VPCS</b> hosts. Only Layer 2 functions of SWA are used.</p>
 
-    <h4>Topology and addressing</h4>
+    <h4 data-i18n="L06.006">Topology and addressing</h4>
     <p class="mono" style="color:var(--dim)">PC5 — RB e0/1 · RB e0/0 — SWA e0/0 promiscuous · SWA e1/0–1 community · SWA e2/0–1 isolated</p>
     <div class="tscroll"><table>
-      <tr><th>Device</th><th>Attached interface</th><th>IPv4 / gateway</th><th>PVLAN role</th></tr>
+      <tr><th>Device</th><th data-i18n="L06.009">Attached interface</th><th>IPv4 / gateway</th><th>PVLAN role</th></tr>
       <tr><td class="mono">PC1</td><td class="mono">SWA e1/0</td><td class="mono">200.10.10.11/24 · 200.10.10.1</td><td>community VLAN 101</td></tr>
       <tr><td class="mono">PC2</td><td class="mono">SWA e1/1</td><td class="mono">200.10.10.12/24 · 200.10.10.1</td><td>community VLAN 101</td></tr>
       <tr><td class="mono">PC3</td><td class="mono">SWA e2/0</td><td class="mono">200.10.10.21/24 · 200.10.10.1</td><td>isolated VLAN 102</td></tr>
       <tr><td class="mono">PC4</td><td class="mono">SWA e2/1</td><td class="mono">200.10.10.22/24 · 200.10.10.1</td><td>isolated VLAN 102</td></tr>
-      <tr><td class="mono">PC5</td><td class="mono">RB e0/1</td><td class="mono">100.1.1.201/24 · 100.1.1.1</td><td>external verification host</td></tr>
-      <tr><td class="mono">RB</td><td class="mono">e0/0 · e0/1</td><td class="mono">200.10.10.1/24 · 100.1.1.1/24</td><td>gateway through promiscuous port</td></tr>
+      <tr><td class="mono">PC5</td><td class="mono">RB e0/1</td><td class="mono">100.1.1.201/24 · 100.1.1.1</td><td data-i18n="L06.026">external verification host</td></tr>
+      <tr><td class="mono">RB</td><td class="mono">e0/0 · e0/1</td><td class="mono">200.10.10.1/24 · 100.1.1.1/24</td><td data-i18n="L06.028">gateway through promiscuous port</td></tr>
     </table></div>
 
-    <h4>Configuration sequence</h4>
+    <h4 data-i18n="L06.029">Configuration sequence</h4>
     <ol class="steps">
-      <li>Configure PC1–PC5 with the exact IPv4 addresses and gateways above. In VPCS, verify each host with <code>show ip</code>.</li>
-      <li>Configure RB e0/0 and e0/1 with the two gateway addresses.</li>
-      <li>Put SWA in <b>VTP transparent</b> mode.</li>
-      <li>Create secondary VLAN <b>101</b> as a <b>community</b> Private VLAN.</li>
-      <li>Create secondary VLAN <b>102</b> as an <b>isolated</b> Private VLAN.</li>
-      <li>Create primary VLAN <b>10</b> and associate secondary VLANs 101 and 102.</li>
-      <li>Configure SWA e0/0 as a <b>promiscuous</b> port and map primary VLAN 10 to secondaries 101 and 102. This link is not a trunk, and RB needs no subinterface.</li>
-      <li>Configure SWA e1/0–1 as community host ports associated with primary 10 and secondary 101.</li>
-      <li>Configure SWA e2/0–1 as isolated host ports associated with primary 10 and secondary 102.</li>
-      <li>Run the required connectivity tests and compare them with the matrix below.</li>
-      <li>Save SWA, RB, and every VPCS host before closing the project.</li>
+      <li data-i18n="L06.030">Configure PC1–PC5 with the exact IPv4 addresses and gateways above. In VPCS, verify each host with <code>show ip</code>.</li>
+      <li data-i18n="L06.031">Configure RB e0/0 and e0/1 with the two gateway addresses.</li>
+      <li data-i18n="L06.032">Put SWA in <b>VTP transparent</b> mode.</li>
+      <li data-i18n="L06.033">Create secondary VLAN <b>101</b> as a <b>community</b> Private VLAN.</li>
+      <li data-i18n="L06.034">Create secondary VLAN <b>102</b> as an <b>isolated</b> Private VLAN.</li>
+      <li data-i18n="L06.035">Create primary VLAN <b>10</b> and associate secondary VLANs 101 and 102.</li>
+      <li data-i18n="L06.036">Configure SWA e0/0 as a <b>promiscuous</b> port and map primary VLAN 10 to secondaries 101 and 102. This link is not a trunk, and RB needs no subinterface.</li>
+      <li data-i18n="L06.037">Configure SWA e1/0–1 as community host ports associated with primary 10 and secondary 101.</li>
+      <li data-i18n="L06.038">Configure SWA e2/0–1 as isolated host ports associated with primary 10 and secondary 102.</li>
+      <li data-i18n="L06.039">Run the required connectivity tests and compare them with the matrix below.</li>
+      <li data-i18n="L06.040">Save SWA, RB, and every VPCS host before closing the project.</li>
     </ol>
 
-    <details><summary>▸ complete SWA and RB configuration</summary><div class="dbody"><pre><span class="c">! ---------- SWA: Layer 2 only ----------</span>
+    <details><summary data-i18n="L06.041">▸ complete SWA and RB configuration</summary><div class="dbody"><pre><span class="c">! ---------- SWA: Layer 2 only ----------</span>
 configure terminal
 vtp mode transparent
 !
@@ -3937,7 +3937,7 @@ interface Ethernet0/1
 end
 copy running-config startup-config</pre></div></details>
 
-    <details><summary>▸ VPCS addressing and save commands</summary><div class="dbody"><pre>PC1&gt; ip 200.10.10.11/24 200.10.10.1
+    <details><summary data-i18n="L06.042">▸ VPCS addressing and save commands</summary><div class="dbody"><pre>PC1&gt; ip 200.10.10.11/24 200.10.10.1
 PC2&gt; ip 200.10.10.12/24 200.10.10.1
 PC3&gt; ip 200.10.10.21/24 200.10.10.1
 PC4&gt; ip 200.10.10.22/24 200.10.10.1
@@ -3946,67 +3946,67 @@ PC5&gt; ip 100.1.1.201/24 100.1.1.1
 show ip
 save</pre></div></details>
 
-    <h4>Expected connectivity</h4>
+    <h4 data-i18n="L06.043">Expected connectivity</h4>
     <div class="tscroll"><table>
-      <tr><th>Required test</th><th>Expected result</th><th>Reason</th></tr>
-      <tr><td>PC1–PC4 ↔ PC5</td><td class="ok"><b>Pass</b></td><td>Every secondary VLAN may reach the promiscuous port and return through RB.</td></tr>
-      <tr><td>PC1 ↔ PC2</td><td class="ok"><b>Pass</b></td><td>Both are members of community VLAN 101.</td></tr>
-      <tr><td>PC3 ↔ PC4</td><td style="color:var(--rd)"><b>Fail</b></td><td>Hosts in isolated VLAN 102 cannot communicate directly.</td></tr>
+      <tr><th data-i18n="L06.044">Required test</th><th data-i18n="L06.045">Expected result</th><th>Reason</th></tr>
+      <tr><td>PC1–PC4 ↔ PC5</td><td class="ok"><b>Pass</b></td><td data-i18n="L06.049">Every secondary VLAN may reach the promiscuous port and return through RB.</td></tr>
+      <tr><td>PC1 ↔ PC2</td><td class="ok"><b>Pass</b></td><td data-i18n="L06.052">Both are members of community VLAN 101.</td></tr>
+      <tr><td>PC3 ↔ PC4</td><td style="color:var(--rd)"><b>Fail</b></td><td data-i18n="L06.055">Hosts in isolated VLAN 102 cannot communicate directly.</td></tr>
     </table></div>
 
-    <div class="box trap"><b>Troubleshooting and persistence</b>If expected behavior is not visible after configuration, save all device configurations and reopen the GNS3 project. Use <code>copy running-config startup-config</code> or <code>write</code> on SWA and RB, and <code>save</code> inside every VPCS console. Without those saves, GNS3 may restore only the topology.</div>
+    <div data-i18n="L06.056" class="box trap"><b>Troubleshooting and persistence</b>If expected behavior is not visible after configuration, save all device configurations and reopen the GNS3 project. Use <code>copy running-config startup-config</code> or <code>write</code> on SWA and RB, and <code>save</code> inside every VPCS console. Without those saves, GNS3 may restore only the topology.</div>
 
     <div class="foot"><label class="chk"><input type="checkbox" class="dn" data-k="L06"><span> mark done</span></label><button class="btn" data-goto="t09">Private VLAN topic →</button></div>
   </article>
 
   <!-- L07 -->
   <article class="item lab" id="L07">
-    <div class="ph"><span class="badge gr">LAB 07</span><h3>Determine Spanning Tree</h3><span class="tag">STP · Manual Calculation · Bridge ID · Midterm Practice</span></div>
-    <p class="tldr">Four switches, every value at default. Calculate the VLAN 1 topology manually from the bridge IDs and port relationships.</p>
+    <div class="ph"><span class="badge gr">LAB 07</span><h3 data-i18n="L07.001">Determine Spanning Tree</h3><span data-i18n="L07.002" class="tag">STP · Manual Calculation · Bridge ID · Midterm Practice</span></div>
+    <p data-i18n="L07.003" class="tldr">Four switches, every value at default. Calculate the VLAN 1 topology manually from the bridge IDs and port relationships.</p>
 
     <h4>Objective</h4>
-    <p>Determine the Spanning Tree Protocol topology by hand. Packet Tracer is not required.</p>
+    <p data-i18n="L07.005">Determine the Spanning Tree Protocol topology by hand. Packet Tracer is not required.</p>
 
-    <h4>What you are given</h4>
+    <h4 data-i18n="L07.006">What you are given</h4>
     <div class="tscroll"><table>
       <tr><th>Switch</th><th>MAC</th><th>Rank</th><th>Ports</th></tr>
-      <tr><td class="mono">SW1</td><td class="mono">000C.858B.5322</td><td class="ok">lowest → root</td><td class="mono">Fa0/1 → SW2 Fa0/4 · Fa0/2 → SW2 Fa0/3</td></tr>
+      <tr><td class="mono">SW1</td><td class="mono">000C.858B.5322</td><td data-i18n="L07.012" class="ok">lowest → root</td><td class="mono">Fa0/1 → SW2 Fa0/4 · Fa0/2 → SW2 Fa0/3</td></tr>
       <tr><td class="mono">SW4</td><td class="mono">000C.CFA1.904D</td><td>2nd lowest</td><td class="mono">Fa0/9 → SW2 Fa0/6 · Fa0/10 → SW3 Fa0/8</td></tr>
       <tr><td class="mono">SW2</td><td class="mono">0040.0B0B.0AB7</td><td>3rd</td><td class="mono">Fa0/3 Fa0/4 → SW1 · Fa0/5 → SW3 · Fa0/6 → SW4</td></tr>
       <tr><td class="mono">SW3</td><td class="mono">0090.21D7.0E24</td><td>highest</td><td class="mono">Fa0/7 → SW2 Fa0/5 · Fa0/8 → SW4 Fa0/10</td></tr>
     </table></div>
-    <p class="sub2">All priorities default → <b>32769</b> for VLAN 1 (32768 + sys-id-ext 1). All links Fast Ethernet → cost <b>19</b> each. Compare MACs left to right, byte by byte: <code>000C.85</code> &lt; <code>000C.CF</code> &lt; <code>0040</code> &lt; <code>0090</code>.</p>
+    <p data-i18n="L07.025" class="sub2">All priorities default → <b>32769</b> for VLAN 1 (32768 + sys-id-ext 1). All links Fast Ethernet → cost <b>19</b> each. Compare MACs left to right, byte by byte: <code>000C.85</code> &lt; <code>000C.CF</code> &lt; <code>0040</code> &lt; <code>0090</code>.</p>
 
-    <h4>The five-step method — use it every single time</h4>
+    <h4 data-i18n="L07.026">The five-step method — use it every single time</h4>
     <ol class="steps">
-      <li><b>Count the blocked ports first.</b> Blocked = switch-to-switch links − (switches − 1) = 5 − 3 = <b>2</b>. Now you know when to stop.</li>
-      <li><b>Elect the root:</b> lowest priority, tie → lowest MAC. <b>All</b> of the root's ports are Designated.</li>
-      <li><b>One Root port per non-root switch:</b> lowest path cost to root → tie → lowest <i>neighbour</i> BID → tie → lowest <i>neighbour</i> port ID.</li>
-      <li><b>One Designated end per link:</b> whichever side is closer to the root; tie → lower BID.</li>
-      <li><b>Leftovers block.</b> Ports facing PCs are always Designated and never block.</li>
+      <li data-i18n="L07.027"><b>Count the blocked ports first.</b> Blocked = switch-to-switch links − (switches − 1) = 5 − 3 = <b>2</b>. Now you know when to stop.</li>
+      <li data-i18n="L07.028"><b>Elect the root:</b> lowest priority, tie → lowest MAC. <b>All</b> of the root's ports are Designated.</li>
+      <li data-i18n="L07.029"><b>One Root port per non-root switch:</b> lowest path cost to root → tie → lowest <i>neighbour</i> BID → tie → lowest <i>neighbour</i> port ID.</li>
+      <li data-i18n="L07.030"><b>One Designated end per link:</b> whichever side is closer to the root; tie → lower BID.</li>
+      <li data-i18n="L07.031"><b>Leftovers block.</b> Ports facing PCs are always Designated and never block.</li>
     </ol>
 
     <div class="box rl"><b>Solved — VLAN 1</b>
     <div class="tscroll" style="margin-top:8px"><table>
       <tr><th>Switch</th><th>Port</th><th>Role</th><th>Why</th></tr>
-      <tr><td class="mono">SW1</td><td class="mono">Fa0/1</td><td class="ok">Designated</td><td>root bridge — every port designated</td></tr>
+      <tr><td class="mono">SW1</td><td class="mono">Fa0/1</td><td class="ok">Designated</td><td data-i18n="L07.040">root bridge — every port designated</td></tr>
       <tr><td class="mono">SW1</td><td class="mono">Fa0/2</td><td class="ok">Designated</td><td>same</td></tr>
-      <tr><td class="mono">SW2</td><td class="mono">Fa0/4</td><td class="ok">Root</td><td>cost 19 tie → sender port <b>128.1</b> beats 128.2</td></tr>
-      <tr><td class="mono">SW2</td><td class="mono">Fa0/3</td><td style="color:var(--rd)"><b>Blocked</b></td><td>the losing half of that tie</td></tr>
-      <tr><td class="mono">SW2</td><td class="mono">Fa0/5</td><td class="ok">Designated</td><td>SW2 cost 19 &lt; SW3 cost 38</td></tr>
-      <tr><td class="mono">SW2</td><td class="mono">Fa0/6</td><td class="ok">Designated</td><td>SW2 cost 19 &lt; SW4 cost 38</td></tr>
-      <tr><td class="mono">SW3</td><td class="mono">Fa0/7</td><td class="ok">Root</td><td>cost 38 via SW2, beats 57 the long way</td></tr>
-      <tr><td class="mono">SW3</td><td class="mono">Fa0/8</td><td style="color:var(--rd)"><b>Blocked</b></td><td>tie at 38 on the SW3–SW4 link → SW4's MAC is lower</td></tr>
-      <tr><td class="mono">SW4</td><td class="mono">Fa0/9</td><td class="ok">Root</td><td>cost 38 via SW2</td></tr>
-      <tr><td class="mono">SW4</td><td class="mono">Fa0/10</td><td class="ok">Designated</td><td>won the tie against SW3</td></tr>
+      <tr><td class="mono">SW2</td><td class="mono">Fa0/4</td><td class="ok">Root</td><td data-i18n="L07.048">cost 19 tie → sender port <b>128.1</b> beats 128.2</td></tr>
+      <tr><td class="mono">SW2</td><td class="mono">Fa0/3</td><td style="color:var(--rd)"><b>Blocked</b></td><td data-i18n="L07.052">the losing half of that tie</td></tr>
+      <tr><td class="mono">SW2</td><td class="mono">Fa0/5</td><td class="ok">Designated</td><td data-i18n="L07.056">SW2 cost 19 &lt; SW3 cost 38</td></tr>
+      <tr><td class="mono">SW2</td><td class="mono">Fa0/6</td><td class="ok">Designated</td><td data-i18n="L07.060">SW2 cost 19 &lt; SW4 cost 38</td></tr>
+      <tr><td class="mono">SW3</td><td class="mono">Fa0/7</td><td class="ok">Root</td><td data-i18n="L07.064">cost 38 via SW2, beats 57 the long way</td></tr>
+      <tr><td class="mono">SW3</td><td class="mono">Fa0/8</td><td style="color:var(--rd)"><b>Blocked</b></td><td data-i18n="L07.068">tie at 38 on the SW3–SW4 link → SW4's MAC is lower</td></tr>
+      <tr><td class="mono">SW4</td><td class="mono">Fa0/9</td><td class="ok">Root</td><td data-i18n="L07.072">cost 38 via SW2</td></tr>
+      <tr><td class="mono">SW4</td><td class="mono">Fa0/10</td><td class="ok">Designated</td><td data-i18n="L07.076">won the tie against SW3</td></tr>
     </table></div>
     Check: exactly <b>2</b> blocked, exactly <b>3</b> root ports, every link has exactly one designated end. ✓</div>
 
     <div class="box trap"><b>Traps</b><ul>
-      <li>The SW3–SW4 tie is decided by <b>MAC</b>, not port number, because both sides sit at cost 38. <code>000C.CFA1</code> (SW4) beats <code>0090.21D7</code> (SW3) — so <b>SW3</b> is the one that blocks.</li>
-      <li>SW2's tie is decided by the <b>sender's</b> port ID, not its own. SW1 Fa0/1 sends 128.1, SW1 Fa0/2 sends 128.2 — so SW2's Fa0/4 (which faces Fa0/1) wins.</li>
-      <li>Path cost accumulates on <b>ingress</b>. SW3 reaching root the long way is 19+19+19 = 57, not 38.</li>
-      <li>Priority is <b>32769</b> for VLAN 1, not 32768 — the extended system ID adds the VLAN number.</li>
+      <li data-i18n="L07.078">The SW3–SW4 tie is decided by <b>MAC</b>, not port number, because both sides sit at cost 38. <code>000C.CFA1</code> (SW4) beats <code>0090.21D7</code> (SW3) — so <b>SW3</b> is the one that blocks.</li>
+      <li data-i18n="L07.079">SW2's tie is decided by the <b>sender's</b> port ID, not its own. SW1 Fa0/1 sends 128.1, SW1 Fa0/2 sends 128.2 — so SW2's Fa0/4 (which faces Fa0/1) wins.</li>
+      <li data-i18n="L07.080">Path cost accumulates on <b>ingress</b>. SW3 reaching root the long way is 19+19+19 = 57, not 38.</li>
+      <li data-i18n="L07.081">Priority is <b>32769</b> for VLAN 1, not 32768 — the extended system ID adds the VLAN number.</li>
     </ul></div>
 
     <div class="foot"><label class="chk"><input type="checkbox" class="dn" data-k="L07"><span> mark done</span></label><button class="btn" data-goto="t10">STP topic →</button></div>
@@ -4015,7 +4015,7 @@ save</pre></div></details>
   <!-- SIMULATOR -->
   <div class="panel pv" id="sim">
     <div class="ph"><h2>STP Simulator</h2><span class="badge vi right">labs 07 · 08 · 09</span></div>
-    <p class="sub2">One topology, four states. Click a scenario and watch the roles move.</p>
+    <p data-i18n="labs.064" class="sub2">One topology, four states. Click a scenario and watch the roles move.</p>
     <div class="row">
       <button class="btn" data-sc="l8v1">L08 · VLAN 1</button>
       <button class="btn" data-sc="l8v10">L08 · VLAN 10</button>
@@ -4080,31 +4080,31 @@ save</pre></div></details>
       <g id="P11" transform="translate(122,350)"><circle r="9" fill="#6366f1"/><text text-anchor="middle" dy="4" fill="#fff" font-size="10.5" font-weight="800" font-family="monospace">D</text></g>
     </svg>
     <div class="legend">
-      <span><span class="dot" style="background:#34d399"></span>R root port</span>
-      <span><span class="dot" style="background:#6366f1"></span>D designated</span>
-      <span><span class="dot" style="background:#f87171"></span>X blocked</span>
-      <span>dashed = not forwarding</span>
+      <span data-i18n="labs.065"><span class="dot" style="background:#34d399"></span>R root port</span>
+      <span data-i18n="labs.066"><span class="dot" style="background:#6366f1"></span>D designated</span>
+      <span data-i18n="labs.067"><span class="dot" style="background:#f87171"></span>X blocked</span>
+      <span data-i18n="labs.068">dashed = not forwarding</span>
     </div>
     <div class="why" id="simWhy" style="margin-top:14px"></div>
   </div>
 
   <!-- L08 -->
   <article class="item lab" id="L08">
-    <div class="ph"><span class="badge gr">LAB 08</span><h3>Verifying Spanning Tree</h3><span class="tag">STP · PVST+ · Verification · Packet Tracer</span></div>
-    <p class="tldr">Same topology as Lab 07, but now you open the file and read the truth off the switches. Two VLANs, two different trees — that is PVST+ in one screenshot.</p>
+    <div class="ph"><span class="badge gr">LAB 08</span><h3 data-i18n="L08.001">Verifying Spanning Tree</h3><span data-i18n="L08.002" class="tag">STP · PVST+ · Verification · Packet Tracer</span></div>
+    <p data-i18n="L08.003" class="tldr">Same topology as Lab 07, but now you open the file and read the truth off the switches. Two VLANs, two different trees — that is PVST+ in one screenshot.</p>
 
     <h4>Objective</h4>
-    <p>Verify the STP topology with <code>show spanning-tree</code>, and understand why VLAN 1 and VLAN 10 produce different answers on identical cabling.</p>
+    <p data-i18n="L08.005">Verify the STP topology with <code>show spanning-tree</code>, and understand why VLAN 1 and VLAN 10 produce different answers on identical cabling.</p>
 
     <h4>Steps</h4>
     <ol class="steps">
-      <li>Download <code>2026CPE434Lab08STP.pkt</code> and open with Packet Tracer 9.0.</li>
-      <li>Wait at least <b>1 minute</b>, or press <b>Fast Forward Time</b>. STP has not converged before that.</li>
-      <li>Run <code>show spanning-tree</code> on all four switches and answer.</li>
+      <li data-i18n="L08.007">Download <code>2026CPE434Lab08STP.pkt</code> and open with Packet Tracer 9.0.</li>
+      <li data-i18n="L08.008">Wait at least <b>1 minute</b>, or press <b>Fast Forward Time</b>. STP has not converged before that.</li>
+      <li data-i18n="L08.009">Run <code>show spanning-tree</code> on all four switches and answer.</li>
     </ol>
-    <p class="sub2">Topology adds <b>PCA 192.168.10.5</b> on <b>SW3 Fa0/11</b>, access port in VLAN 10. Everything else is Lab 07.</p>
+    <p data-i18n="L08.010" class="sub2">Topology adds <b>PCA 192.168.10.5</b> on <b>SW3 Fa0/11</b>, access port in VLAN 10. Everything else is Lab 07.</p>
 
-    <details><summary>▸ how to read the output</summary><div class="dbody"><pre>SW3# show spanning-tree vlan 10
+    <details><summary data-i18n="L08.011">▸ how to read the output</summary><div class="dbody"><pre>SW3# show spanning-tree vlan 10
 
 VLAN0010
   Spanning tree enabled protocol ieee
@@ -4125,22 +4125,22 @@ Fa0/11      Desg FWD 19     128.11    P2p
 <span class="c">! If BLOCK 1 and BLOCK 2 show the same address, that switch IS the root —</span>
 <span class="c">! and IOS prints "This bridge is the root" between them.</span></pre></div></details>
 
-    <div class="box rl"><b>Verified reasoning key</b>
-    <p style="margin-top:6px"><b>Q1 · MAC addresses</b> — read from the <i>Bridge ID → Address</i> line; same base MAC in every VLAN block.</p>
+    <div class="box rl"><b data-i18n="L08.012">Verified reasoning key</b>
+    <p data-i18n="L08.013" style="margin-top:6px"><b>Q1 · MAC addresses</b> — read from the <i>Bridge ID → Address</i> line; same base MAC in every VLAN block.</p>
     <p class="mono">SW1 000C.858B.5322 · SW2 0040.0B0B.0AB7 · SW3 0090.21D7.0E24 · SW4 000C.CFA1.904D</p>
-    <p><b>Q2 · VLAN 1 priority</b> — all four are <b>32769</b>. Default 32768 + sys-id-ext 1. Type it without a comma.</p>
-    <p><b>Q3 · Interface ID of SW2 Fa0/4</b> — <b>128.4</b>. Port priority (128) dot port number. It is the <code>Prio.Nbr</code> column.</p>
-    <p><b>Q4 · Root for VLAN 1</b> — <b>SW1</b>. All priorities tie at 32769 → lowest MAC wins, <code>000C.858B</code>.</p>
-    <p><b>Q5 · SW2 port roles, VLAN 1</b></p>
+    <p data-i18n="L08.015"><b>Q2 · VLAN 1 priority</b> — all four are <b>32769</b>. Default 32768 + sys-id-ext 1. Type it without a comma.</p>
+    <p data-i18n="L08.016"><b>Q3 · Interface ID of SW2 Fa0/4</b> — <b>128.4</b>. Port priority (128) dot port number. It is the <code>Prio.Nbr</code> column.</p>
+    <p data-i18n="L08.017"><b>Q4 · Root for VLAN 1</b> — <b>SW1</b>. All priorities tie at 32769 → lowest MAC wins, <code>000C.858B</code>.</p>
+    <p data-i18n="L08.018"><b>Q5 · SW2 port roles, VLAN 1</b></p>
     <div class="tscroll"><table>
       <tr><th>Fa0/3</th><th>Fa0/4</th><th>Fa0/5</th><th>Fa0/6</th></tr>
       <tr><td style="color:var(--rd)"><b>Blocked</b></td><td class="ok">Root</td><td class="ok">Designated</td><td class="ok">Designated</td></tr>
     </table></div>
-    <p class="sub2">Both uplinks cost 19 → tie broken by the sender's port ID: SW1 Fa0/1 = 128.1 beats Fa0/2 = 128.2, so SW2 Fa0/4 is Root and Fa0/3 blocks. Fa0/5 and Fa0/6 are Designated because SW2 (19) is closer to root than SW3/SW4 (38).</p>
-    <p><b>Q6 · VLAN 10 priority</b> — <b>SW1 36874</b> · SW2, SW3, SW4 all <b>32778</b>.</p>
-    <p class="sub2">SW1 was deliberately configured to 36864 in the base file, so 36864 + 10 = 36874. It loses the VLAN 10 election on purpose. The others are default 32768 + 10.</p>
-    <p><b>Q7 · Root for VLAN 10</b> — <b>SW4</b>. SW1 is out at 36874; the remaining three tie at 32778 → lowest MAC <code>000C.CFA1.904D</code>.</p>
-    <p><b>Q8 · All port roles, VLAN 10</b></p>
+    <p data-i18n="L08.027" class="sub2">Both uplinks cost 19 → tie broken by the sender's port ID: SW1 Fa0/1 = 128.1 beats Fa0/2 = 128.2, so SW2 Fa0/4 is Root and Fa0/3 blocks. Fa0/5 and Fa0/6 are Designated because SW2 (19) is closer to root than SW3/SW4 (38).</p>
+    <p data-i18n="L08.028"><b>Q6 · VLAN 10 priority</b> — <b>SW1 36874</b> · SW2, SW3, SW4 all <b>32778</b>.</p>
+    <p data-i18n="L08.029" class="sub2">SW1 was deliberately configured to 36864 in the base file, so 36864 + 10 = 36874. It loses the VLAN 10 election on purpose. The others are default 32768 + 10.</p>
+    <p data-i18n="L08.030"><b>Q7 · Root for VLAN 10</b> — <b>SW4</b>. SW1 is out at 36874; the remaining three tie at 32778 → lowest MAC <code>000C.CFA1.904D</code>.</p>
+    <p data-i18n="L08.031"><b>Q8 · All port roles, VLAN 10</b></p>
     <div class="tscroll"><table>
       <tr><th>Port</th><th>Switch</th><th>Role</th><th>Port</th><th>Switch</th><th>Role</th></tr>
       <tr><td class="mono">Fa0/1</td><td class="mono">SW1</td><td style="color:var(--rd)"><b>Blocked</b></td><td class="mono">Fa0/7</td><td class="mono">SW3</td><td style="color:var(--rd)"><b>Blocked</b></td></tr>
@@ -4148,14 +4148,14 @@ Fa0/11      Desg FWD 19     128.11    P2p
       <tr><td class="mono">Fa0/3</td><td class="mono">SW2</td><td class="ok">Designated</td><td class="mono">Fa0/9</td><td class="mono">SW4</td><td class="ok">Designated</td></tr>
       <tr><td class="mono">Fa0/4</td><td class="mono">SW2</td><td class="ok">Designated</td><td class="mono">Fa0/10</td><td class="mono">SW4</td><td class="ok">Designated</td></tr>
       <tr><td class="mono">Fa0/5</td><td class="mono">SW2</td><td class="ok">Designated</td><td class="mono">Fa0/11</td><td class="mono">SW3</td><td class="ok">Designated</td></tr>
-      <tr><td class="mono">Fa0/6</td><td class="mono">SW2</td><td class="ok">Root</td><td colspan="3" class="sub2">edge port to PCA — never blocks</td></tr>
+      <tr><td class="mono">Fa0/6</td><td class="mono">SW2</td><td class="ok">Root</td><td data-i18n="L08.071" colspan="3" class="sub2">edge port to PCA — never blocks</td></tr>
     </table></div>
-    <p class="sub2">Root is SW4, so Fa0/9 and Fa0/10 are Designated. SW2 and SW3 each reach SW4 directly (root ports Fa0/6 and Fa0/8). On the SW2–SW3 link both cost 19 → lower BID wins, SW2 takes Designated and SW3 Fa0/7 blocks. SW1 can only reach the root through SW2 at cost 38, so SW2 is Designated on both Fa0/3 and Fa0/4; SW1 picks Fa0/2 as its root port (sender 128.3 beats 128.4) and blocks Fa0/1.</p></div>
+    <p data-i18n="L08.072" class="sub2">Root is SW4, so Fa0/9 and Fa0/10 are Designated. SW2 and SW3 each reach SW4 directly (root ports Fa0/6 and Fa0/8). On the SW2–SW3 link both cost 19 → lower BID wins, SW2 takes Designated and SW3 Fa0/7 blocks. SW1 can only reach the root through SW2 at cost 38, so SW2 is Designated on both Fa0/3 and Fa0/4; SW1 picks Fa0/2 as its root port (sender 128.3 beats 128.4) and blocks Fa0/1.</p></div>
 
-    <div class="box trap"><b>The one idea to take away</b><ul>
-      <li>Identical cables, identical costs — and yet <b>VLAN 1 blocks SW2 Fa0/3 + SW3 Fa0/8 while VLAN 10 blocks SW1 Fa0/1 + SW3 Fa0/7</b>. Different roots, different trees. That is PVST+: one independent spanning tree per VLAN, and you can steer each one separately.</li>
-      <li>Blocked count is <b>2 in both VLANs</b> — 5 links − 3. The count never changes; only which ports lose does.</li>
-      <li>Priority always displays as configured + VLAN number. If a question gives you 36874 and asks the configured value, subtract the VLAN: 36864.</li>
+    <div class="box trap"><b data-i18n="L08.073">The one idea to take away</b><ul>
+      <li data-i18n="L08.074">Identical cables, identical costs — and yet <b>VLAN 1 blocks SW2 Fa0/3 + SW3 Fa0/8 while VLAN 10 blocks SW1 Fa0/1 + SW3 Fa0/7</b>. Different roots, different trees. That is PVST+: one independent spanning tree per VLAN, and you can steer each one separately.</li>
+      <li data-i18n="L08.075">Blocked count is <b>2 in both VLANs</b> — 5 links − 3. The count never changes; only which ports lose does.</li>
+      <li data-i18n="L08.076">Priority always displays as configured + VLAN number. If a question gives you 36874 and asks the configured value, subtract the VLAN: 36864.</li>
     </ul></div>
 
     <div class="foot"><label class="chk"><input type="checkbox" class="dn" data-k="L08"><span> mark done</span></label><button class="btn" data-goto="t10">STP topic →</button></div>
@@ -4163,28 +4163,28 @@ Fa0/11      Desg FWD 19     128.11    P2p
 
   <!-- L09 -->
   <article class="item lab" id="L09">
-    <div class="ph"><span class="badge gr">LAB 09</span><h3>Configuring Spanning Tree</h3><span class="tag">STP · Bridge Priority · Root Primary · Packet Tracer</span></div>
-    <p class="tldr">Stop letting MAC addresses decide your network. Set priorities on purpose, then watch what Cisco's <code>root primary</code> shortcut actually calculates.</p>
+    <div class="ph"><span class="badge gr">LAB 09</span><h3 data-i18n="L09.001">Configuring Spanning Tree</h3><span data-i18n="L09.002" class="tag">STP · Bridge Priority · Root Primary · Packet Tracer</span></div>
+    <p data-i18n="L09.003" class="tldr">Stop letting MAC addresses decide your network. Set priorities on purpose, then watch what Cisco's <code>root primary</code> shortcut actually calculates.</p>
 
     <h4>Objective</h4>
-    <p>Configure STP bridge priority, configure the root bridge with the Cisco shortcut, and verify the resulting tree.</p>
+    <p data-i18n="L09.005">Configure STP bridge priority, configure the root bridge with the Cisco shortcut, and verify the resulting tree.</p>
 
-    <h4>Priorities to configure — VLAN 10 only</h4>
+    <h4 data-i18n="L09.006">Priorities to configure — VLAN 10 only</h4>
     <div class="tscroll"><table>
       <tr><th>Switch</th><th>Configured</th><th>Displayed (+ VLAN 10)</th><th>Result</th></tr>
-      <tr><td class="mono">SW1</td><td class="mono">20480</td><td class="mono">20490</td><td class="ok">root, before step 5</td></tr>
-      <tr><td class="mono">SW2</td><td class="mono">24576</td><td class="mono">24586</td><td>→ becomes 16384 after step 5</td></tr>
+      <tr><td class="mono">SW1</td><td class="mono">20480</td><td class="mono">20490</td><td data-i18n="L09.012" class="ok">root, before step 5</td></tr>
+      <tr><td class="mono">SW2</td><td class="mono">24576</td><td class="mono">24586</td><td data-i18n="L09.014">→ becomes 16384 after step 5</td></tr>
       <tr><td class="mono">SW3</td><td class="mono">32768</td><td class="mono">32778</td><td>default</td></tr>
-      <tr><td class="mono">SW4</td><td class="mono">40960</td><td class="mono">40970</td><td>furthest from root</td></tr>
+      <tr><td class="mono">SW4</td><td class="mono">40960</td><td class="mono">40970</td><td data-i18n="L09.018">furthest from root</td></tr>
     </table></div>
 
-    <h4>Steps, as the sheet numbers them</h4>
+    <h4 data-i18n="L09.019">Steps, as the sheet numbers them</h4>
     <ol class="steps">
-      <li>Open the Lab 08 file.</li>
-      <li>Wait 1 minute or Fast Forward Time.</li>
-      <li>Configure the four VLAN 10 priorities above. Wait again.</li>
+      <li data-i18n="L09.020">Open the Lab 08 file.</li>
+      <li data-i18n="L09.021">Wait 1 minute or Fast Forward Time.</li>
+      <li data-i18n="L09.022">Configure the four VLAN 10 priorities above. Wait again.</li>
       <li>Answer <b>Q1–4</b>.</li>
-      <li>On SW2: <code>spanning-tree vlan 10 root primary</code>. Wait again.</li>
+      <li data-i18n="L09.024">On SW2: <code>spanning-tree vlan 10 root primary</code>. Wait again.</li>
       <li>Answer <b>Q5–8</b>.</li>
     </ol>
 
@@ -4201,10 +4201,10 @@ SW2(config)# spanning-tree vlan 10 root primary
 show spanning-tree vlan 10
 show spanning-tree vlan 10 root      <span class="c">! one-line summary</span></pre></div></details>
 
-    <div class="box rl"><b>Verified reasoning key</b>
-    <p style="margin-top:6px"><b>Q1 · VLAN 10 priorities</b> — SW1 <b>20490</b> · SW2 <b>24586</b> · SW3 <b>32778</b> · SW4 <b>40970</b>. Configured + 10, no commas.</p>
-    <p><b>Q2 · Root per VLAN</b> — VLAN 1 → <b>SW1</b>, VLAN 10 → <b>SW1</b>. Same winner, two different reasons: VLAN 1 is untouched so all tie at 32769 and the lowest MAC wins; VLAN 10 now has priorities and SW1 holds the lowest.</p>
-    <p><b>Q3 · Port roles, VLAN 10, before <code>root primary</code></b></p>
+    <div class="box rl"><b data-i18n="L09.027">Verified reasoning key</b>
+    <p data-i18n="L09.028" style="margin-top:6px"><b>Q1 · VLAN 10 priorities</b> — SW1 <b>20490</b> · SW2 <b>24586</b> · SW3 <b>32778</b> · SW4 <b>40970</b>. Configured + 10, no commas.</p>
+    <p data-i18n="L09.029"><b>Q2 · Root per VLAN</b> — VLAN 1 → <b>SW1</b>, VLAN 10 → <b>SW1</b>. Same winner, two different reasons: VLAN 1 is untouched so all tie at 32769 and the lowest MAC wins; VLAN 10 now has priorities and SW1 holds the lowest.</p>
+    <p data-i18n="L09.030"><b>Q3 · Port roles, VLAN 10, before <code>root primary</code></b></p>
     <div class="tscroll"><table>
       <tr><th>Port</th><th>Sw</th><th>Role</th><th>Port</th><th>Sw</th><th>Role</th></tr>
       <tr><td class="mono">Fa0/1</td><td class="mono">SW1</td><td class="ok">Designated</td><td class="mono">Fa0/6</td><td class="mono">SW2</td><td class="ok">Designated</td></tr>
@@ -4213,13 +4213,13 @@ show spanning-tree vlan 10 root      <span class="c">! one-line summary</span></
       <tr><td class="mono">Fa0/4</td><td class="mono">SW2</td><td class="ok">Root</td><td class="mono">Fa0/9</td><td class="mono">SW4</td><td class="ok">Root</td></tr>
       <tr><td class="mono">Fa0/5</td><td class="mono">SW2</td><td class="ok">Designated</td><td class="mono">Fa0/10</td><td class="mono">SW4</td><td style="color:var(--rd)"><b>Blocked</b></td></tr>
     </table></div>
-    <p class="sub2">Root SW1 → all its ports Designated. SW2's two equal paths break on sender port ID (128.1 beats 128.2) → Fa0/4 Root, Fa0/3 blocks. SW3 and SW4 both reach root for 38. On SW3–SW4, lower BID wins: SW3 (32778) beats SW4 (40970), so Fa0/8 Designated and Fa0/10 blocks. Blocked = 5 − 3 = 2 ✓</p>
-    <p><b>Q4 · Are VLAN 1 and VLAN 10 the same shape?</b> — <b>False</b>. Both roots happen to be SW1, but the SW3–SW4 link flips: VLAN 1 breaks the tie on MAC (SW4 wins, SW3 Fa0/8 blocks); VLAN 10 breaks it on priority (SW3 wins, SW4 Fa0/10 blocks).</p>
-    <p><b>Q5 · Root after <code>root primary</code> on SW2</b> — VLAN 1 → <b>SW1</b> (untouched), VLAN 10 → <b>SW2</b>.</p>
-    <p><b>Q6 · SW2's VLAN 10 priority now</b> — <b>16394</b>, i.e. configured 16384.</p>
-    <p class="sub2">The rule: if the current lowest priority is <b>above</b> 24576, take 24576; otherwise go <b>4096 below it</b>. SW1 held 20480, which is not above 24576, so SW2 takes 20480 − 4096 = 16384 → displayed 16394. This is the single most-missed question in the lab.</p>
-    <p><b>Q7 · Run <code>root primary</code> again — priority now?</b> — <b>16394, unchanged</b>. The command recalculates against the other switches every time; it is <b>not cumulative</b>. The lowest rival is still SW1 at 20480, so the answer is still 20480 − 4096.</p>
-    <p><b>Q8 · Port roles, VLAN 10, after <code>root primary</code></b></p>
+    <p data-i18n="L09.067" class="sub2">Root SW1 → all its ports Designated. SW2's two equal paths break on sender port ID (128.1 beats 128.2) → Fa0/4 Root, Fa0/3 blocks. SW3 and SW4 both reach root for 38. On SW3–SW4, lower BID wins: SW3 (32778) beats SW4 (40970), so Fa0/8 Designated and Fa0/10 blocks. Blocked = 5 − 3 = 2 ✓</p>
+    <p data-i18n="L09.068"><b>Q4 · Are VLAN 1 and VLAN 10 the same shape?</b> — <b>False</b>. Both roots happen to be SW1, but the SW3–SW4 link flips: VLAN 1 breaks the tie on MAC (SW4 wins, SW3 Fa0/8 blocks); VLAN 10 breaks it on priority (SW3 wins, SW4 Fa0/10 blocks).</p>
+    <p data-i18n="L09.069"><b>Q5 · Root after <code>root primary</code> on SW2</b> — VLAN 1 → <b>SW1</b> (untouched), VLAN 10 → <b>SW2</b>.</p>
+    <p data-i18n="L09.070"><b>Q6 · SW2's VLAN 10 priority now</b> — <b>16394</b>, i.e. configured 16384.</p>
+    <p data-i18n="L09.071" class="sub2">The rule: if the current lowest priority is <b>above</b> 24576, take 24576; otherwise go <b>4096 below it</b>. SW1 held 20480, which is not above 24576, so SW2 takes 20480 − 4096 = 16384 → displayed 16394. This is the single most-missed question in the lab.</p>
+    <p data-i18n="L09.072"><b>Q7 · Run <code>root primary</code> again — priority now?</b> — <b>16394, unchanged</b>. The command recalculates against the other switches every time; it is <b>not cumulative</b>. The lowest rival is still SW1 at 20480, so the answer is still 20480 − 4096.</p>
+    <p data-i18n="L09.073"><b>Q8 · Port roles, VLAN 10, after <code>root primary</code></b></p>
     <div class="tscroll"><table>
       <tr><th>Port</th><th>Sw</th><th>Role</th><th>Port</th><th>Sw</th><th>Role</th></tr>
       <tr><td class="mono">Fa0/1</td><td class="mono">SW1</td><td style="color:var(--rd)"><b>Blocked</b></td><td class="mono">Fa0/6</td><td class="mono">SW2</td><td class="ok">Designated</td></tr>
@@ -4228,14 +4228,14 @@ show spanning-tree vlan 10 root      <span class="c">! one-line summary</span></
       <tr><td class="mono">Fa0/4</td><td class="mono">SW2</td><td class="ok">Designated</td><td class="mono">Fa0/9</td><td class="mono">SW4</td><td class="ok">Root</td></tr>
       <tr><td class="mono">Fa0/5</td><td class="mono">SW2</td><td class="ok">Designated</td><td class="mono">Fa0/10</td><td class="mono">SW4</td><td style="color:var(--rd)"><b>Blocked</b></td></tr>
     </table></div>
-    <p class="sub2">Root is now SW2, so all four SW2 ports are Designated. SW1 picks between its two links — sender SW2 Fa0/3 (128.3) beats Fa0/4 (128.4), and that cable lands on SW1 Fa0/2, so Fa0/2 is Root and Fa0/1 blocks. Exact mirror image of Q3. SW3 and SW4 keep Fa0/7 and Fa0/9, now cost 19 straight to the root; the SW3–SW4 tie is unchanged.</p></div>
+    <p data-i18n="L09.110" class="sub2">Root is now SW2, so all four SW2 ports are Designated. SW1 picks between its two links — sender SW2 Fa0/3 (128.3) beats Fa0/4 (128.4), and that cable lands on SW1 Fa0/2, so Fa0/2 is Root and Fa0/1 blocks. Exact mirror image of Q3. SW3 and SW4 keep Fa0/7 and Fa0/9, now cost 19 straight to the root; the SW3–SW4 tie is unchanged.</p></div>
 
-    <div class="box trap"><b>Review checks</b><ul>
-      <li>Priority must be a <b>multiple of 4096</b>. 20000 is rejected; 20480 is accepted.</li>
-      <li><b>Displayed = configured + VLAN ID.</b> Every priority question hides this. 16384 → 16394 for VLAN 10.</li>
-      <li><code>root primary</code> = "current lowest above 24576 → take 24576, else lowest − 4096", computed once, never cumulative. <code>root secondary</code> always lands on 28672.</li>
-      <li>Changing priority for VLAN 10 leaves VLAN 1 completely alone. Always check which VLAN a question is about.</li>
-      <li>The tie-break order never changes: <b>cost → sender BID → sender port priority → sender port number</b>.</li>
+    <div class="box trap"><b data-i18n="L09.111">Review checks</b><ul>
+      <li data-i18n="L09.112">Priority must be a <b>multiple of 4096</b>. 20000 is rejected; 20480 is accepted.</li>
+      <li data-i18n="L09.113"><b>Displayed = configured + VLAN ID.</b> Every priority question hides this. 16384 → 16394 for VLAN 10.</li>
+      <li data-i18n="L09.114"><code>root primary</code> = "current lowest above 24576 → take 24576, else lowest − 4096", computed once, never cumulative. <code>root secondary</code> always lands on 28672.</li>
+      <li data-i18n="L09.115">Changing priority for VLAN 10 leaves VLAN 1 completely alone. Always check which VLAN a question is about.</li>
+      <li data-i18n="L09.116">The tie-break order never changes: <b>cost → sender BID → sender port priority → sender port number</b>.</li>
     </ul></div>
 
     <div class="foot"><label class="chk"><input type="checkbox" class="dn" data-k="L09"><span> mark done</span></label><button class="btn" data-goto="t11">STP tuning topic →</button></div>
@@ -4243,39 +4243,39 @@ show spanning-tree vlan 10 root      <span class="c">! one-line summary</span></
 
   <!-- L10 -->
   <article class="item lab" id="L10">
-    <div class="ph"><span class="badge gr">LAB 10</span><h3>STP with Topology Changes</h3><span class="tag">STP · Convergence · PortFast · Packet Tracer</span></div>
-    <p class="tldr">Break things on purpose and time the recovery. Five experiments that turn the 15+15 second forward-delay from a number on a slide into something you watch happen.</p>
+    <div class="ph"><span class="badge gr">LAB 10</span><h3 data-i18n="L10.001">STP with Topology Changes</h3><span data-i18n="L10.002" class="tag">STP · Convergence · PortFast · Packet Tracer</span></div>
+    <p data-i18n="L10.003" class="tldr">Break things on purpose and time the recovery. Five experiments that turn the 15+15 second forward-delay from a number on a slide into something you watch happen.</p>
 
     <h4>Objective</h4>
-    <p>Observe how STP responds to topology changes, verify port states <i>during</i> the transition, and explain why PortFast belongs on access ports.</p>
+    <p data-i18n="L10.005">Observe how STP responds to topology changes, verify port states <i>during</i> the transition, and explain why PortFast belongs on access ports.</p>
 
     <h4>Setup</h4>
-    <p class="mono" style="color:var(--dim)">Lab 09 file <b>after step 5</b> · SW1 20480 · <b>SW2 16384 (root)</b> · SW3 32768 · SW4 40960</p>
+    <p data-i18n="L10.007" class="mono" style="color:var(--dim)">Lab 09 file <b>after step 5</b> · SW1 20480 · <b>SW2 16384 (root)</b> · SW3 32768 · SW4 40960</p>
     <div class="tscroll"><table>
       <tr><th>PC</th><th>Attached to</th><th>Address</th><th>VLAN</th></tr>
       <tr><td class="mono">PCA</td><td class="mono">SW3 Fa0/11</td><td class="mono">192.168.10.5/24</td><td class="mono">10 access</td></tr>
       <tr><td class="mono">PCB <span class="ok">new</span></td><td class="mono"><b>SW4 Fa0/12</b></td><td class="mono">192.168.10.6/24</td><td class="mono">10 access</td></tr>
     </table></div>
-    <p class="sub2">Add PCB first, wait a minute, then re-verify all four priorities against the figure before you start — the whole lab is meaningless if the tree is not the one you think it is.</p>
+    <p data-i18n="L10.018" class="sub2">Add PCB first, wait a minute, then re-verify all four priorities against the figure before you start — the whole lab is meaningless if the tree is not the one you think it is.</p>
 
-    <h4>Baseline — confirm this before experiment 1</h4>
+    <h4 data-i18n="L10.019">Baseline — confirm this before experiment 1</h4>
     <pre>SW1:  Fa0/1 Altn BLK    Fa0/2 Root FWD
 SW2:  all Desg FWD                        <span class="c">! root bridge</span>
 SW3:  Fa0/7 Root FWD    Fa0/8 Desg FWD    Fa0/11 Desg FWD
 SW4:  Fa0/9 Root FWD    Fa0/10 Altn BLK   Fa0/12 Desg FWD</pre>
 
-    <h4>The five experiments</h4>
+    <h4 data-i18n="L10.020">The five experiments</h4>
     <div class="tscroll"><table>
-      <tr><th>#</th><th>Do this</th><th>Read within 29 s</th><th>Result</th></tr>
-      <tr><td class="mono">1</td><td>Power PCA <b>off</b> → <b>on</b></td><td class="mono">SW3 vlan 10</td><td>Fa0/11 crawls <b>LIS → LRN → FWD</b>, ~30 s of dead port</td></tr>
-      <tr><td class="mono">2</td><td><code>spanning-tree portfast</code> on Fa0/11, repeat</td><td class="mono">SW3 vlan 10</td><td>Fa0/11 is <b>FWD instantly</b> — the entire argument for PortFast</td></tr>
-      <tr><td class="mono">3</td><td>just look</td><td class="mono">SW4 vlan 10</td><td>Fa0/9 <b>Root FWD</b> · Fa0/10 <b>Altn BLK</b></td></tr>
-      <tr><td class="mono">4</td><td><code>shutdown</code> SW4 Fa0/9</td><td class="mono">SW4 vlan 10</td><td>Fa0/10 promotes to <b>Root</b>, walks LIS → LRN ≈ 30 s</td></tr>
-      <tr><td class="mono">5</td><td><code>no shutdown</code> Fa0/9</td><td class="mono">SW4 vlan 10</td><td>Fa0/9 retakes Root while still transitioning (<b>LIS or LRN</b>, depending on capture time); Fa0/10 drops to <b>Altn BLK</b> immediately</td></tr>
+      <tr><th>#</th><th>Do this</th><th data-i18n="L10.022">Read within 29 s</th><th>Result</th></tr>
+      <tr><td class="mono">1</td><td data-i18n="L10.024">Power PCA <b>off</b> → <b>on</b></td><td class="mono">SW3 vlan 10</td><td data-i18n="L10.026">Fa0/11 crawls <b>LIS → LRN → FWD</b>, ~30 s of dead port</td></tr>
+      <tr><td class="mono">2</td><td data-i18n="L10.027"><code>spanning-tree portfast</code> on Fa0/11, repeat</td><td class="mono">SW3 vlan 10</td><td data-i18n="L10.029">Fa0/11 is <b>FWD instantly</b> — the entire argument for PortFast</td></tr>
+      <tr><td class="mono">3</td><td data-i18n="L10.030">just look</td><td class="mono">SW4 vlan 10</td><td data-i18n="L10.032">Fa0/9 <b>Root FWD</b> · Fa0/10 <b>Altn BLK</b></td></tr>
+      <tr><td class="mono">4</td><td><code>shutdown</code> SW4 Fa0/9</td><td class="mono">SW4 vlan 10</td><td data-i18n="L10.035">Fa0/10 promotes to <b>Root</b>, walks LIS → LRN ≈ 30 s</td></tr>
+      <tr><td class="mono">5</td><td><code>no shutdown</code> Fa0/9</td><td class="mono">SW4 vlan 10</td><td data-i18n="L10.038">Fa0/9 retakes Root while still transitioning (<b>LIS or LRN</b>, depending on capture time); Fa0/10 drops to <b>Altn BLK</b> immediately</td></tr>
     </table></div>
-    <p class="sub2">Wait at least one minute between sections. At the end, save the running configuration on all four switches and save the Packet Tracer project under a new filename; LAB 11 starts from this file.</p>
+    <p data-i18n="L10.039" class="sub2">Wait at least one minute between sections. At the end, save the running configuration on all four switches and save the Packet Tracer project under a new filename; LAB 11 starts from this file.</p>
 
-    <div class="box wild"><b>Catching the 29-second window</b>
+    <div data-i18n="L10.040" class="box wild"><b>Catching the 29-second window</b>
     <b>1.</b> Type the show command but <b>do not press Enter</b> — trigger the event, come back, hit Enter.
     <b>2.</b> For the shut / no-shut pair, stay in config mode and use <code>do show spanning-tree vlan 10</code> — zero navigation.
     <b>3.</b> <b>Never</b> press Fast Forward Time inside the window; it jumps 30 s and you land on FWD. Do press it <i>between</i> sections.
@@ -4301,45 +4301,45 @@ SW4(config-if)# do show spanning-tree vlan 10      <span class="c">! wait ~5 s f
 end
 copy running-config startup-config</pre></div></details>
 
-    <div class="box rl"><b>Verified reasoning key</b>
+    <div class="box rl"><b data-i18n="L10.042">Verified reasoning key</b>
     <div class="tscroll" style="margin-top:8px"><table>
       <tr><th>Q</th><th>Blank</th><th>Answer</th></tr>
-      <tr><td class="mono">1</td><td>Fa0/11 role · state</td><td class="mono ok">Desg · <b>LRN</b></td></tr>
-      <tr><td class="mono">2</td><td>Fa0/11 role · state</td><td class="mono ok">Desg · FWD</td></tr>
-      <tr><td class="mono">3</td><td>Fa0/9 role · Fa0/10 role · Fa0/9 state · Fa0/10 state</td><td class="mono ok">Root · Altn · FWD · BLK</td></tr>
-      <tr><td class="mono">4</td><td>Fa0/10 role · state</td><td class="mono ok">Root · <b>LRN</b></td></tr>
-      <tr><td class="mono">5</td><td>Fa0/9 role · Fa0/10 role · Fa0/9 state · Fa0/10 state</td><td class="mono ok">Root · Altn · <b>LRN</b> · BLK</td></tr>
+      <tr><td class="mono">1</td><td data-i18n="L10.045">Fa0/11 role · state</td><td class="mono ok">Desg · <b>LRN</b></td></tr>
+      <tr><td class="mono">2</td><td data-i18n="L10.047">Fa0/11 role · state</td><td class="mono ok">Desg · FWD</td></tr>
+      <tr><td class="mono">3</td><td data-i18n="L10.049">Fa0/9 role · Fa0/10 role · Fa0/9 state · Fa0/10 state</td><td class="mono ok">Root · Altn · FWD · BLK</td></tr>
+      <tr><td class="mono">4</td><td data-i18n="L10.051">Fa0/10 role · state</td><td class="mono ok">Root · <b>LRN</b></td></tr>
+      <tr><td class="mono">5</td><td data-i18n="L10.053">Fa0/9 role · Fa0/10 role · Fa0/9 state · Fa0/10 state</td><td class="mono ok">Root · Altn · <b>LRN</b> · BLK</td></tr>
     </table></div>
-    <p class="sub2" style="margin-top:8px">This worked capture shows <b>LRN</b> for the three transition checks. The source requires a reading inside 29 seconds, so an earlier capture can still show LIS: Listening occupies the first 15 seconds and Learning the next 15. Record what the device actually displays. Roles are computed independently of state, which is why Fa0/9 can read <b>Root</b> while it is still Learning.</p></div>
+    <p data-i18n="L10.055" class="sub2" style="margin-top:8px">This worked capture shows <b>LRN</b> for the three transition checks. The source requires a reading inside 29 seconds, so an earlier capture can still show LIS: Listening occupies the first 15 seconds and Learning the next 15. Record what the device actually displays. Roles are computed independently of state, which is why Fa0/9 can read <b>Root</b> while it is still Learning.</p></div>
 
-    <div class="box trap"><b>Review checks</b><ul>
-      <li>Status codes: <b>LIS</b> listening · <b>LRN</b> learning · <b>FWD</b> forwarding · <b>BLK</b> blocking. Role codes: <b>Root</b> · <b>Desg</b> · <b>Altn</b>. Type the abbreviations exactly as the output prints them.</li>
-      <li><b>Role and state are independent.</b> A port becomes Root the instant the BPDU maths says so, and only <i>then</i> spends 30 s earning the right to forward.</li>
-      <li>Experiment 5 is the money shot: <code>Fa0/9 Root LRN</code> and <code>Fa0/10 Altn BLK</code> at the same moment means SW4 has <b>no forwarding path to the root at all</b>. PCB is cut off for 30 seconds.</li>
-      <li>PortFast belongs on <b>host ports only</b>. On a switch-to-switch link it skips the loop check and builds a loop — which is why you pair it with BPDU Guard.</li>
-      <li>Direct link failure (experiment 4) costs 30 s: no Max Age wait, just 15 + 15. An <i>indirect</i> failure adds the 20 s Max Age on top — that is the 50 s figure, and what BackboneFast removes.</li>
+    <div class="box trap"><b data-i18n="L10.056">Review checks</b><ul>
+      <li data-i18n="L10.057">Status codes: <b>LIS</b> listening · <b>LRN</b> learning · <b>FWD</b> forwarding · <b>BLK</b> blocking. Role codes: <b>Root</b> · <b>Desg</b> · <b>Altn</b>. Type the abbreviations exactly as the output prints them.</li>
+      <li data-i18n="L10.058"><b>Role and state are independent.</b> A port becomes Root the instant the BPDU maths says so, and only <i>then</i> spends 30 s earning the right to forward.</li>
+      <li data-i18n="L10.059">Experiment 5 is the money shot: <code>Fa0/9 Root LRN</code> and <code>Fa0/10 Altn BLK</code> at the same moment means SW4 has <b>no forwarding path to the root at all</b>. PCB is cut off for 30 seconds.</li>
+      <li data-i18n="L10.060">PortFast belongs on <b>host ports only</b>. On a switch-to-switch link it skips the loop check and builds a loop — which is why you pair it with BPDU Guard.</li>
+      <li data-i18n="L10.061">Direct link failure (experiment 4) costs 30 s: no Max Age wait, just 15 + 15. An <i>indirect</i> failure adds the 20 s Max Age on top — that is the 50 s figure, and what BackboneFast removes.</li>
     </ul></div>
 
-    <div class="box wild"><b>And this is why RSTP exists</b>Thirty seconds of blackout every time a link flaps is unacceptable on a modern network. 802.1w replaces the timers with a proposal/agreement handshake and converges in under a second — and it turns PortFast into a first-class concept called an <b>edge port</b>. Topic 13 picks up exactly here.</div>
+    <div data-i18n="L10.062" class="box wild"><b>And this is why RSTP exists</b>Thirty seconds of blackout every time a link flaps is unacceptable on a modern network. 802.1w replaces the timers with a proposal/agreement handshake and converges in under a second — and it turns PortFast into a first-class concept called an <b>edge port</b>. Topic 13 picks up exactly here.</div>
 
     <div class="foot"><label class="chk"><input type="checkbox" class="dn" data-k="L10"><span> mark done</span></label><button class="btn" data-goto="t13">Rapid STP topic →</button></div>
   </article>
 
   <!-- L11 -->
   <article class="item lab" id="L11">
-    <div class="ph"><span class="badge gr">LAB 11</span><h3>Configuring Rapid Spanning Tree</h3><span class="tag">RSTP · 802.1w · Compatibility · Packet Tracer</span></div>
-    <p class="tldr">Same link failure, four times over, changing only the protocol. Watch 30 seconds of outage collapse to nothing — and see what happens when only half the network has been upgraded.</p>
+    <div class="ph"><span class="badge gr">LAB 11</span><h3 data-i18n="L11.001">Configuring Rapid Spanning Tree</h3><span data-i18n="L11.002" class="tag">RSTP · 802.1w · Compatibility · Packet Tracer</span></div>
+    <p data-i18n="L11.003" class="tldr">Same link failure, four times over, changing only the protocol. Watch 30 seconds of outage collapse to nothing — and see what happens when only half the network has been upgraded.</p>
 
     <h4>Objective</h4>
-    <p>Verify that RSTP is backward compatible with IEEE 802.1D, and compare the convergence time of the two. This is the lab that makes the case for 802.1w with a stopwatch instead of a slide.</p>
+    <p data-i18n="L11.005">Verify that RSTP is backward compatible with IEEE 802.1D, and compare the convergence time of the two. This is the lab that makes the case for 802.1w with a stopwatch instead of a slide.</p>
 
-    <div class="box trap"><b>Note on the lab sheet</b>The title slide reads "Lab 10 — Configure Rapid Spanning Tree". That is a typo carried over from the previous deck; Section 1 says "From Lab 10", so this is <b>Lab 11</b>.</div>
+    <div data-i18n="L11.006" class="box trap"><b>Note on the lab sheet</b>The title slide reads "Lab 10 — Configure Rapid Spanning Tree". That is a typo carried over from the previous deck; Section 1 says "From Lab 10", so this is <b>Lab 11</b>.</div>
 
-    <h4>Setup — carried straight from Lab 10</h4>
+    <h4 data-i18n="L11.007">Setup — carried straight from Lab 10</h4>
     <p class="mono" style="color:var(--dim)">SW1 20480 · <b>SW2 16384 (root)</b> · SW3 32768 · SW4 40960 · PCA on SW3 Fa0/11 · PCB on SW4 Fa0/12</p>
-    <p class="sub2">Open the file you saved at the end of Lab 10. <b>Make sure no interface is left shut down</b> — Lab 10 finished with a shut/no-shut cycle on SW4 Fa0/9. Wait a minute, then re-verify all four priorities against the figure.</p>
+    <p data-i18n="L11.009" class="sub2">Open the file you saved at the end of Lab 10. <b>Make sure no interface is left shut down</b> — Lab 10 finished with a shut/no-shut cycle on SW4 Fa0/9. Wait a minute, then re-verify all four priorities against the figure.</p>
 
-    <h4>Baseline on SW1 — this is what Section 1 asks about</h4>
+    <h4 data-i18n="L11.010">Baseline on SW1 — this is what Section 1 asks about</h4>
     <pre>SW1# show spanning-tree vlan 10
 
 VLAN0010
@@ -4352,18 +4352,18 @@ VLAN0010
 Interface   Role Sts Cost   Prio.Nbr  Type
 Fa0/1       Altn BLK 19     128.1     P2p       <span class="c">! loser of the tie</span>
 Fa0/2       Root FWD 19     128.2     P2p       <span class="c">! sender SW2 Fa0/3 = 128.3 beats Fa0/4 = 128.4</span></pre>
-    <p class="sub2">SW1 has two equal-cost links to the root, so the tie is settled by the <b>sender's</b> port ID. SW2's Fa0/3 (128.3) beats its Fa0/4 (128.4), and Fa0/3 lands on SW1's Fa0/2 — so <b>Fa0/2 is the root port and Fa0/1 is the alternate</b>. Every experiment below kills Fa0/2 and watches Fa0/1 take over.</p>
+    <p data-i18n="L11.011" class="sub2">SW1 has two equal-cost links to the root, so the tie is settled by the <b>sender's</b> port ID. SW2's Fa0/3 (128.3) beats its Fa0/4 (128.4), and Fa0/3 lands on SW1's Fa0/2 — so <b>Fa0/2 is the root port and Fa0/1 is the alternate</b>. Every experiment below kills Fa0/2 and watches Fa0/1 take over.</p>
 
-    <h4>The five sections</h4>
+    <h4 data-i18n="L11.012">The five sections</h4>
     <div class="tscroll"><table>
       <tr><th>§</th><th>Running RSTP</th><th>Event</th><th>Read on</th><th>Q</th></tr>
-      <tr><td class="mono">1</td><td>nobody</td><td>baseline, nothing changed</td><td class="mono">SW1</td><td class="mono">1–3</td></tr>
+      <tr><td class="mono">1</td><td>nobody</td><td data-i18n="L11.017">baseline, nothing changed</td><td class="mono">SW1</td><td class="mono">1–3</td></tr>
       <tr><td class="mono">2</td><td class="mono">SW2 only</td><td><code>shutdown</code> SW1 Fa0/2</td><td class="mono">SW1</td><td class="mono">4–5</td></tr>
       <tr><td class="mono">3</td><td class="mono">SW2 only</td><td><code>no shutdown</code> SW1 Fa0/2</td><td class="mono">SW1</td><td class="mono">6</td></tr>
-      <tr><td class="mono">4</td><td class="ok">all four</td><td><code>shutdown</code> SW1 Fa0/2</td><td class="mono">SW1</td><td class="mono">7</td></tr>
-      <tr><td class="mono">5</td><td class="ok">all four</td><td><code>no shutdown</code> SW1 Fa0/2</td><td class="mono">SW1</td><td class="mono">8</td></tr>
+      <tr><td class="mono">4</td><td data-i18n="L11.025" class="ok">all four</td><td><code>shutdown</code> SW1 Fa0/2</td><td class="mono">SW1</td><td class="mono">7</td></tr>
+      <tr><td class="mono">5</td><td data-i18n="L11.028" class="ok">all four</td><td><code>no shutdown</code> SW1 Fa0/2</td><td class="mono">SW1</td><td class="mono">8</td></tr>
     </table></div>
-    <p class="sub2">Every reading is taken <b>within the first 29 seconds</b> of the event, on <b>SW1</b>, for <b>VLAN 10</b>. Wait a full minute between sections.</p>
+    <p data-i18n="L11.031" class="sub2">Every reading is taken <b>within the first 29 seconds</b> of the event, on <b>SW1</b>, for <b>VLAN 10</b>. Wait a full minute between sections.</p>
 
     <details><summary>▸ commands</summary><div class="dbody"><pre><span class="c">! --- section 2: only SW2 changes protocol ---</span>
 SW2(config)# spanning-tree mode rapid-pvst
@@ -4385,86 +4385,86 @@ show spanning-tree vlan 10          <span class="c">! the "protocol" word tells 
 show spanning-tree summary          <span class="c">! one line: which mode this switch is in</span>
 <span class="c">! spanning-tree mode pvst   <- returns a switch to classic 802.1D</span></pre></div></details>
 
-        <div class="box rl"><b>Verified reasoning key</b>
-    <p class="sub2" style="margin-top:6px">Every question reads <b>SW1</b>, <b>VLAN 10</b>, inside the first 29 seconds.</p>
+        <div class="box rl"><b data-i18n="L11.033">Verified reasoning key</b>
+    <p data-i18n="L11.034" class="sub2" style="margin-top:6px">Every question reads <b>SW1</b>, <b>VLAN 10</b>, inside the first 29 seconds.</p>
     <div class="tscroll" style="margin-top:8px"><table>
       <tr><th>Q</th><th>§</th><th>Asks</th><th>Answer</th></tr>
       <tr><td class="mono">1</td><td class="mono">1</td><td>protocol on SW1</td><td class="mono ok"><b>ieee</b></td></tr>
-      <tr><td class="mono">2</td><td class="mono">1</td><td>root bridge for VLAN 10</td><td class="mono ok"><b>SW2</b></td></tr>
-      <tr><td class="mono">3</td><td class="mono">1</td><td>Fa0/1 role · state</td><td class="mono ok">Altn · BLK</td></tr>
-      <tr><td class="mono">4</td><td class="mono">2</td><td>protocol on SW1, <i>after SW2 → RSTP</i></td><td class="mono ok"><b>ieee</b></td></tr>
-      <tr><td class="mono">5</td><td class="mono">2</td><td>Fa0/1 role · state</td><td class="mono ok">Root · <b>LIS</b></td></tr>
-      <tr><td class="mono">6</td><td class="mono">3</td><td>Fa0/1 role · Fa0/2 role · Fa0/1 state · Fa0/2 state</td><td class="mono ok">Altn · Root · BLK · <b>LIS</b></td></tr>
-      <tr><td class="mono">7</td><td class="mono">4</td><td>Fa0/1 role · state</td><td class="mono ok">Root · <b>FWD</b></td></tr>
-      <tr><td class="mono">8</td><td class="mono">5</td><td>Fa0/1 role · Fa0/2 role · Fa0/1 state · Fa0/2 state</td><td class="mono ok">Altn · Root · BLK · <b>FWD</b></td></tr>
+      <tr><td class="mono">2</td><td class="mono">1</td><td data-i18n="L11.039">root bridge for VLAN 10</td><td class="mono ok"><b>SW2</b></td></tr>
+      <tr><td class="mono">3</td><td class="mono">1</td><td data-i18n="L11.041">Fa0/1 role · state</td><td class="mono ok">Altn · BLK</td></tr>
+      <tr><td class="mono">4</td><td class="mono">2</td><td data-i18n="L11.043">protocol on SW1, <i>after SW2 → RSTP</i></td><td class="mono ok"><b>ieee</b></td></tr>
+      <tr><td class="mono">5</td><td class="mono">2</td><td data-i18n="L11.045">Fa0/1 role · state</td><td class="mono ok">Root · <b>LIS</b></td></tr>
+      <tr><td class="mono">6</td><td class="mono">3</td><td data-i18n="L11.047">Fa0/1 role · Fa0/2 role · Fa0/1 state · Fa0/2 state</td><td class="mono ok">Altn · Root · BLK · <b>LIS</b></td></tr>
+      <tr><td class="mono">7</td><td class="mono">4</td><td data-i18n="L11.049">Fa0/1 role · state</td><td class="mono ok">Root · <b>FWD</b></td></tr>
+      <tr><td class="mono">8</td><td class="mono">5</td><td data-i18n="L11.051">Fa0/1 role · Fa0/2 role · Fa0/1 state · Fa0/2 state</td><td class="mono ok">Altn · Root · BLK · <b>FWD</b></td></tr>
     </table></div>
-    <p style="margin-top:10px"><b>Q4 is the trap.</b> Only SW2 was switched to RSTP, so SW1 — which is what the question asks about — still reports <b>ieee</b>. Read the wrong switch's output and the conclusion is wrong. Both protocol questions answer <b>ieee</b>.</p>
-    <p><b>Q5 vs Q7 is the entire lab.</b> Identical event, identical topology. With SW1 still on 802.1D the promoted alternate crawls through <b>LIS</b>; with every switch on 802.1w it is already <b>FWD</b>. Thirty seconds of outage against none.</p>
-    <p><b>Q6 and Q8 show the asymmetry.</b> Demotion to blocking is instant in both protocols — there is no timer on the way <i>into</i> blocking. It is the promotion that costs time, and only under 802.1D.</p></div>
+    <p data-i18n="L11.053" style="margin-top:10px"><b>Q4 is the trap.</b> Only SW2 was switched to RSTP, so SW1 — which is what the question asks about — still reports <b>ieee</b>. Read the wrong switch's output and the conclusion is wrong. Both protocol questions answer <b>ieee</b>.</p>
+    <p data-i18n="L11.054"><b>Q5 vs Q7 is the entire lab.</b> Identical event, identical topology. With SW1 still on 802.1D the promoted alternate crawls through <b>LIS</b>; with every switch on 802.1w it is already <b>FWD</b>. Thirty seconds of outage against none.</p>
+    <p data-i18n="L11.055"><b>Q6 and Q8 show the asymmetry.</b> Demotion to blocking is instant in both protocols — there is no timer on the way <i>into</i> blocking. It is the promotion that costs time, and only under 802.1D.</p></div>
 
-    <div class="box trap"><b>Timing — do not carry Lab 10's convention over</b>
+    <div data-i18n="L11.056" class="box trap"><b>Timing — do not carry Lab 10's convention over</b>
     This worked capture shows <b>LIS</b>; the LAB 10 capture shows <b>LRN</b>. Both are physically possible inside a 29-second window — the port is Listening for the first 15 seconds and Learning for the next 15. Take your own reading quickly and report what the device actually shows.</div>
 
-    <h4>Why RSTP is instant — the two mechanisms</h4>
+    <h4 data-i18n="L11.057">Why RSTP is instant — the two mechanisms</h4>
     <div class="tscroll"><table>
       <tr><th>Situation</th><th>802.1D</th><th>802.1w</th></tr>
-      <tr><td>Root port dies, alternate available <span class="sub2">(§2 vs §4)</span></td><td>Alternate walks LIS 15 s + LRN 15 s</td><td class="ok"><b>Alternate is a pre-computed backup</b> and switches to forwarding at once — the BPDU it already stored proves the path is loop-free</td></tr>
-      <tr><td>New link comes up <span class="sub2">(§3 vs §5)</span></td><td>Every port serves the same 30 s</td><td class="ok"><b>Proposal / agreement handshake</b> across the point-to-point link: one exchange, then forward</td></tr>
+      <tr><td>Root port dies, alternate available <span class="sub2">(§2 vs §4)</span></td><td data-i18n="L11.060">Alternate walks LIS 15 s + LRN 15 s</td><td data-i18n="L11.061" class="ok"><b>Alternate is a pre-computed backup</b> and switches to forwarding at once — the BPDU it already stored proves the path is loop-free</td></tr>
+      <tr><td>New link comes up <span class="sub2">(§3 vs §5)</span></td><td data-i18n="L11.063">Every port serves the same 30 s</td><td data-i18n="L11.064" class="ok"><b>Proposal / agreement handshake</b> across the point-to-point link: one exchange, then forward</td></tr>
     </table></div>
 
-    <div class="box trap"><b>Review checks</b><ul>
-      <li>The mode word in the output: <b><code>ieee</code></b> = 802.1D/PVST+, <b><code>rstp</code></b> = rapid-PVST. That single word answers "which protocol is this switch running".</li>
-      <li>The Cisco command is <code>spanning-tree mode <b>rapid-pvst</b></code> — not "rstp".</li>
-      <li><b>Backward compatibility is per port, not per switch.</b> An RSTP bridge that hears a legacy BPDU on one port drops to 802.1D <i>on that port only</i>. Cisco marks it in the Type column as <code>P2p <b>Peer(STP)</b></code>.</li>
-      <li>Which means <b>a half-upgraded network is as slow as the old one</b> on the mixed links. That is the entire point of sections 2 and 3.</li>
-      <li>RSTP has three states — <b>Discarding, Learning, Forwarding</b> — but Cisco still prints <code>BLK</code> for discarding in the Sts column, so the output looks familiar.</li>
-      <li>RSTP port roles add <b>Backup</b> (a second port onto the same segment) alongside Root, Designated and Alternate.</li>
-      <li>Rapid transition needs a <b>point-to-point</b> link, which Cisco infers from full duplex. A half-duplex or shared link falls back to timers even under RSTP.</li>
+    <div class="box trap"><b data-i18n="L11.065">Review checks</b><ul>
+      <li data-i18n="L11.066">The mode word in the output: <b><code>ieee</code></b> = 802.1D/PVST+, <b><code>rstp</code></b> = rapid-PVST. That single word answers "which protocol is this switch running".</li>
+      <li data-i18n="L11.067">The Cisco command is <code>spanning-tree mode <b>rapid-pvst</b></code> — not "rstp".</li>
+      <li data-i18n="L11.068"><b>Backward compatibility is per port, not per switch.</b> An RSTP bridge that hears a legacy BPDU on one port drops to 802.1D <i>on that port only</i>. Cisco marks it in the Type column as <code>P2p <b>Peer(STP)</b></code>.</li>
+      <li data-i18n="L11.069">Which means <b>a half-upgraded network is as slow as the old one</b> on the mixed links. That is the entire point of sections 2 and 3.</li>
+      <li data-i18n="L11.070">RSTP has three states — <b>Discarding, Learning, Forwarding</b> — but Cisco still prints <code>BLK</code> for discarding in the Sts column, so the output looks familiar.</li>
+      <li data-i18n="L11.071">RSTP port roles add <b>Backup</b> (a second port onto the same segment) alongside Root, Designated and Alternate.</li>
+      <li data-i18n="L11.072">Rapid transition needs a <b>point-to-point</b> link, which Cisco infers from full duplex. A half-duplex or shared link falls back to timers even under RSTP.</li>
     </ul></div>
 
-    <div class="box wild"><b>In the real world</b>Nobody runs 802.1D by choice any more — but plenty of campuses run a mix, because one forgotten access switch never got its mode changed. This lab shows you exactly what that costs: the upgrade buys nothing until the <i>last</i> switch on the path is converted.</div>
+    <div data-i18n="L11.073" class="box wild"><b>In the real world</b>Nobody runs 802.1D by choice any more — but plenty of campuses run a mix, because one forgotten access switch never got its mode changed. This lab shows you exactly what that costs: the upgrade buys nothing until the <i>last</i> switch on the path is converted.</div>
 
     <div class="foot"><label class="chk"><input type="checkbox" class="dn" data-k="L11"><span> mark done</span></label><button class="btn" data-goto="t13">Rapid STP topic →</button></div>
   </article>
 
   <!-- L12 -->
   <article class="item lab" id="L12">
-    <div class="ph"><span class="badge gr">LAB 12</span><h3>Configuring Multiple Spanning Tree</h3><span class="tag">MST · Instances · GNS3 · IOU</span></div>
-    <p class="tldr">Twenty VLANs. PVST+ would compute twenty separate spanning trees. MST collapses them into two — and lets you send each half of the network a different way.</p>
+    <div class="ph"><span class="badge gr">LAB 12</span><h3 data-i18n="L12.001">Configuring Multiple Spanning Tree</h3><span class="tag">MST · Instances · GNS3 · IOU</span></div>
+    <p data-i18n="L12.003" class="tldr">Twenty VLANs. PVST+ would compute twenty separate spanning trees. MST collapses them into two — and lets you send each half of the network a different way.</p>
 
     <h4>Objective</h4>
-    <p>Configure MST and verify it. Along the way: build a region, map VLANs to instances, elect a different root per instance, and steer one instance off a link with a per-instance cost.</p>
+    <p data-i18n="L12.005">Configure MST and verify it. Along the way: build a region, map VLANs to instances, elect a different root per instance, and steer one instance off a link with a per-instance cost.</p>
 
-    <div class="box trap"><b>This lab needs different tools</b>
+    <div data-i18n="L12.006" class="box trap"><b>This lab needs different tools</b>
     <b>GNS3 + the GNS3 VM + Cisco IOU Layer 2 switches.</b> Packet Tracer is not used and its 2960 image does not support MST properly.
     <br><br>Add the switches <b>in order, IOU1 through IOU4</b>. If you added them correctly they will have these MAC addresses — check before you configure anything, because the root elections depend on them:
     <br><span class="mono">IOU1 aabb.cc00.<b>0100</b> · IOU2 aabb.cc00.<b>0200</b> · IOU3 aabb.cc00.<b>0300</b> · IOU4 aabb.cc00.<b>0400</b></span>
     <br>If they do not match, delete the project and add them again in order. There is no way to fix it afterwards.</div>
 
-    <h4>Topology — a square with one diagonal</h4>
-    <p class="mono" style="color:var(--dim)">IOU1 top · IOU2 left · IOU4 right · IOU3 bottom · plus a diagonal IOU2 ↔ IOU4</p>
+    <h4 data-i18n="L12.007">Topology — a square with one diagonal</h4>
+    <p data-i18n="L12.008" class="mono" style="color:var(--dim)">IOU1 top · IOU2 left · IOU4 right · IOU3 bottom · plus a diagonal IOU2 ↔ IOU4</p>
     <div class="tscroll"><table>
       <tr><th>Link</th><th>End A</th><th>End B</th></tr>
-      <tr><td>top-left</td><td class="mono">IOU1 e0/0</td><td class="mono">IOU2 e0/1</td></tr>
-      <tr><td>top-right</td><td class="mono">IOU1 e1/3</td><td class="mono">IOU4 e1/2</td></tr>
-      <tr><td>bottom-left</td><td class="mono">IOU2 e0/2</td><td class="mono">IOU3 e0/3</td></tr>
-      <tr><td>bottom-right</td><td class="mono">IOU3 e1/0</td><td class="mono">IOU4 e1/1</td></tr>
-      <tr><td><b>diagonal</b> <span class="sub2">— the one step 6 cripples</span></td><td class="mono"><b>IOU2 e2/0</b></td><td class="mono"><b>IOU4 e2/1</b></td></tr>
+      <tr><td data-i18n="L12.012">top-left</td><td class="mono">IOU1 e0/0</td><td class="mono">IOU2 e0/1</td></tr>
+      <tr><td data-i18n="L12.015">top-right</td><td class="mono">IOU1 e1/3</td><td class="mono">IOU4 e1/2</td></tr>
+      <tr><td data-i18n="L12.018">bottom-left</td><td class="mono">IOU2 e0/2</td><td class="mono">IOU3 e0/3</td></tr>
+      <tr><td data-i18n="L12.021">bottom-right</td><td class="mono">IOU3 e1/0</td><td class="mono">IOU4 e1/1</td></tr>
+      <tr><td><b>diagonal</b> <span data-i18n="L12.025" class="sub2">— the one step 6 cripples</span></td><td class="mono"><b>IOU2 e2/0</b></td><td class="mono"><b>IOU4 e2/1</b></td></tr>
     </table></div>
-    <p class="sub2">5 switch-to-switch links, 4 switches → <b>2 blocked ports per instance</b>. Same arithmetic as every STP lab: links − (switches − 1).</p>
+    <p data-i18n="L12.028" class="sub2">5 switch-to-switch links, 4 switches → <b>2 blocked ports per instance</b>. Same arithmetic as every STP lab: links − (switches − 1).</p>
 
-    <h4>Steps, as the sheet numbers them</h4>
+    <h4 data-i18n="L12.029">Steps, as the sheet numbers them</h4>
     <ol class="steps">
-      <li>Create <b>VLANs 51–70</b> on all four switches.</li>
-      <li>Configure every inter-switch link as a <b>trunk</b>, with dot1q encapsulation if the command exists.</li>
-      <li>Configure MST on all four with <b>name <code>netdes</code></b>, <b>revision 1</b>, <b>instance 1 = VLANs 51–60</b>, <b>instance 2 = VLANs 61–70</b>.</li>
-      <li><b>IOU2</b> becomes root for <b>instance 1</b>.</li>
-      <li><b>IOU4</b> becomes root for <b>instance 2</b>.</li>
-      <li>Set the <b>instance 2</b> path cost of <b>IOU2 e2/0</b> and <b>IOU4 e2/1</b> to <b>10,000,000</b>.</li>
-      <li>Answer the questions.</li>
+      <li data-i18n="L12.030">Create <b>VLANs 51–70</b> on all four switches.</li>
+      <li data-i18n="L12.031">Configure every inter-switch link as a <b>trunk</b>, with dot1q encapsulation if the command exists.</li>
+      <li data-i18n="L12.032">Configure MST on all four with <b>name <code>netdes</code></b>, <b>revision 1</b>, <b>instance 1 = VLANs 51–60</b>, <b>instance 2 = VLANs 61–70</b>.</li>
+      <li data-i18n="L12.033"><b>IOU2</b> becomes root for <b>instance 1</b>.</li>
+      <li data-i18n="L12.034"><b>IOU4</b> becomes root for <b>instance 2</b>.</li>
+      <li data-i18n="L12.035">Set the <b>instance 2</b> path cost of <b>IOU2 e2/0</b> and <b>IOU4 e2/1</b> to <b>10,000,000</b>.</li>
+      <li data-i18n="L12.036">Answer the questions.</li>
     </ol>
 
-    <details><summary>▸ complete config</summary><div class="dbody"><pre><span class="c">! ===== VLAN and MST region: identical on all four =====</span>
+    <details><summary data-i18n="L12.037">▸ complete config</summary><div class="dbody"><pre><span class="c">! ===== VLAN and MST region: identical on all four =====</span>
 vlan 51-70
 spanning-tree mode mst
 !
@@ -4506,80 +4506,80 @@ spanning-tree mst 2 root primary
 interface Ethernet2/1
  spanning-tree mst 2 cost 10000000</pre></div></details>
 
-    <h4>Verify — in this order</h4>
+    <h4 data-i18n="L12.038">Verify — in this order</h4>
     <div class="tscroll"><table>
-      <tr><th>Command</th><th>What proves it worked</th></tr>
-      <tr><td class="mono">show spanning-tree mst configuration</td><td><b>Run this first, on all four.</b> Name, revision and the VLAN-to-instance map must be <b>byte-identical</b>. One character different and that switch is its own region.</td></tr>
-      <tr><td class="mono">show spanning-tree mst</td><td>All three instances at a glance — <b>MST0</b> (the IST), <b>MST1</b>, <b>MST2</b> — with the root and each port's role.</td></tr>
-      <tr><td class="mono">show spanning-tree mst 1</td><td>Root should be <b>IOU2</b>. Look for <code>This bridge is the root</code>.</td></tr>
-      <tr><td class="mono">show spanning-tree mst 2</td><td>Root should be <b>IOU4</b>, and the diagonal should <b>not</b> be carrying instance 2 after step 6.</td></tr>
-      <tr><td class="mono">show spanning-tree mst interface e2/0</td><td>The same port, listed once per instance, with a <b>different cost and possibly a different role in each</b>. This one command is the whole idea of MST.</td></tr>
-      <tr><td class="mono">show spanning-tree mst 2 detail</td><td>Confirms the 10,000,000 cost actually took.</td></tr>
+      <tr><th>Command</th><th data-i18n="L12.040">What proves it worked</th></tr>
+      <tr><td class="mono">show spanning-tree mst configuration</td><td data-i18n="L12.042"><b>Run this first, on all four.</b> Name, revision and the VLAN-to-instance map must be <b>byte-identical</b>. One character different and that switch is its own region.</td></tr>
+      <tr><td class="mono">show spanning-tree mst</td><td data-i18n="L12.044">All three instances at a glance — <b>MST0</b> (the IST), <b>MST1</b>, <b>MST2</b> — with the root and each port's role.</td></tr>
+      <tr><td class="mono">show spanning-tree mst 1</td><td data-i18n="L12.046">Root should be <b>IOU2</b>. Look for <code>This bridge is the root</code>.</td></tr>
+      <tr><td class="mono">show spanning-tree mst 2</td><td data-i18n="L12.048">Root should be <b>IOU4</b>, and the diagonal should <b>not</b> be carrying instance 2 after step 6.</td></tr>
+      <tr><td class="mono">show spanning-tree mst interface e2/0</td><td data-i18n="L12.050">The same port, listed once per instance, with a <b>different cost and possibly a different role in each</b>. This one command is the whole idea of MST.</td></tr>
+      <tr><td class="mono">show spanning-tree mst 2 detail</td><td data-i18n="L12.052">Confirms the 10,000,000 cost actually took.</td></tr>
     </table></div>
 
-    <div class="box rl"><b>What you should see, and why</b>
-    <p style="margin-top:6px"><b>Three instances exist, not twenty.</b> MST0 is the <b>IST</b> — it always exists and carries every VLAN you did not map, including VLANs 1–50 and 71–4094. MST1 carries 51–60, MST2 carries 61–70. Twenty VLANs, two trees plus the IST, instead of twenty independent computations.</p>
-    <p><b>Two different roots on one physical topology.</b> Instance 1 folds toward IOU2, instance 2 folds toward IOU4. VLANs 51–60 and VLANs 61–70 take genuinely different paths across the same cables — that is <b>load sharing</b>, and it is the reason anyone bothers with MST instead of a single common tree.</p>
-    <p><b>Step 6 is the demonstration.</b> The IOU2–IOU4 diagonal is the shortest hop between the two roots. Setting its instance-2 cost to <b>10,000,000</b> — far above any default long-path cost — forces instance 2 to reroute through IOU1 or IOU3, while <b>instance 1 keeps using the diagonal at its normal cost</b>. One cable, two costs, two behaviours, decided per instance.</p>
-    <p class="sub2">Cost is set on <b>both</b> ends because path cost is evaluated on the receiving side; leaving one end cheap makes the two switches disagree about the diagonal.</p></div>
+    <div class="box rl"><b data-i18n="L12.053">What you should see, and why</b>
+    <p data-i18n="L12.054" style="margin-top:6px"><b>Three instances exist, not twenty.</b> MST0 is the <b>IST</b> — it always exists and carries every VLAN you did not map, including VLANs 1–50 and 71–4094. MST1 carries 51–60, MST2 carries 61–70. Twenty VLANs, two trees plus the IST, instead of twenty independent computations.</p>
+    <p data-i18n="L12.055"><b>Two different roots on one physical topology.</b> Instance 1 folds toward IOU2, instance 2 folds toward IOU4. VLANs 51–60 and VLANs 61–70 take genuinely different paths across the same cables — that is <b>load sharing</b>, and it is the reason anyone bothers with MST instead of a single common tree.</p>
+    <p data-i18n="L12.056"><b>Step 6 is the demonstration.</b> The IOU2–IOU4 diagonal is the shortest hop between the two roots. Setting its instance-2 cost to <b>10,000,000</b> — far above any default long-path cost — forces instance 2 to reroute through IOU1 or IOU3, while <b>instance 1 keeps using the diagonal at its normal cost</b>. One cable, two costs, two behaviours, decided per instance.</p>
+    <p data-i18n="L12.057" class="sub2">Cost is set on <b>both</b> ends because path cost is evaluated on the receiving side; leaving one end cheap makes the two switches disagree about the diagonal.</p></div>
 
-    <div class="box trap"><b>Review checks</b><ul>
-      <li><b>What makes a region.</b> Three things must match exactly on every switch: <b>name</b>, <b>revision number</b>, and the <b>VLAN-to-instance map</b>. Not the priorities, not the costs. Mistype <code>netdes</code> as <code>Netdes</code> and you have two regions that talk to each other as if through plain 802.1D.</li>
-      <li><b>Instance 0 is the IST</b> and cannot be deleted. Every unmapped VLAN rides it.</li>
-      <li>MST is built on <b>RSTP</b>, so it inherits the rapid transitions from Lab 11 — proposal/agreement, alternate ports promoted instantly.</li>
-      <li>The MST config is <b>staged</b>: your <code>instance</code> lines do nothing until you leave <code>spanning-tree mst configuration</code> mode. Then all of them apply at once and the tree re-converges.</li>
-      <li>Root election is per instance: <code>spanning-tree <b>mst 1</b> root primary</code> touches instance 1 only.</li>
-      <li>Path cost is per instance too: <code>spanning-tree <b>mst 2</b> cost 10000000</code> leaves instance 1 alone on the same interface.</li>
-      <li>MST uses the <b>long (32-bit) path cost</b> method by default, which is why 10,000,000 is a plausible number here — under the old 16-bit short costs the maximum was 65,535.</li>
-      <li>Outside the region, the whole region looks like <b>one single bridge</b> to the rest of the network.</li>
+    <div class="box trap"><b data-i18n="L12.058">Review checks</b><ul>
+      <li data-i18n="L12.059"><b>What makes a region.</b> Three things must match exactly on every switch: <b>name</b>, <b>revision number</b>, and the <b>VLAN-to-instance map</b>. Not the priorities, not the costs. Mistype <code>netdes</code> as <code>Netdes</code> and you have two regions that talk to each other as if through plain 802.1D.</li>
+      <li data-i18n="L12.060"><b>Instance 0 is the IST</b> and cannot be deleted. Every unmapped VLAN rides it.</li>
+      <li data-i18n="L12.061">MST is built on <b>RSTP</b>, so it inherits the rapid transitions from Lab 11 — proposal/agreement, alternate ports promoted instantly.</li>
+      <li data-i18n="L12.062">The MST config is <b>staged</b>: your <code>instance</code> lines do nothing until you leave <code>spanning-tree mst configuration</code> mode. Then all of them apply at once and the tree re-converges.</li>
+      <li data-i18n="L12.063">Root election is per instance: <code>spanning-tree <b>mst 1</b> root primary</code> touches instance 1 only.</li>
+      <li data-i18n="L12.064">Path cost is per instance too: <code>spanning-tree <b>mst 2</b> cost 10000000</code> leaves instance 1 alone on the same interface.</li>
+      <li data-i18n="L12.065">MST uses the <b>long (32-bit) path cost</b> method by default, which is why 10,000,000 is a plausible number here — under the old 16-bit short costs the maximum was 65,535.</li>
+      <li data-i18n="L12.066">Outside the region, the whole region looks like <b>one single bridge</b> to the rest of the network.</li>
     </ul></div>
 
-    <div class="box wild"><b>In the real world</b>A data-centre with 500 VLANs running PVST+ is running 500 spanning-tree processes, and the switch CPU feels every one. MST is how you get that down to two or three trees while still using both uplinks — half the VLANs left, half the VLANs right, nothing idle. The cost is that every switch in the region must be configured identically, which is exactly the failure this lab teaches you to check for first.</div>
+    <div data-i18n="L12.067" class="box wild"><b>In the real world</b>A data-centre with 500 VLANs running PVST+ is running 500 spanning-tree processes, and the switch CPU feels every one. MST is how you get that down to two or three trees while still using both uplinks — half the VLANs left, half the VLANs right, nothing idle. The cost is that every switch in the region must be configured identically, which is exactly the failure this lab teaches you to check for first.</div>
 
     <div class="foot"><label class="chk"><input type="checkbox" class="dn" data-k="L12"><span> mark done</span></label><button class="btn" data-goto="t15">MST topic →</button></div>
   </article>
 
   <!-- L13 -->
   <article class="item lab" id="L13">
-    <div class="ph"><span class="badge gr">LAB 13</span><h3>DHCP</h3><span class="tag">DHCP · L3 Switch · Router-on-a-Stick · IPv6</span></div>
-    <p class="tldr">Serve two VLANs directly from a multilayer switch and two more from a router-on-a-stick, with exact allocation ranges and IPv6 SLAAC on every client.</p>
+    <div class="ph"><span class="badge gr">LAB 13</span><h3>DHCP</h3><span data-i18n="L13.002" class="tag">DHCP · L3 Switch · Router-on-a-Stick · IPv6</span></div>
+    <p data-i18n="L13.003" class="tldr">Serve two VLANs directly from a multilayer switch and two more from a router-on-a-stick, with exact allocation ranges and IPv6 SLAAC on every client.</p>
 
-    <h4>Objective and source file</h4>
-    <p>Configure and verify DHCP first on a Layer 3 switch, then on a router using router-on-a-stick. Open <code>2026CPE434Lab13DHCPTopo.pkt</code> with <b>Packet Tracer 9.0</b>. Enable IPv6 routing on both <b>swA</b> and <b>rC</b>.</p>
+    <h4 data-i18n="L13.004">Objective and source file</h4>
+    <p data-i18n="L13.005">Configure and verify DHCP first on a Layer 3 switch, then on a router using router-on-a-stick. Open <code>2026CPE434Lab13DHCPTopo.pkt</code> with <b>Packet Tracer 9.0</b>. Enable IPv6 routing on both <b>swA</b> and <b>rC</b>.</p>
 
     <h4>Topology</h4>
     <div class="tscroll"><table>
-      <tr><th>Section</th><th>Device / interface</th><th>VLAN</th><th>Host</th></tr>
-      <tr><td rowspan="2">Layer 3 switch DHCP</td><td class="mono">swA Gi1/0/1</td><td class="mono">10 · DHL1</td><td class="mono">PC1</td></tr>
+      <tr><th>Section</th><th data-i18n="L13.008">Device / interface</th><th>VLAN</th><th>Host</th></tr>
+      <tr><td data-i18n="L13.011" rowspan="2">Layer 3 switch DHCP</td><td class="mono">swA Gi1/0/1</td><td class="mono">10 · DHL1</td><td class="mono">PC1</td></tr>
       <tr><td class="mono">swA Gi1/0/2</td><td class="mono">20 · DHL2</td><td class="mono">PC2</td></tr>
-      <tr><td rowspan="3">Router-on-a-stick DHCP</td><td class="mono">swB Fa0/1</td><td class="mono">30 · DHL3</td><td class="mono">PC3</td></tr>
+      <tr><td data-i18n="L13.018" rowspan="3">Router-on-a-stick DHCP</td><td class="mono">swB Fa0/1</td><td class="mono">30 · DHL3</td><td class="mono">PC3</td></tr>
       <tr><td class="mono">swB Fa0/2</td><td class="mono">40 · DHL4</td><td class="mono">PC4</td></tr>
       <tr><td class="mono">swB Gi0/1 ↔ rC Gi0/1</td><td>802.1Q trunk</td><td>—</td></tr>
     </table></div>
 
-    <h4>DHCP plan — use these values exactly</h4>
+    <h4 data-i18n="L13.027">DHCP plan — use these values exactly</h4>
     <div class="tscroll"><table>
-      <tr><th>Pool</th><th>Network / gateway</th><th>DNS</th><th>Allowed leases</th><th>IOS exclusions</th></tr>
+      <tr><th>Pool</th><th data-i18n="L13.029">Network / gateway</th><th>DNS</th><th data-i18n="L13.031">Allowed leases</th><th>IOS exclusions</th></tr>
       <tr><td class="mono">vlnet10</td><td class="mono">200.10.1.0/24 · .1</td><td class="mono">1.1.1.1</td><td class="mono">200.10.1.2–.254</td><td class="mono">200.10.1.1</td></tr>
       <tr><td class="mono">vlnet20</td><td class="mono">200.20.1.0/24 · .1</td><td class="mono">8.8.4.4</td><td class="mono">200.20.1.101–.200</td><td class="mono">.1–.100 and .201–.254</td></tr>
       <tr><td class="mono">vlnet30</td><td class="mono">200.30.1.0/24 · .1</td><td class="mono">200.30.1.2</td><td class="mono">200.30.1.50–.100</td><td class="mono">.1–.49 and .101–.254</td></tr>
       <tr><td class="mono">vlnet40</td><td class="mono">200.40.1.0/24 · .1</td><td class="mono">8.8.8.8</td><td class="mono">200.40.1.2–.254</td><td class="mono">200.40.1.1</td></tr>
     </table></div>
-    <p class="sub2">IOS excluded-address ranges are inclusive at both ends. The DHCP pool names are lowercase exactly as shown.</p>
+    <p data-i18n="L13.039" class="sub2">IOS excluded-address ranges are inclusive at both ends. The DHCP pool names are lowercase exactly as shown.</p>
 
-    <h4>Part 1 — Layer 3 switch DHCP on swA</h4>
+    <h4 data-i18n="L13.040">Part 1 — Layer 3 switch DHCP on swA</h4>
     <ol class="steps">
-      <li>Create VLAN 10 <b>DHL1</b> and VLAN 20 <b>DHL2</b>.</li>
-      <li>Enable IPv4 and IPv6 routing.</li>
-      <li>Make Gi1/0/1 a VLAN 10 access port and Gi1/0/2 a VLAN 20 access port; enable PortFast on both.</li>
-      <li>Configure SVI VLAN 10 as <b>200.10.1.1/24</b> and <b>CAFE:10::1/64</b>.</li>
-      <li>Configure SVI VLAN 20 as <b>200.20.1.1/24</b> and <b>CAFE:20::1/64</b>.</li>
-      <li>Build pools <b>vlnet10</b> and <b>vlnet20</b> with the exact ranges above.</li>
-      <li>Run <code>ipv6 enable</code> on both SVIs. Do not disable IPv6 Neighbor Discovery.</li>
-      <li>On PC1 and PC2, select <b>DHCP</b> for IPv4 and <b>Automatic</b> for IPv6.</li>
+      <li data-i18n="L13.041">Create VLAN 10 <b>DHL1</b> and VLAN 20 <b>DHL2</b>.</li>
+      <li data-i18n="L13.042">Enable IPv4 and IPv6 routing.</li>
+      <li data-i18n="L13.043">Make Gi1/0/1 a VLAN 10 access port and Gi1/0/2 a VLAN 20 access port; enable PortFast on both.</li>
+      <li data-i18n="L13.044">Configure SVI VLAN 10 as <b>200.10.1.1/24</b> and <b>CAFE:10::1/64</b>.</li>
+      <li data-i18n="L13.045">Configure SVI VLAN 20 as <b>200.20.1.1/24</b> and <b>CAFE:20::1/64</b>.</li>
+      <li data-i18n="L13.046">Build pools <b>vlnet10</b> and <b>vlnet20</b> with the exact ranges above.</li>
+      <li data-i18n="L13.047">Run <code>ipv6 enable</code> on both SVIs. Do not disable IPv6 Neighbor Discovery.</li>
+      <li data-i18n="L13.048">On PC1 and PC2, select <b>DHCP</b> for IPv4 and <b>Automatic</b> for IPv6.</li>
     </ol>
 
-    <details><summary>▸ complete swA configuration</summary><div class="dbody"><pre>configure terminal
+    <details><summary data-i18n="L13.049">▸ complete swA configuration</summary><div class="dbody"><pre>configure terminal
 ip routing
 ipv6 unicast-routing
 !
@@ -4622,19 +4622,19 @@ ip dhcp pool vlnet20
  dns-server 8.8.4.4
 end</pre></div></details>
 
-    <h4>Part 2 — Router-on-a-Stick DHCP on swB and rC</h4>
+    <h4 data-i18n="L13.050">Part 2 — Router-on-a-Stick DHCP on swB and rC</h4>
     <ol class="steps">
-      <li>Create VLAN 30 <b>DHL3</b> and VLAN 40 <b>DHL4</b> on swB.</li>
-      <li>Make Fa0/1 a VLAN 30 access port and Fa0/2 a VLAN 40 access port; enable PortFast on both.</li>
-      <li>Configure swB Gi0/1 as a trunk. Enter the dot1q encapsulation command first if that switch model supports it.</li>
-      <li>Enable rC Gi0/1 with <code>no shutdown</code>.</li>
-      <li>Create rC Gi0/1.30 with dot1q VLAN 30, <b>200.30.1.1/24</b>, and <b>BEEF:30::1/64</b>.</li>
-      <li>Create rC Gi0/1.40 with dot1q VLAN 40, <b>200.40.1.1/24</b>, and <b>BEEF:40::1/64</b>.</li>
-      <li>Build pools <b>vlnet30</b> and <b>vlnet40</b> with the exact exclusions above. Do not disable IPv6 Neighbor Discovery.</li>
-      <li>On PC3 and PC4, select <b>DHCP</b> for IPv4 and <b>Automatic</b> for IPv6.</li>
+      <li data-i18n="L13.051">Create VLAN 30 <b>DHL3</b> and VLAN 40 <b>DHL4</b> on swB.</li>
+      <li data-i18n="L13.052">Make Fa0/1 a VLAN 30 access port and Fa0/2 a VLAN 40 access port; enable PortFast on both.</li>
+      <li data-i18n="L13.053">Configure swB Gi0/1 as a trunk. Enter the dot1q encapsulation command first if that switch model supports it.</li>
+      <li data-i18n="L13.054">Enable rC Gi0/1 with <code>no shutdown</code>.</li>
+      <li data-i18n="L13.055">Create rC Gi0/1.30 with dot1q VLAN 30, <b>200.30.1.1/24</b>, and <b>BEEF:30::1/64</b>.</li>
+      <li data-i18n="L13.056">Create rC Gi0/1.40 with dot1q VLAN 40, <b>200.40.1.1/24</b>, and <b>BEEF:40::1/64</b>.</li>
+      <li data-i18n="L13.057">Build pools <b>vlnet30</b> and <b>vlnet40</b> with the exact exclusions above. Do not disable IPv6 Neighbor Discovery.</li>
+      <li data-i18n="L13.058">On PC3 and PC4, select <b>DHCP</b> for IPv4 and <b>Automatic</b> for IPv6.</li>
     </ol>
 
-    <details><summary>▸ complete swB and rC configuration</summary><div class="dbody"><pre><span class="c">! ---------- swB ----------</span>
+    <details><summary data-i18n="L13.059">▸ complete swB and rC configuration</summary><div class="dbody"><pre><span class="c">! ---------- swB ----------</span>
 configure terminal
 vlan 30
  name DHL3
@@ -4683,15 +4683,15 @@ end</pre></div></details>
 
     <h4>Verification</h4>
     <div class="tscroll"><table>
-      <tr><th>Check</th><th>Expected evidence</th></tr>
-      <tr><td class="mono">show ip dhcp pool</td><td>Each pool shows the correct network and an available-address count constrained by its exclusions.</td></tr>
-      <tr><td class="mono">show ip dhcp binding</td><td>PC leases appear inside only the allowed range for their VLAN.</td></tr>
-      <tr><td class="mono">show ip interface brief</td><td>swA VLAN 10/20 and rC Gi0/1.30/.40 are up with the correct IPv4 gateways.</td></tr>
-      <tr><td class="mono">show ipv6 interface brief</td><td>The four gateways show CAFE:10, CAFE:20, BEEF:30, and BEEF:40 prefixes.</td></tr>
-      <tr><td>PC Desktop → IP Configuration</td><td>IPv4 uses DHCP with the specified gateway/DNS; IPv6 uses Automatic.</td></tr>
+      <tr><th>Check</th><th data-i18n="L13.062">Expected evidence</th></tr>
+      <tr><td class="mono">show ip dhcp pool</td><td data-i18n="L13.064">Each pool shows the correct network and an available-address count constrained by its exclusions.</td></tr>
+      <tr><td class="mono">show ip dhcp binding</td><td data-i18n="L13.066">PC leases appear inside only the allowed range for their VLAN.</td></tr>
+      <tr><td class="mono">show ip interface brief</td><td data-i18n="L13.068">swA VLAN 10/20 and rC Gi0/1.30/.40 are up with the correct IPv4 gateways.</td></tr>
+      <tr><td class="mono">show ipv6 interface brief</td><td data-i18n="L13.070">The four gateways show CAFE:10, CAFE:20, BEEF:30, and BEEF:40 prefixes.</td></tr>
+      <tr><td data-i18n="L13.071">PC Desktop → IP Configuration</td><td data-i18n="L13.072">IPv4 uses DHCP with the specified gateway/DNS; IPv6 uses Automatic.</td></tr>
     </table></div>
 
-    <div class="box trap"><b>Range check</b>A client address outside its stated interval means an exclusion is missing or mistyped. Recheck both ends of every inclusive exclusion range before deleting or rebuilding a pool.</div>
+    <div data-i18n="L13.073" class="box trap"><b>Range check</b>A client address outside its stated interval means an exclusion is missing or mistyped. Recheck both ends of every inclusive exclusion range before deleting or rebuilding a pool.</div>
 
     <div class="foot"><label class="chk"><input type="checkbox" class="dn" data-k="L13"><span> mark done</span></label><button class="btn" data-goto="t08">Inter-VLAN topic →</button></div>
   </article>
@@ -7847,7 +7847,7 @@ function boom(){
     if(!document.getElementById("myFont")){var l=document.createElement("link");l.id="myFont";l.rel="stylesheet";l.href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;600;700&display=swap";document.head.appendChild(l)}
     if(window.ND_MY){cb();return}
     if(loading)return;loading=true;
-    var s=document.createElement("script");s.src="i18n/my.js?v=20261127-1";
+    var s=document.createElement("script");s.src="i18n/my.js?v=20261127-2";
     s.onload=function(){loading=false;cb()};
     s.onerror=function(){loading=false;LANG="en";store.set("lang","en");cb()};
     document.head.appendChild(s);

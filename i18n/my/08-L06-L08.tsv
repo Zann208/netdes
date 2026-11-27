@@ -1,0 +1,81 @@
+# LAB 06-08
+L06.003	Community နဲ့ isolated host တွေကို primary VLAN တစ်ခုနောက်မှာ ထား, ပြီးရင် promiscuous router port ကနေ isolation policy ကို သက်သေပြ။
+L06.004	ရည်မှန်းချက် နဲ့ platform
+L06.005	Router addressing နဲ့ Layer 2 switch configuration ကို ပြန်လှန်ရင်း Private VLAN လည်ပတ်ပုံကို configure လုပ်ပြီး စစ်ပါ။ ဒီ lab မှာ <b>GNS3 VM ပါ GNS3</b>, <b>Layer 2 နဲ့ Layer 3 IOU image</b> နဲ့ <b>VPCS</b> host တွေ လိုတယ်။ SWA ရဲ့ Layer 2 လုပ်ဆောင်ချက်ပဲ သုံးတယ်။
+L06.006	Topology နဲ့ addressing
+L06.009	ချိတ်ထားတဲ့ interface
+L06.026	ပြင်ပ စစ်ဆေးရေး host
+L06.028	promiscuous port ကနေ gateway
+L06.029	Configuration အစဉ်
+L06.030	PC1–PC5 ကို အထက်က IPv4 address နဲ့ gateway အတိအကျ configure။ VPCS မှာ host တစ်ခုစီကို <code>show ip</code> နဲ့ စစ်။
+L06.031	RB e0/0 နဲ့ e0/1 ကို gateway address နှစ်ခုနဲ့ configure။
+L06.032	SWA ကို <b>VTP transparent</b> mode ထား။
+L06.033	Secondary VLAN <b>101</b> ကို <b>community</b> Private VLAN အဖြစ် ဖန်တီး။
+L06.034	Secondary VLAN <b>102</b> ကို <b>isolated</b> Private VLAN အဖြစ် ဖန်တီး။
+L06.035	Primary VLAN <b>10</b> ဖန်တီးပြီး secondary VLAN 101 နဲ့ 102 ကို associate။
+L06.036	SWA e0/0 ကို <b>promiscuous</b> port အဖြစ် configure ပြီး primary VLAN 10 ကို secondary 101 နဲ့ 102 နဲ့ map။ ဒီ link က trunk မဟုတ်လို့ RB မှာ subinterface မလိုဘူး။
+L06.037	SWA e1/0–1 ကို primary 10 နဲ့ secondary 101 နဲ့ associate လုပ်ထားတဲ့ community host port အဖြစ် configure။
+L06.038	SWA e2/0–1 ကို primary 10 နဲ့ secondary 102 နဲ့ associate လုပ်ထားတဲ့ isolated host port အဖြစ် configure။
+L06.039	လိုအပ်တဲ့ connectivity test တွေ run ပြီး အောက်က matrix နဲ့ ယှဉ်။
+L06.040	Project မပိတ်ခင် SWA, RB နဲ့ VPCS host တိုင်းကို save။
+L06.041	▸ SWA နဲ့ RB configuration အပြည့်
+L06.042	▸ VPCS addressing နဲ့ save command များ
+L06.043	မျှော်လင့်ထားတဲ့ connectivity
+L06.044	လိုအပ်တဲ့ test
+L06.045	မျှော်လင့်ထားတဲ့ ရလဒ်
+L06.049	Secondary VLAN တိုင်းက promiscuous port ကို ရောက်ပြီး RB ကနေ ပြန်လာနိုင်တယ်။
+L06.052	နှစ်ခုလုံး community VLAN 101 ရဲ့ member။
+L06.055	Isolated VLAN 102 ထဲက host တွေ တိုက်ရိုက် မဆက်သွယ်နိုင်ဘူး။
+L06.056	<b>Troubleshoot နဲ့ သိမ်းဆည်းခြင်း</b>Configure ပြီးနောက် မျှော်လင့်ထားတဲ့ အပြုအမူ မမြင်ရရင် device configuration အားလုံး save ပြီး GNS3 project ကို ပြန်ဖွင့်ပါ။ SWA နဲ့ RB မှာ <code>copy running-config startup-config</code> ဒါမှမဟုတ် <code>write</code>, VPCS console တိုင်းထဲမှာ <code>save</code> သုံး။ Save မလုပ်ရင် GNS3 က topology ကိုပဲ ပြန်ထူနိုင်တယ်။
+L07.001	Spanning Tree ကို ဆုံးဖြတ်ခြင်း
+L07.002	STP · လက်နဲ့တွက်ခြင်း · Bridge ID · Midterm လေ့ကျင့်ခန်း
+L07.003	Switch လေးခု, တန်ဖိုးတိုင်း default။ Bridge ID နဲ့ port ဆက်နွယ်မှုတွေကနေ VLAN 1 topology ကို လက်နဲ့ တွက်ပါ။
+L07.005	Spanning Tree Protocol topology ကို လက်နဲ့ ဆုံးဖြတ်ပါ။ Packet Tracer မလိုဘူး။
+L07.006	ပေးထားတာ
+L07.012	အနိမ့်ဆုံး → root
+L07.025	Priority အားလုံး default → VLAN 1 အတွက် <b>32769</b> (32768 + sys-id-ext 1)။ Link အားလုံး Fast Ethernet → တစ်ခုစီ cost <b>19</b>။ MAC တွေကို ဘယ်ကနေညာ byte တစ်ခုချင်း ယှဉ်: <code>000C.85</code> &lt; <code>000C.CF</code> &lt; <code>0040</code> &lt; <code>0090</code>။
+L07.026	အဆင့်ငါးဆင့် နည်းလမ်း — အကြိမ်တိုင်း သုံးပါ
+L07.027	<b>Blocked port ကို အရင်ရေတွက်။</b> Blocked = switch-to-switch link − (switch − 1) = 5 − 3 = <b>2</b>။ ဘယ်အချိန် ရပ်ရမလဲ အခု သိပြီ။
+L07.028	<b>Root ရွေး:</b> priority အနိမ့်ဆုံး, တူရင် → MAC အနိမ့်ဆုံး။ Root ရဲ့ port <b>အားလုံး</b> Designated။
+L07.029	<b>Root မဟုတ်တဲ့ switch တစ်ခုလျှင် Root port တစ်ခု:</b> root ဆီ path cost အနိမ့်ဆုံး → တူရင် → <i>အိမ်နီးချင်း</i> BID အနိမ့်ဆုံး → တူရင် → <i>အိမ်နီးချင်း</i> port ID အနိမ့်ဆုံး။
+L07.030	<b>Link တစ်ခုလျှင် Designated အစွန်း တစ်ခု:</b> root နဲ့ ပိုနီးတဲ့ဘက်; တူရင် → BID ပိုနိမ့်တာ။
+L07.031	<b>ကျန်တာ block။</b> PC ကို မျက်နှာမူတဲ့ port တွေ အမြဲ Designated, ဘယ်တော့မှ block မဖြစ်။
+L07.040	root bridge — port တိုင်း designated
+L07.048	cost 19 တူ → sender port <b>128.1</b> က 128.2 ကို နိုင်
+L07.052	အဲ့တူညီမှုမှာ ရှုံးတဲ့ တစ်ခြမ်း
+L07.056	SW2 cost 19 &lt; SW3 cost 38
+L07.060	SW2 cost 19 &lt; SW4 cost 38
+L07.064	SW2 ကနေ cost 38, လမ်းရှည်က 57 ကို နိုင်
+L07.068	SW3–SW4 link ပေါ် 38 မှာ တူ → SW4 ရဲ့ MAC ပိုနိမ့်
+L07.072	SW2 ကနေ cost 38
+L07.076	SW3 နဲ့ တူညီမှုမှာ နိုင်
+L07.078	SW3–SW4 တူညီမှုကို port number နဲ့ မဟုတ်ဘဲ <b>MAC</b> နဲ့ ဆုံးဖြတ်တယ်, နှစ်ဖက်လုံး cost 38 မှာ ရှိလို့။ <code>000C.CFA1</code> (SW4) က <code>0090.21D7</code> (SW3) ကို နိုင်တယ် — ဒါကြောင့် <b>SW3</b> က block လုပ်တဲ့ဘက်။
+L07.079	SW2 ရဲ့ တူညီမှုကို ကိုယ့် port ID နဲ့ မဟုတ်ဘဲ <b>sender</b> ရဲ့ port ID နဲ့ ဆုံးဖြတ်တယ်။ SW1 Fa0/1 က 128.1 ပို့, SW1 Fa0/2 က 128.2 ပို့ — ဒါကြောင့် SW2 ရဲ့ Fa0/4 (Fa0/1 ကို မျက်နှာမူ) နိုင်တယ်။
+L07.080	Path cost က <b>ingress</b> မှာ စုတယ်။ SW3 က လမ်းရှည်နဲ့ root ဆီ ရောက်ရင် 38 မဟုတ်ဘဲ 19+19+19 = 57။
+L07.081	VLAN 1 အတွက် priority က 32768 မဟုတ်ဘဲ <b>32769</b> — extended system ID က VLAN number ကို ပေါင်းတယ်။
+L08.001	Spanning Tree ကို စစ်ဆေးခြင်း
+L08.002	STP · PVST+ · Verification · Packet Tracer
+L08.003	Lab 07 နဲ့ topology တူ, ဒါပေမဲ့ အခု file ကို ဖွင့်ပြီး switch တွေဆီက အမှန်ကို ဖတ်တယ်။ VLAN နှစ်ခု, tree နှစ်မျိုး — screenshot တစ်ခုထဲမှာ PVST+ ပဲ။
+L08.005	<code>show spanning-tree</code> နဲ့ STP topology ကို စစ်ပြီး cable တူတူပေါ်မှာ VLAN 1 နဲ့ VLAN 10 က ဘာကြောင့် အဖြေမတူလဲ နားလည်ပါ။
+L08.007	<code>2026CPE434Lab08STP.pkt</code> ကို download လုပ်ပြီး Packet Tracer 9.0 နဲ့ ဖွင့်။
+L08.008	အနည်းဆုံး <b>1 မိနစ်</b> စောင့် ဒါမှမဟုတ် <b>Fast Forward Time</b> နှိပ်။ အဲ့မတိုင်ခင် STP converge မဖြစ်သေးဘူး။
+L08.009	Switch လေးခုလုံးမှာ <code>show spanning-tree</code> run ပြီး ဖြေ။
+L08.010	Topology မှာ VLAN 10 ထဲ access port ဖြစ်တဲ့ <b>SW3 Fa0/11</b> ပေါ် <b>PCA 192.168.10.5</b> ထပ်ထည့်ထားတယ်။ ကျန်တာ Lab 07 အတိုင်း။
+L08.011	▸ output ကို ဘယ်လိုဖတ်မလဲ
+L08.012	အတည်ပြုထားတဲ့ ဆင်ခြင်ချက် key
+L08.013	<b>Q1 · MAC address များ</b> — <i>Bridge ID → Address</i> line ကနေ ဖတ်; VLAN block တိုင်းမှာ base MAC တူတူ။
+L08.015	<b>Q2 · VLAN 1 priority</b> — လေးခုလုံး <b>32769</b>။ Default 32768 + sys-id-ext 1။ Comma မပါဘဲ ရိုက်။
+L08.016	<b>Q3 · SW2 Fa0/4 ရဲ့ Interface ID</b> — <b>128.4</b>။ Port priority (128) dot port number။ <code>Prio.Nbr</code> column ပဲ။
+L08.017	<b>Q4 · VLAN 1 အတွက် root</b> — <b>SW1</b>။ Priority အားလုံး 32769 မှာ တူ → MAC အနိမ့်ဆုံး နိုင်, <code>000C.858B</code>။
+L08.018	<b>Q5 · SW2 port role, VLAN 1</b>
+L08.027	Uplink နှစ်ခုလုံး cost 19 → sender ရဲ့ port ID နဲ့ ခွဲ: SW1 Fa0/1 = 128.1 က Fa0/2 = 128.2 ကို နိုင်လို့ SW2 Fa0/4 က Root, Fa0/3 က block။ SW2 (19) က SW3/SW4 (38) ထက် root နဲ့ ပိုနီးလို့ Fa0/5 နဲ့ Fa0/6 က Designated။
+L08.028	<b>Q6 · VLAN 10 priority</b> — <b>SW1 36874</b> · SW2, SW3, SW4 အားလုံး <b>32778</b>။
+L08.029	Base file မှာ SW1 ကို 36864 လို့ တမင် configure ထားလို့ 36864 + 10 = 36874။ VLAN 10 ရွေးကောက်ပွဲမှာ တမင်ရှုံးတယ်။ ကျန်တာ default 32768 + 10။
+L08.030	<b>Q7 · VLAN 10 အတွက် root</b> — <b>SW4</b>။ SW1 က 36874 နဲ့ ထွက်; ကျန်သုံးခု 32778 မှာ တူ → MAC အနိမ့်ဆုံး <code>000C.CFA1.904D</code>။
+L08.031	<b>Q8 · Port role အားလုံး, VLAN 10</b>
+L08.071	PCA ဆီ edge port — ဘယ်တော့မှ block မဖြစ်
+L08.072	Root က SW4, ဒါကြောင့် Fa0/9 နဲ့ Fa0/10 က Designated။ SW2 နဲ့ SW3 တစ်ခုစီက SW4 ကို တိုက်ရိုက်ရောက် (root port Fa0/6 နဲ့ Fa0/8)။ SW2–SW3 link ပေါ်မှာ နှစ်ခုလုံး cost 19 → BID ပိုနိမ့်တာ နိုင်, SW2 က Designated ယူပြီး SW3 Fa0/7 block။ SW1 က root ကို SW2 ကနေ cost 38 နဲ့ပဲ ရောက်နိုင်လို့ SW2 က Fa0/3 နဲ့ Fa0/4 နှစ်ခုလုံးမှာ Designated; SW1 က Fa0/2 ကို root port ရွေး (sender 128.3 က 128.4 ကို နိုင်) ပြီး Fa0/1 ကို block။
+L08.073	ယူသွားရမယ့် အယူအဆ တစ်ခု
+L08.074	Cable တူ, cost တူ — ဒါပေမဲ့ <b>VLAN 1 က SW2 Fa0/3 + SW3 Fa0/8 ကို block, VLAN 10 က SW1 Fa0/1 + SW3 Fa0/7 ကို block</b>။ Root မတူ, tree မတူ။ ဒါ PVST+: VLAN တစ်ခုလျှင် သီးခြား spanning tree တစ်ခု, တစ်ခုချင်းကို သီးခြား ထိန်းနိုင်တယ်။
+L08.075	Blocked အရေအတွက်က <b>VLAN နှစ်ခုလုံးမှာ 2</b> — link 5 − 3။ အရေအတွက် ဘယ်တော့မှ မပြောင်း; ဘယ် port တွေ ရှုံးလဲပဲ ပြောင်းတယ်။
+L08.076	Priority က configure လုပ်ထားတာ + VLAN number အမြဲ ပြတယ်။ မေးခွန်းက 36874 ပေးပြီး configure လုပ်ထားတဲ့ တန်ဖိုး မေးရင် VLAN ကို နုတ်: 36864။
