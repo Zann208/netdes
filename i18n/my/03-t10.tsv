@@ -1,0 +1,194 @@
+# Topics 10, 10B
+t10.001	Spanning Tree Protocol
+t10.002	STP · Root ရွေးကောက်ခြင်း · Port Role
+t10.003	Redundant link တွေက loop ဖြစ်စေတယ်။ STP က loop တိုင်းကို ချိုးဖို့ အနည်းဆုံး port အရေအတွက်ကို block လုပ်တယ်။
+t10.004	Loop က ဘာကြောင့် သေစေလဲ — အဆင့်လိုက် ကြည့်
+t10.005	Switch A နဲ့ B နှစ်ခုလုံး segment A ကို segment B နဲ့ ချိတ်တယ်။ PC1 (segment A) က PC4 ကို frame တစ်ခု ပို့တယ်, switch နှစ်ခုလုံး ဘယ် MAC ကိုမှ မသိသေးဘူး:
+t10.006	A နဲ့ B နှစ်ခုလုံး gi1/0/1 မှာ လက်ခံပြီး <b>PC1 → port 1/0/1</b> လို့ မှတ်တယ်။
+t10.007	နှစ်ခုလုံး flood လုပ်ဖို့ ဆုံးဖြတ်တယ်။
+t10.008	နှစ်ခုလုံး segment B ပေါ် flood လုပ်တယ်။ PC4 က copy နှစ်ခု ရတယ် — A က B ရဲ့ copy ကို ကြား, B က A ရဲ့ copy ကို ကြား။
+t10.009	နှစ်ခုလုံး အခု <b>PC1 → port 1/0/2</b> လို့ ပြန်သင်တယ်။ MAC table ပြောင်းပြန် ဖြစ်သွားပြီ။
+t10.010	PC4 ကို ဘယ်သူမှ မသိသေးလို့ နှစ်ခုလုံး ထပ် flood — segment A ပေါ် ပြန်။
+t10.011	ပြန်သင်, ပြန် flood, အဆုံးမရှိ။ Frame တစ်ခုက အဆုံးမရှိ မုန်တိုင်း ဖြစ်သွားတယ်။
+t10.012	<b>တပြိုင်နက် ပျက်ကွက်မှု သုံးခု</b>Broadcast storm က bandwidth အားလုံးကို စား · MAC table တွေ ယိမ်းယိုင်လို့ unicast မစိတ်ချရ · host တိုင်း duplicate frame တွေကြောင့် နှောင့်ယှက်ခံရ။ Loop တစ်ခုတည်းက အဆောက်အဦ တစ်ခုလုံးကို ချနိုင်လို့ STP ကို နေရာတိုင်း default ဖွင့်ထားတယ်။
+t10.013	Switch တွေ အချင်းချင်း ဘယ်လို မှတ်မိလဲ: BID
+t10.014	<b>Bridge ID = 8 byte</b>: 2-byte <b>priority</b> field ပြီးရင် 6-byte <b>system MAC</b>။ နိမ့်လေ ကောင်းလေ, priority ကို အရင်ယှဉ် — MAC က တူနေမှ ခွဲပေးတယ်။
+t10.015	BPDU — message များ
+t10.016	Multicast address <b>01-80-C2-00-00-00</b> ဆီ ပို့, source = switch ရဲ့ ကိုယ်ပိုင် MAC, default <b>2 စက္ကန့်တိုင်း</b>။
+t10.017	<b>Configuration BPDU</b> — tree ကို တည်ဆောက်ပြီး ထိန်းတယ်။
+t10.018	<b>TCN BPDU</b> — တစ်ခုခု ပြောင်းကြောင်း ကြေညာတယ်။
+t10.019	Field
+t10.020	Byte
+t10.021	ဘာအတွက်လဲ
+t10.022	Protocol ID / Version
+t10.023	802.1D အတွက် အမြဲ 0
+t10.024	Message type
+t10.025	Configuration ဒါမှမဟုတ် TCN
+t10.026	Flags
+t10.027	bit 0 = TC, bit 7 = TCA (acknowledge)
+t10.028	Root Bridge ID
+t10.029	ငါ root လို့ ထင်တဲ့သူ
+t10.030	Root Path Cost
+t10.031	ငါ root ဆီရောက်ဖို့ ကုန်ကျစရိတ်
+t10.032	Sender Bridge ID
+t10.033	ဘယ်သူ ပြောနေလဲ
+t10.034	Port ID
+t10.035	ဘယ် port ကနေ ထွက်လဲ (priority + number)
+t10.036	Message age / Max age
+t10.037	ဒီ အချက်အလက်ရဲ့ သက်တမ်း
+t10.038	Hello / Forward delay
+t10.039	Root က သတ်မှတ်ပေးတဲ့ timer များ
+t10.040	အဲ့ highlight လုပ်ထားတဲ့ field လေးခုက STP မေးခွန်းတိုင်းကို ဖြေဖို့ သုံးတဲ့ tie-break အစဉ် တိတိ။
+t10.041	Algorithm — ရွေးကောက်ပွဲ သုံးခု
+t10.042	VLAN တစ်ခုလျှင် <b>root bridge တစ်ခု</b> (PVST+ နဲ့)။ Root ပေါ်က port တိုင်း designated ဖြစ်တယ်။
+t10.043	Root မဟုတ်တဲ့ switch တစ်ခုစီမှာ <b>root port တစ်ခု</b> — root ဆီ ပြန်သွားဖို့ အကောင်းဆုံးလမ်း။
+t10.044	Network segment တစ်ခုလျှင် <b>designated port တစ်ခု</b> — root နဲ့ ပိုနီးတဲ့ အစွန်း။
+t10.045	Root port လည်း မဟုတ်, designated port လည်း မဟုတ်တာ မှန်သမျှ <b>blocked</b>။
+t10.046	ရွေးကောက်ပွဲ 1 — root bridge
+t10.047	Switch တိုင်း boot တက်ချိန် ကိုယ့်ကိုယ်ကို root ထင်ပြီး ကြော်ငြာတယ်။ ပိုကောင်းတဲ့ BPDU ရောက်လာတာနဲ့ အလျှော့ပေးတယ်။ နိုင်သူ = <b>priority အနိမ့်ဆုံး</b>, တူရင် → <b>MAC အနိမ့်ဆုံး</b>။ BID ပိုနိမ့်တဲ့ switch အသစ်က ရှိပြီးသား root ကို ဘယ်အချိန်မဆို ဖယ်ရှားနိုင်လို့ priority ကို manual သတ်မှတ်တယ် (Topic 11)။
+t10.048	ရွေးကောက်ပွဲ 2 — root port, cost ဘယ်လို စုလဲ
+t10.049	Root က root path cost <b>0</b> နဲ့ BPDU ပို့တယ်။
+t10.050	အိမ်နီးချင်းက လက်ခံပြီး <b>ရောက်လာတဲ့ port ရဲ့ cost ကို ပေါင်း</b>တယ်။
+t10.051	စုပေါင်း cost အသစ်နဲ့ ပြန်ကြော်ငြာ, အပြင်ဘက်ကို ဆက်တိုက်။
+t10.052	Bandwidth
+t10.053	Cost (IEEE 1998, Cisco default)
+t10.063	IEEE 2004 က ပိုမြန်တဲ့ link တွေအတွက် ပိုကြီးတဲ့ "long" တန်ဖိုးတွေ သတ်မှတ်တယ်; <code>spanning-tree pathcost method long</code> နဲ့ ဖွင့်။
+t10.064	<b>ဆုံးဖြတ်ချက် အစဉ်</b> (root နဲ့ designated port အတွက် အတူတူ):
+t10.065	<b>Root path cost</b> အနိမ့်ဆုံး။
+t10.066	<b>Sender BID</b> အနိမ့်ဆုံး။
+t10.067	<b>Sender port priority</b> အနိမ့်ဆုံး (default 128)။
+t10.068	<b>Sender port number</b> အနိမ့်ဆုံး။
+t10.069	<b>Lab အဖြေတွေကို ဆုံးဖြတ်တဲ့ အသေးစိတ်</b>အဆင့် 3 နဲ့ 4 က ကိုယ့် port ID မဟုတ်ဘဲ <b>အိမ်နီးချင်း</b>ရဲ့ port ID ကို သုံးတယ်။ Switch တူဆီ cable နှစ်ချောင်းနဲ့ဆို <i>sender</i> က ပိုနိမ့်တယ်လို့ ယူဆတဲ့ port က နိုင်တယ် — ဒါကြောင့် SW1 ရဲ့ Fa0/1 နဲ့ ချိတ်တဲ့ SW2 ရဲ့ Fa0/4 က Fa0/3 ကို နိုင်တာ။
+t10.070	ရွေးကောက်ပွဲ 3 — designated port
+t10.071	Segment တစ်ခုစီက အစဉ်တူနဲ့ designated port တစ်ခု ရွေးတယ်။ Root port က designated ပါ ဘယ်တော့မှ မဖြစ်နိုင်ဘူး။ ကျန်တာအားလုံး block။
+t10.072	Port state များ
+t10.073	State
+t10.074	လုပ်နိုင်
+t10.075	မလုပ်နိုင်
+t10.076	ကြာချိန်
+t10.077	Disabled
+t10.078	ဘာမှ
+t10.079	data ပို့/လက်ခံ
+t10.080	Blocking
+t10.081	BPDU လက်ခံ
+t10.082	data ပို့/လက်ခံ, MAC သင်
+t10.083	loop ရှိနေသရွေ့ အကန့်အသတ်မဲ့
+t10.084	Listening
+t10.085	BPDU ပို့ + လက်ခံ
+t10.086	data ပို့/လက်ခံ, MAC သင်
+t10.087	Forward Delay — 15 s
+t10.088	Learning
+t10.089	BPDU + MAC သင်
+t10.090	data ပို့/လက်ခံ
+t10.091	Forward Delay — 15 s
+t10.092	Forwarding
+t10.093	အားလုံး
+t10.094	တည်ငြိမ်နေသရွေ့ အကန့်အသတ်မဲ့
+t10.099	Timer များ
+t10.100	Timer
+t10.101	Default
+t10.102	လုပ်ဆောင်ချက်
+t10.103	Hello
+t10.104	Configuration BPDU တွေကြား ကြားကာလ
+t10.105	Forward Delay
+t10.106	Listening မှာ ကြာချိန်, Learning မှာလည်း ထပ်
+t10.107	Max Age
+t10.108	သိမ်းထားတဲ့ BPDU က update မရဘဲ ဘယ်လောက်ကြာ ရှင်လဲ။ သက်တမ်းကုန်ရင် indirect failure ကို အချက်ပြ
+t10.109	Topology change သုံးမျိုး
+t10.110	<b>1 · Direct</b> — switch က link down ဖြစ်တာကို ကိုယ်တိုင် မြင်တယ်။
+t10.111	A နဲ့ C နှစ်ခုလုံး link down ကို သိတယ်။
+t10.112	C က သိမ်းထားတဲ့ best BPDU ကို ဖယ်ပြီး root port ကနေ TCN ပို့ဖို့ ကြိုးစားတယ် — ဒါပေမဲ့ အဲ့ဒါက ပျက်နေတဲ့ link။
+t10.113	A (root) က <b>TC flag</b> set ထားတဲ့ BPDU ပို့; switch တိုင်း ဆက်ပို့တယ်။
+t10.114	B နဲ့ C က MAC ageing ကို <b>300 s ကနေ 15 s</b> ထိ လျှော့ပြီး entry ဟောင်းတွေ မြန်မြန် သေစေတယ်။
+t10.115	C ရဲ့ blocked port က best path ဖြစ်လာပြီး blocking → listening → learning → forwarding ဖြတ်သွားတယ်။
+t10.116	Downtime = 2 × Forward Delay = 30 s
+t10.117	<b>2 · Indirect</b> — link က up နေပေမဲ့ traffic တိတ်တဆိတ် ရပ်သွား (တစ်ဖက်သတ် ပျက်ကွက်မှု)။
+t10.118	နှစ်ဖက်လုံး "up" ပြနေလို့ ပျက်ကွက်မှု မတွေ့ပြီး <b>TCN မပို့ဘူး</b>။
+t10.119	C က <b>Max Age</b> ကုန်ပြီး flush မလုပ်မချင်း သိမ်းထားတဲ့ BPDU ကို ထားတယ်။
+t10.120	C က root ဆီက ထပ်ကြားဖို့ စောင့်ပြီး blocked port ပေါ်မှာ configuration BPDU ရတယ်။
+t10.121	အဲ့ဒါ best entry အသစ်ဖြစ်; port က blocking → listening → learning → forwarding ဖြတ်တယ်။
+t10.122	Downtime = 20 + 2 + 15 + 15 = 52 s
+t10.123	<b>3 · Insignificant</b> — အပေါ်ယံ, ဥပမာ user က PC ကို reboot လုပ်တယ်။
+t10.124	C က access port down ဖြစ်တာ မြင်ပြီး root ဆီ TCN ပို့တယ်။
+t10.125	Root က acknowledge လုပ်ပြီး TC-flag ပါ BPDU ကို လူတိုင်းဆီ flood တယ်။
+t10.126	Switch တိုင်း MAC ageing လျှော့ပြီး idle entry တွေ flush လုပ်တယ် — <b>အကြောင်းမဲ့ လုံးဝ</b>။
+t10.127	<b>PortFast အတွက် အကြောင်းပြချက် ဒါပဲ</b>အပေါ်ယံ event တစ်ခုက network တစ်ခုလုံးရဲ့ MAC table ကို age out လုပ်လိုက်တယ်။ Topic 11 ရဲ့ PortFast က host port တွေကို topology change မထုတ်အောင် တားပြီး LAB 10 က အပြုအမူ နှစ်ခုလုံးကို ဆက်တိုက် ကြည့်ခိုင်းတယ်။
+t10.128	မိသားစု
+t10.129	နာမည်
+t10.130	Standard
+t10.131	Cisco config keyword
+t10.132	Classic STP
+t10.133	pvst (PVST+ အဖြစ်)
+t10.134	Rapid STP
+t10.135	rapid-pvst (RPVST+/PVRST+ အဖြစ်)
+t10.136	Multiple STP
+t10.137	mst
+t10.138	▸ command များ
+t10.139	စာမေးပွဲ ထောင်ချောက်များ
+t10.140	Priority အရင်, MAC က တူမှသာ။
+t10.141	Cost ကို <b>ဝင်လာတဲ့</b> port မှာ ပေါင်း — root ဆီ မြှားဆွဲပြီး ပေါင်း။
+t10.142	Blocking port တွေ BPDU <b>လက်ခံ</b>ဆဲ; တိတ်နေတာ, နားမပင်းဘူး။
+t10.143	30 s vs 52 s, ဂဏန်း တစ်ခုစီ ဘယ်ကလာလဲ။
+t10.144	PVST+ = <b>VLAN</b> တစ်ခုလျှင် root တစ်ခု, ဒါကြောင့် VLAN နှစ်ခုက ကြိုးတူပေါ်မှာ tree မတူနိုင်တယ်။
+t10B.001	BackboneFast &amp; RLQ
+t10B.002	BackboneFast · RLQ · Indirect Failure
+t10B.003	Indirect failure ပြီးနောက် 20 စက္ကန့် Max Age စောင့်ချိန်ကို ဖယ်ရှား — upstream ကို "root ကို ရောက်နိုင်သေးလား?" မေးပြီး။
+t10B.004	ဘာအတွက်လဲ
+t10B.005	BackboneFast က <b>indirect</b> failure — မမြင်နိုင်တဲ့နေရာမှာ သေသွားတဲ့ link — အတွက် <b>သာ</b> ရှိတယ်။
+t10B.006	<b>Max Age timeout (20 s)</b> ကို ဖယ်ရှားတယ်။
+t10B.007	Listening နဲ့ Learning ကို <b>မဖယ်</b>, ဒါကြောင့် 15 + 15 ပေးရဆဲ။
+t10B.008	ရလဒ်: ပြန်ကောင်းချိန် <b>52 s</b> ကနေ <b>30 s</b> လောက် ကျတယ်။
+t10B.009	Inferior BPDU — ဘယ်ကလာလဲ
+t10B.010	Switch တစ်ခု root နဲ့ ချိတ်ဆက်မှု ဆုံးရှုံးရင် လုပ်နိုင်တာ တစ်ခုတည်း လုပ်တယ်: <b>ကိုယ့်ကိုယ်ကို</b> root အသစ်လို့ ကြေညာပြီး ကြော်ငြာတယ်။ သူ့ အဆိုက အိမ်နီးချင်းတွေ ကိုင်ထားပြီးသား အချက်အလက်ထက် ဆိုးလို့ အဲ့ message ကို <b>inferior BPDU</b> လို့ ခေါ်တယ်။ လိမ်တာ မဟုတ်ဘူး — အကူအညီတောင်းတဲ့ အော်သံ, BackboneFast က အဲ့ဒါကို ကြားတဲ့ mechanism။
+t10B.011	BackboneFast မပါရင် — 20 စက္ကန့် အပို ဘာကြောင့် ကြာလဲ
+t10B.012	A–B link က indirect ပျက်တယ်။ <b>A ဘယ်တော့မှ မသိ</b>လို့ topology change မပို့ဘူး။
+t10B.013	B က root ဆုံးရှုံးကြောင်း သိ, ကိုယ့်ကိုယ်ကို root ကြေညာ, e3 ကနေ C ရဲ့ port e4 ဆီ <b>inferior BPDU</b> ပို့တယ်။
+t10B.014	C ရဲ့ e4 က <b>blocked</b> port။ C က inferior BPDU ကို လျစ်လျူရှုပြီး ဆက်စောင့်တယ် — A ဆီက သိမ်းထားတဲ့ BPDU ကောင်း <b>20 s (Max Age)</b> ပြီး သက်တမ်းကုန်တဲ့အထိ။ အဲ့နောက်မှ e4 က Listening စပြီး tree ပြန်ဆောက်တယ်။
+t10B.015	<b>အလဟဿ</b>C မှာ root ဆီ လမ်းကောင်း တစ်ချိန်လုံး ရှိခဲ့တယ်။ <i>မေး</i>စရာ နည်းလမ်း မရှိလို့ Max Age timer အပြည့်ကို ဘာမှမလုပ်ဘဲ ထိုင်စောင့်ခဲ့တာ။
+t10B.016	BackboneFast နဲ့ — RLQ စကားဝိုင်း
+t10B.017	A–B မှာ indirect failure အတူတူ; A က ဘာမှ မပြောဆဲ။
+t10B.018	B က ကိုယ့်ကိုယ်ကို root ကြေညာပြီး C ဆီ <b>inferior BPDU</b> ပို့ဆဲ။
+t10B.019	C က <b>blocked port ပေါ်မှာ</b> inferior BPDU ရတယ် — trigger။ C က တခြား candidate port တွေကနေ <b>Root Link Query (RLQ)</b> ကို ချက်ချင်း ပို့တယ်။
+t10B.020	<b>RLQ Reply (RLQ R)</b> ပြန်လာပြီး C က တကယ့် root ကို ရောက်နိုင်သေးကြောင်း အတည်ပြုတယ်။
+t10B.021	C က e4 ကို <b>Listening</b> ဆီ တိုက်ရိုက် ရွှေ့တယ်။ <b>20 စက္ကန့် မစောင့်ရ။</b>
+t10B.022	RLQ စည်းမျဉ်း — ဒီစာရင်း နှစ်ခုကို အလွတ်ရပါ
+t10B.023	RLQ <b>လက်ခံ</b>တဲ့ switch က…
+t10B.024	ဒါလုပ်တယ်
+t10B.025	root bridge မဟုတ်ရင်
+t10B.026	RLQ ကို root ဆီ ဆက်ပို့
+t10B.027	root bridge ဖြစ်ရင်
+t10B.028	spanning-tree လမ်းကြောင်းတစ်လျှောက် <b>RLQ R</b> ပြန်ပို့
+t10B.029	root ကို ဆုံးရှုံးထားရင်လည်း
+t10B.030	အဲ့ port ဆီ reply ကို တိုက်ရိုက် ပြန်ပို့ (သတင်းဆိုး မြန်မြန် ပျံ့)
+t10B.031	RLQ <b>ပို့ခဲ့</b>တဲ့ switch က reply ရတယ်…
+t10B.032	ဒါလုပ်တယ်
+t10B.033	<b>root port</b> ပေါ်မှာ ရရင်
+t10B.034	ကိုယ့် tree မပြောင်း။ Inferior BPDU ရတဲ့ port ကို <b>Listening</b> ဆီ ရွှေ့ရုံပဲ။
+t10B.035	<b>blocked port</b> ပေါ်မှာ ရရင်
+t10B.036	အဲ့ blocked port က root port အသစ် ဖြစ်နိုင်တယ်။ Blocked port <b>နဲ့</b> inferior-BPDU port <b>နှစ်ခုလုံး</b>ကို <b>Listening</b> ဆီ ရွှေ့ပြီး ဘယ်ဟာ နိုင်မလဲ ပုံမှန် ရွေးကောက်ပွဲကို ဆုံးဖြတ်ခိုင်းတယ်။
+t10B.037	Slide ထဲက ဥပမာ
+t10B.038	အဆင့်
+t10B.039	ဘာဖြစ်လဲ
+t10B.040	B ရဲ့ port <b>e2</b> မှာ indirect failure။ B က root ဆုံးရှုံး။
+t10B.041	B က ပျက်တဲ့ port ကလွဲ unblocked port တိုင်းကနေ <b>inferior BPDU</b> flood လုပ်တယ်။
+t10B.042	C က blocked ဖြစ်တဲ့ <b>e4</b> မှာ ရတယ်။ C ရဲ့ လက်ရှိ root port နဲ့ blocked port အားလုံး candidate ဖြစ်လို့ C က <b>e5 နဲ့ e6 ကနေ RLQ</b> ပို့တယ်။
+t10B.043	D က query ကို root A ဆီ ဆက်ပို့; <b>RLQ R</b> က D ကနေ C ရဲ့ port <b>e5 — သူ့ root port</b> ဆီ ပြန်လာတယ်။ ဒါကြောင့် C ရဲ့ root port မပြောင်း; <b>e4 ကို Listening</b> ဆီ ရွှေ့ရုံပဲ။
+t10B.044	Timeline ထဲမှာ ဘယ်နေရာမှာ ရှိလဲ
+t10B.045	အခြေအနေ
+t10B.046	Max Age
+t10B.047	BPDU အသစ်
+t10B.048	Listening
+t10B.049	Learning
+t10B.050	စုစုပေါင်း
+t10B.051	Indirect, BackboneFast မပါ
+t10B.052	Indirect, BackboneFast ပါ
+t10B.053	ကျော်
+t10B.054	Direct failure (ဘယ် config မဆို)
+t10B.055	<b>မိသားစု တစ်ခုလုံးကို ဘယ်လို မှတ်မလဲ</b>PortFast က <b>host</b> တွေအတွက် စောင့်ချိန်ကို ဖယ်တယ်။ UplinkFast က <b>local uplink</b> ပျက်ရင် ဖယ်တယ်။ BackboneFast က <b>အဝေး</b>က ပျက်ကွက်မှုအတွက် Max Age အပိုင်းကို ဖယ်တယ်။ RSTP တစ်ခုတည်းက Listening နဲ့ Learning ကိုပါ ဖယ်တယ် — ဒါကြောင့် 802.1w က သုံးခုလုံးကို အစားထိုးခဲ့တယ်။
+t10B.056	▸ command များ
+t10B.057	စာမေးပွဲ ထောင်ချောက်များ
+t10B.058	Trigger က <b>inferior</b> BPDU (Root Guard က <b>superior</b>, Loop Guard က <b>ပျောက်နေတာ</b>ကို တုံ့ပြန်)။
+t10B.059	<b>Max Age 20 s ကိုပဲ</b> သက်သာစေတယ် — Listening နဲ့ Learning က 30 s ကုန်ဆဲ။
+t10B.060	<b>RLQ</b> = Root Link Query, <b>RLQ R</b> = reply။ ဘယ် device က ဘာပို့လဲ သိပါ။
+t10B.061	<b>Root port</b> ပေါ် reply → inferior-BPDU port ပဲ ရွှေ့။ <b>Blocked port</b> ပေါ် reply → နှစ်ခုလုံး ရွှေ့။
+t10B.062	မှန်မှန် အလုပ်လုပ်ဖို့ network ထဲက switch <b>အားလုံး</b>မှာ ဖွင့်ရမယ်။
