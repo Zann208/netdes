@@ -1,0 +1,230 @@
+# Topics 05-09
+t05.001	VTP
+t05.002	VTPv2 · Domain · Pruning
+t05.003	VLAN ကို တစ်ခါဖန်တီး; domain က နေရာတိုင်း ကူးပေးတယ်။
+t05.004	ပြဿနာ
+t05.005	Switch 50 ရှိရင် <code>vlan 30</code> ကို ငါးဆယ်ခါ ရိုက်ရမယ်, စာလုံးပေါင်းမှား တစ်ခုက ရှာရ ခက်တဲ့ပုံစံနဲ့ connectivity ကို ပျက်စေတယ်။ VTP က VLAN <b>ထည့်ခြင်း, ဖျက်ခြင်း, နာမည်ပြောင်းခြင်း</b>ကို trunk link တစ်လျှောက် layer-2 frame တွေနဲ့ သယ်တယ်။
+t05.006	Domain များ
+t05.007	Domain ဆိုတာ <b>domain name</b> မျှသုံးတဲ့ switch တစ်ခု ဒါမှမဟုတ် အပြန်အလှန်ချိတ်ထားတဲ့ switch အုပ်စု။
+t05.008	Switch တစ်ခုက domain <b>တစ်ခုတိတိ</b>မှာ ပါတယ်။ Default အားဖြင့် သင် သတ်မှတ် ဒါမှမဟုတ် သူသင်မချင်း မရှိဘူး။
+t05.009	VTP advertisement တွေ <b>router ကို မဖြတ်နိုင်ဘူး</b> — trunk ပေါ်က layer-2 protocol ဖြစ်လို့။
+t05.010	Mode သုံးမျိုး
+t05.011	Mode
+t05.012	ဖန်တီး / ပြင်
+t05.013	Update လက်ခံ
+t05.014	Update ဆက်ပို့
+t05.015	တစ်ကြောင်းတည်းနဲ့
+t05.016	Server (default)
+t05.017	ရ
+t05.018	ရ
+t05.019	ရ
+t05.020	အာဏာပိုင်။ ပြောင်းလဲမှုတွေ domain တစ်ခုလုံး ပျံ့
+t05.021	Client
+t05.022	မရ
+t05.023	ရ
+t05.024	ရ
+t05.025	Server လိုပြုမူပေမဲ့ ဖတ်ရုံ
+t05.026	Transparent
+t05.027	local မှာပဲ
+t05.028	မရ
+t05.029	ရ
+t05.030	ကိုယ့်ကိစ္စကိုယ်လုပ်, message တွေကို ဖြတ်ပို့ပေး
+t05.031	<b>ကျောင်းသားတွေ လွတ်တတ်တဲ့ အသေးစိတ်</b>Transparent က တခြား switch တွေရဲ့ advertisement ကို <b>ဆက်ပို့</b>ဆဲ — ကိုယ့်အပေါ် မသုံးရုံပဲ။ ဒါကြောင့် အလယ်က transparent switch က သူ့နောက်က domain ကို ဘယ်တော့မှ မပျက်စေဘူး။ Lab 03 က သင့်ကို ကြည့်ခိုင်းတာ ဒါပဲ။
+t05.032	Pruning
+t05.033	Default အားဖြင့် trunk က ခွင့်ပြုထားတဲ့ VLAN တိုင်းအတွက် traffic သယ်တယ်။ ဟိုဘက်အစွန်က switch မှာ VLAN 3 port မရှိရင် အဲ့ trunk ကို VLAN 3 broadcast ပို့တာ bandwidth အလဟဿ။ <b>VTP pruning</b> က အိမ်နီးချင်း မလိုတဲ့ VLAN တွေအတွက် broadcast နဲ့ unknown unicast ကို ရပ်တယ်။
+t05.034	Version များ
+t05.035	Version
+t05.036	ဘာထည့်လဲ
+t05.037	အခြေခံ
+t05.038	Token Ring support · မသိတဲ့ TLV ကို ဖြတ်ပို့ · version မမှီခိုတဲ့ transparent mode · consistency check။ <b>ဒီမှာ အဓိက အာရုံစိုက်</b>
+t05.039	VLAN တွေကို တိုက်ရိုက် မကိုင် — database တစ်ခုလုံးကို domain တစ်လျှောက် ဖြန့်; extended VLAN ထောက်ပံ့
+t05.040	Authentication
+t05.041	Switch တိုင်းမှာ <b>domain name နဲ့ password</b> တူရမယ်, မဟုတ်ရင် ဘာမှ sync မဖြစ်ဘူး။
+t05.042	Password က <b>စာလုံး 8–64, case sensitive</b>, <b>MD5</b> နဲ့ 128 bit အဖြစ် hash လုပ်တယ်။
+t05.043	VLAN တွေ တကယ် ဘယ်မှာ နေလဲ
+t05.044	ဘာ
+t05.045	ဘယ်မှာ
+t05.046	ဘယ်လို ဖျက်မလဲ
+t05.047	VLAN database
+t05.048	flash:/vlan.dat
+t05.049	delete vlan.dat
+t05.050	Startup config
+t05.051	nvram:/startup-config
+t05.052	erase startup-config
+t05.053	IOU မှာတော့ VM ရဲ့ <span class="mono">unix:</span> folder ထဲမှာ ရှိတယ်။ Factory reset အပြည့်လုပ်ဖို့ command <b>နှစ်ခုလုံး</b> လိုတယ် — လူတွေ အမြဲ မှားတတ်တယ်။
+t05.054	▸ command များ, configuration အစဉ်အတိုင်း
+t05.055	▸ slide ထက် ပို — revision-number အန္တရာယ်
+t05.056	Switch တွေက <b>revision number အမြင့်ဆုံး</b> ပါတဲ့ advertisement ကို လက်ခံတယ်။ Revision ပိုမြင့်နေတဲ့ lab switch ဟောင်းတစ်ခု ထိုးလိုက်ရင် domain တစ်ခုလုံးရဲ့ VLAN database ကို overwrite လုပ်ပြီး production VLAN တွေကို စက္ကန့်ပိုင်းအတွင်း ဖျက်ပစ်နိုင်တယ်။
+t05.057	Standard ကာကွယ်နည်း: သုံးပြီးသား switch ကို မချိတ်ခင် transparent mode ထား ဒါမှမဟုတ် domain name ပြောင်း — နှစ်ခုလုံးက revision ကို 0 ပြန်ချတယ်။
+t05.058	စာမေးပွဲ ထောင်ချောက်များ
+t05.059	Default mode က <b>server</b> — slide က ဒါကို တိုက်ရိုက်မေးတယ်။
+t05.060	Client တွေ VLAN <b>မဖန်တီးနိုင်</b>; transparent က ad တွေ <b>ဆက်ပို့ဆဲ</b>။
+t05.061	Startup-config ဖျက်ရုံနဲ့ VLAN တွေ မပျောက်ဘူး။
+t05.062	Extended VLAN တွေက v3 ဒါမှမဟုတ် transparent mode လို။
+t06.001	Link Aggregation / EtherChannel
+t06.002	EtherChannel · LACP · PAgP
+t06.003	Cable အများက link တစ်ခုအဖြစ် လုပ်ဆောင် — bandwidth ပိုရ, STP ပြဿနာ မရှိ။
+t06.004	ပြဿနာ
+t06.005	Link တစ်ခု ပြည့်နေတယ်။ ရွေးစရာ နှစ်ခု: ပိုမြန်တဲ့ port ဝယ် (စျေးကြီး), ဒါမှမဟုတ် ရှိပြီးသား link တွေကို <b>စည်း</b>။ Cisco က အစည်းကို <b>EtherChannel</b> လို့ ခေါ်တယ်; port-channel interface က ပြီးရင် configure လုပ်ရမယ့် logical link။
+t06.006	<b>Cable နှစ်ချောင်း ရိုးရိုး ထိုးလို့ ဘာကြောင့် မရလဲ</b>Switch တွေကြား parallel link နှစ်ခုက loop ဖြစ်လို့ Spanning Tree က တစ်ခုကလွဲ အားလုံးကို block လုပ်တယ်။ Redundancy ရပေမဲ့ bandwidth အပို <b>သုည</b>။ EtherChannel က STP ကို logical link တစ်ခုတည်းအဖြစ် မြင်စေလို့ member တိုင်း forward လုပ်တယ်။
+t06.007	အကျိုး လေးခု
+t06.008	Hardware upgrade မလို — ရှိပြီးသား port တွေ ပြန်သုံး။
+t06.009	Port-channel interface ပေါ်မှာ တစ်ခါ configure။
+t06.010	<b>Reconvergence မလိုတဲ့ redundancy:</b> member တစ်ခု ဆုံးရှုံးရင် topology မပြောင်းလို့ <b>STP ပြန်မတွက်ဘူး</b>။
+t06.011	Channel တူထဲက member တွေကြား load balancing။
+t06.012	Negotiation protocol နှစ်ခု
+t06.013	PAgP
+t06.014	LACP
+t06.015	ပိုင်ရှင်
+t06.016	Cisco proprietary
+t06.017	IEEE 802.3ad
+t06.018	စတင်
+t06.019	desirable
+t06.020	active
+t06.021	စောင့် (default)
+t06.022	auto
+t06.023	passive
+t06.024	Protocol မသုံး
+t06.025	on
+t06.026	on
+t06.027	<span class="ok">စည်းဖြစ်:</span> desirable+auto · desirable+desirable · active+passive · active+active · on+on<br><span class="no">မဖြစ်:</span> auto+auto · passive+passive (ဘယ်သူမှ မစ) · on + negotiate လုပ်တဲ့ mode ဘာမဆို (on က ဖြေစရာ ဘာမှမပို့)
+t06.028	<b>silent vs non-silent (PAgP သာ):</b> auto ဒါမှမဟုတ် desirable နဲ့ <i>silent</i> ကို ယူဆတယ် — partner ဆီက PAgP မကြားရင်တောင် port က channel ထဲ ဝင်နိုင်တယ်, file server နဲ့ packet analyser တွေနဲ့ သင့်တယ်။ Partner က PAgP ပြောတတ်တာ သိရင် <b>non-silent</b> သုံး။
+t06.029	Verification output ဖတ်ခြင်း
+t06.030	Flag
+t06.031	အဓိပ္ပာယ်
+t06.032	port-channel ထဲ စည်းပြီး — လိုချင်တာ
+t06.033	Layer 2 / သုံးနေ → <span class="mono">Po10(SU)</span> က ကျန်းမာ
+t06.034	Layer 3 channel
+t06.035	suspended — ဟိုဘက်အစွန်က မဖြေဘူး
+t06.036	stand-alone — negotiation မအောင်, port က တစ်ယောက်တည်း လုပ်
+t06.037	down / default port
+t06.038	Slide ရဲ့ ကိုယ်ပိုင် ဥပမာ log: <span class="mono">%EC-5-L3DONTBNDL2: Et0/1 suspended: LACP currently not enabled on the remote port</span> — ဟိုဘက်က configure မလုပ်ရသေးတာ။
+t06.039	ဒုက္ခမဖြစ်စေတဲ့ configuration အစဉ်
+t06.040	Physical port တွေ default က <b>auto encapsulation / dynamic trunk mode</b>။ <b>အရင်ဆုံး</b> trunk ကို တိတိကျကျ သတ်မှတ်။
+t06.041	ပြီးရင် channel-group ဖန်တီး။
+t06.042	ပြီးရင် port-channel interface ကို trunk setting <b>အတူတူ</b>နဲ့ configure။ မကိုက်ရင် bundle က suspend ဖြစ်တယ်။
+t06.043	▸ command များ
+t06.044	စာမေးပွဲ ထောင်ချောက်များ
+t06.045	Default နှစ်ခု တွဲ (auto+auto, passive+passive) = <b>channel မရှိ</b>။
+t06.046	Channel-group number တွေက <b>local</b> — SWA က 3 သုံးပြီး SWB က 4 သုံးနိုင်တယ်။
+t06.047	PAgP = Cisco; LACP = 802.3ad။ Bundle တစ်ခုမှာ ဘယ်တော့မှ မရောပါနဲ့။
+t06.048	Packet Tracer က <code>show etherchannel port-channel</code> (port number မပါ) နဲ့ <code>show etherchannel summary</code> ကိုပဲ ထောက်ပံ့တယ်။
+t07.001	Multilayer Switch
+t07.002	SVI · Routed Port · Layer 3
+t07.003	Box တစ်ခု, port သုံးမျိုး။
+t07.004	Port ရဲ့ ကိုယ်ရည်ကိုယ်သွေး သုံးမျိုး
+t07.005	အမျိုးအစား
+t07.006	Config
+t07.007	ဘာလဲ
+t07.008	သုံးတာ
+t07.009	L2 switch port
+t07.010	switchport
+t07.011	ပုံမှန် access ဒါမှမဟုတ် trunk port
+t07.012	Host နဲ့ switch တွေ ချိတ်
+t07.013	L3 routed port
+t07.014	no switchport + ip address
+t07.015	Router interface အတိုင်း ပြုမူ
+t07.016	တခြား L3 device တွေဆီ point-to-point link
+t07.017	SVI
+t07.018	interface vlan X + ip address
+t07.019	VLAN တစ်ခုအတွင်းက virtual router interface
+t07.020	အဲ့ VLAN အတွက် gateway ဖြစ်ဖို့
+t07.021	<code>ip routing</code> မဖွင့်မချင်း ဘာမှ route မလုပ်ဘူး။ Port ရဲ့ ကိုယ်ပိုင်အမျိုးအစားကို <code>show interface X switchport</code> နဲ့ စစ် — "Switchport: Enabled" ဆို L2, "Disabled" ဆို routed။
+t07.022	<b>တကယ့် campus က ဒါကို ဘယ်လိုသုံးလဲ</b>Distribution switch တွေ အချင်းချင်း <b>routed port</b> နဲ့ ချိတ် (မြန်, STP မပါ) ပြီး user တွေကို <b>SVI</b> ကနေ gateway ပေးတယ်။ Lab 05 ဒီဇိုင်း တိတိ: swB က Gi1/0/24 ကို router ဆီ routed port အဖြစ်, VLAN 30/40 အတွက် SVI သုံးတယ်။
+t07.023	▸ command များ
+t07.024	စာမေးပွဲ ထောင်ချောက်များ
+t07.025	<code>no switchport</code> က routed ဖြစ်စေတယ် — အငြင်းနှစ်ထပ်က လူတွေကို မှားစေတယ်။
+t07.026	အဲ့ VLAN ထဲက access port အနည်းဆုံး တစ်ခု up မှ SVI up တယ်။
+t07.027	Packet Tracer multilayer switch တွေမှာ <code>ip routing</code> က default <b>off</b>။
+t08.001	Inter-VLAN Routing
+t08.002	Router-on-a-Stick · SVI · Routing
+t08.003	VLAN တွေ ပြောခွင့်ပေးဖို့ နည်းလမ်း သုံးမျိုး။ Port အရေအတွက်နဲ့ ရွေး။
+t08.004	အားလုံးကို မောင်းနှင်တဲ့ စည်းမျဉ်း
+t08.005	VLAN တူထဲက device တွေ subnet တူထဲ <b>ရှိရမယ်</b>။
+t08.006	VLAN မတူတဲ့ device တွေ subnet မတူထဲ <b>ရှိရမယ်</b>။
+t08.007	ဒါကြောင့် VLAN တွေကြား routing က subnet တွေကြား routing သက်သက် — <b>Layer 3</b> အလုပ်။ Switch သက်သက်က မလုပ်နိုင်ဘူး။
+t08.008	နည်းလမ်း သုံးမျိုး
+t08.009	နည်းလမ်း
+t08.010	ဘယ်လို
+t08.011	ကုန်ကျစရိတ်
+t08.012	ဘယ်အချိန်
+t08.013	VLAN တစ်ခုလျှင် link တစ်ခု
+t08.014	VLAN တစ်ခုစီအတွက် physical router interface သီးခြား
+t08.015	VLAN တစ်ခုလျှင် port တစ်ခု ကုန်
+t08.016	VLAN နှစ်ခု သုံးခု, ပစ္စည်းအဟောင်း
+t08.017	Router-on-a-stick
+t08.018	Router ဆီ trunk တစ်ခု; VLAN တစ်ခုလျှင် <b>subinterface</b> တစ်ခု
+t08.019	Traffic အားလုံး physical link တစ်ခု မျှသုံး
+t08.020	Site သေး, router တစ်ခုပဲ ရှိ
+t08.021	Layer 3 switch
+t08.022	VLAN တစ်ခုလျှင် <b>SVI</b> တစ်ခု; hardware ထဲမှာ အတွင်းပိုင်း route
+t08.023	အမြန်ဆုံး, device အပို မလို
+t08.024	ခေတ်မီ ဘာမဆို
+t08.025	Router-on-a-stick, အတိအကျ
+t08.026	<b>Switch</b> ပေါ်: router ဆီသွားတဲ့ link ကို <b>trunk</b> လုပ်။
+t08.027	<b>Router</b> ပေါ်: physical interface ကို <code>no shutdown</code> နဲ့ up လုပ် — subinterface တွေက သူ့ state ကို အမွေဆက်ခံတယ်။
+t08.028	VLAN တစ်ခုလျှင် subinterface တစ်ခု ဖန်တီး။ <code>encapsulation dot1q 10</code> <b>အရင်</b>, ပြီးမှ IP address။
+t08.029	အဲ့ IP က အဲ့ VLAN ထဲက host တိုင်းအတွက် <b>default gateway</b> ဖြစ်တယ်။
+t08.030	Subinterface <i>number</i> (ဥပမာ G0/0.1010) က label သက်သက် — tag နဲ့ တကယ် match လုပ်တာ <b>dot1q</b> number။ VLAN နာမည်အတိုင်း ပေးတာက ရှုပ်မသွားအောင်ပဲ။
+t08.031	▸ command များ — နည်းလမ်း နှစ်ခု ဘေးချင်းယှဉ်
+t08.032	<b>Ping တစ်ခုကို လိုက်ကြည့်</b>VLAN 10 ထဲက PC က VLAN 20 ထဲက PC ကို ping လုပ်တယ်။ Frame က သူ့ gateway (.1010 subinterface ဒါမှမဟုတ် SVI 10) ဆီ သွား → router/switch က tag ဖယ်, packet ကို subnet 20 ထဲ route → VLAN 20 အတွက် ပြန် tag → access port ကနေ ထွက်။ L3 switch ပေါ်မှာ ဒီအသွားအပြန် တစ်ခုလုံး ASIC အတွင်းမှာ ဖြစ်လို့ မြန်တယ်။
+t08.033	စာမေးပွဲ ထောင်ချောက်များ
+t08.034	IP address မတိုင်ခင် encapsulation။ Physical interface ပေါ် <code>no shutdown</code> မေ့ရင် subinterface အားလုံး သေတယ်။
+t08.035	Gateway = <b>အဲ့ host ရဲ့ ကိုယ်ပိုင်</b> VLAN အတွက် address။
+t08.036	Packet Tracer MLS: <code>ip routing</code> က default off။
+t09.001	Private VLAN များ
+t09.002	PVLAN · Community · Isolated
+t09.003	Subnet အသစ်မလိုဘဲ VLAN တစ်ခု<i>အတွင်း</i> ခွဲထားခြင်း။
+t09.004	ပြဿနာ
+t09.005	ပုံမှန်အားဖြင့် VLAN ထဲက host တိုင်း broadcast တိုင်းကို ရပြီး တခြား host တိုင်းကို ရောက်နိုင်တယ်။ ဥပမာ customer 200 ကို ခွဲဖို့ တစ်ယောက်ချင်း VLAN ပေးနိုင်တယ် — ဒါပေမဲ့ ဆိုလိုတာက:
+t09.006	L3 interface နဲ့ subnet အများကြီး, အများစု ဗလာနီးပါး (<b>address space အလဟဿ</b>)။
+t09.007	အများကြီးပိုရှုပ်တဲ့ Spanning Tree။
+t09.008	ထိန်းရမယ့် ACL ဒါဇင်နဲ့ချီ (<b>management ရှုပ်ထွေးမှု</b>)။
+t09.009	အစားထိုးနည်းက <b>VACL</b> (VLAN အတွင်း filter) ဒါမှမဟုတ် VLAN ကို subdomain တွေ ခွဲတဲ့ <b>Private VLAN</b>။
+t09.010	ဝေါဟာရ
+t09.011	ဝေါဟာရ
+t09.012	အဓိပ္ပာယ်
+t09.013	Primary VLAN
+t09.014	မိဘ — "တကယ့်" VLAN နဲ့ သူ့ subnet
+t09.015	Secondary VLAN
+t09.016	Primary တစ်ခုတိတိနဲ့ map လုပ်ထားတဲ့ ကလေး။ နှစ်မျိုး: <b>isolated</b> ဒါမှမဟုတ် <b>community</b>
+t09.017	Promiscuous port
+t09.018	အားလုံးနဲ့ ပြော။ ပုံမှန်အားဖြင့် router, firewall, gateway ဒါမှမဟုတ် မျှသုံး server
+t09.019	Isolated port
+t09.020	Promiscuous port တွေနဲ့ <b>ပဲ</b> ပြော — တခြား isolated port တွေနဲ့တောင် မပြော
+t09.021	Community port
+t09.022	ကိုယ့် community အတွင်း နဲ့ promiscuous port တွေနဲ့ ပြော
+t09.023	ကနေ ↓ / ဆီ →
+t09.024	Promiscuous
+t09.025	Community တူ
+t09.026	Community တခြား
+t09.027	Isolated
+t09.028	Promiscuous
+t09.029	ရ
+t09.030	ရ
+t09.031	ရ
+t09.032	ရ
+t09.033	Community
+t09.034	ရ
+t09.035	ရ
+t09.036	မရ
+t09.037	မရ
+t09.038	Isolated
+t09.039	ရ
+t09.040	မရ
+t09.041	မရ
+t09.042	မရ
+t09.043	Configuration အစဉ် (အရေးကြီး)
+t09.044	Switch ကို <b>VTP transparent</b> mode ထား — VTP က private VLAN မသယ်ဘူး။
+t09.045	<b>Secondary</b> VLAN တိုင်း ဖန်တီးပြီး isolated ဒါမှမဟုတ် community လို့ သတ်မှတ်။
+t09.046	<b>Primary</b> VLAN ဖန်တီးပြီး secondary တွေကို <b>associate</b> လုပ်။
+t09.047	Host port: <code>private-vlan host</code> + <b>host-association</b> primary secondary။
+t09.048	Router/server port: <code>private-vlan promiscuous</code> + <b>mapping</b> primary secondary-list။
+t09.049	Routing အတွက် secondary တွေကို primary ရဲ့ <b>SVI</b> ပေါ် map လုပ်။
+t09.050	Primary တစ်ခုလျှင် isolated secondary <b>တစ်ခု</b>ပဲ လို (isolated host တွေ အချင်းချင်း ခွဲပြီးသားမို့), ဒါပေမဲ့ <b>group တစ်ခုလျှင် community VLAN တစ်ခု</b>။
+t09.051	▸ command များ
+t09.052	စာမေးပွဲ ထောင်ချောက်များ
+t09.053	Isolated ↔ isolated <b>block</b>။ Community A ↔ community B block။
+t09.054	Host port မှာ <b>host-association</b>, promiscuous port နဲ့ SVI မှာ <b>mapping</b>။
+t09.055	VTP က PVLAN မသယ်နိုင် — switch တိုင်းမှာ configure, transparent mode အကြံပြု။
+t09.056	LAB 06 က GNS3 ထဲ Private-VLAN ထောက်ပံ့တဲ့ Layer 2 IOU image သုံးတယ်။ Feature support က image ပေါ် မူတည်လို့ ပေးထားတဲ့ lab image သုံးပြီး topology မဆောက်ခင် command တွေကို စစ်ပါ။
