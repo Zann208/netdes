@@ -1,0 +1,168 @@
+# Topics 11, 12
+t11.001	STP အကောင်အထည်ဖော်ခြင်း 1 — Tuning &amp; Guard များ
+t11.002	Priority · PortFast · Guard များ
+t11.003	Root ကို လိုချင်တဲ့နေရာ ထား, ပိုမြန်မြန် converge, user တွေ tree ကို မဖျက်နိုင်အောင် တား။
+t11.004	Verification အရင် — မမြင်ရတာကို tune မလုပ်နိုင်ဘူး
+t11.005	Command
+t11.006	ပြတာ
+t11.007	show spanning-tree [vlan X]
+t11.008	Root ID, ဒီ bridge ရဲ့ ID, port role နဲ့ state အားလုံး
+t11.009	show spanning-tree active
+t11.010	Active interface တွေပဲ
+t11.011	show spanning-tree detail
+t11.012	Counter အပါအဝင် အားလုံး
+t11.013	show spanning-tree interface X
+t11.014	Port တစ်ခုရဲ့ role, cost နဲ့ port ID
+t11.015	show spanning-tree root
+t11.016	VLAN အလိုက် root bridge ကို ဇယားတစ်ခုတည်းမှာ
+t11.017	show spanning-tree [vlan X] bridge
+t11.018	BID ကို အစိတ်အပိုင်းအလိုက် ခွဲပြ
+t11.019	အလိုအလျောက် ရွေးတဲ့ root က ဘာကြောင့် များသောအားဖြင့် မှားလဲ
+t11.020	ဘာမှမလုပ်ရင် root ကို MAC address က ဆုံးဖြတ်တယ် — random နီးပါး, များသောအားဖြင့် အဟောင်းဆုံး, အနှေးဆုံး switch။ Slide ဥပမာက အကျိုးဆက်ကို ပြတယ်: switch B ပေါ်က workstation တွေ server farm ဆီ ရောက်ဖို့ core (D) ထဲဝင်, access (A) ဆီ ပြန်ဆင်း, core (C) ဆီ ပြန်တက်ရပြီး 1 Gbps link တွေ အလကားဖြစ်နေတယ်။ <b>Root ကို distribution switch ပေါ် ထား</b>, secondary root ကို သူ့အတွဲပေါ်။
+t11.021	Root သတ်မှတ်ခြင်း — နည်းလမ်း နှစ်ခု
+t11.022	နည်းလမ်း
+t11.023	Command
+t11.024	အပြုအမူ
+t11.025	Priority တိုက်ရိုက်
+t11.026	spanning-tree vlan 10 priority 20480
+t11.027	သင်ရွေး။ Range <b>0–61440</b>, <b>4096</b> အဆင့်လိုက်; default 32768
+t11.028	Cisco shortcut
+t11.029	spanning-tree vlan 10 root primary
+t11.030	Switch ကိုယ်တိုင်ရွေး: တခြားသူအားလုံး 24576 အထက်ဆို → <b>24576</b> ယူ; မဟုတ်ရင် <b>အနိမ့်ဆုံး − 4096</b> ယူ
+t11.031	spanning-tree vlan 10 root secondary
+t11.032	Backup root တန်ဖိုး သတ်မှတ်
+t11.033	root primary အကြောင်း နှစ်ချက်
+t11.034	ရိုက်လိုက်တဲ့အချိန်မှာ priority ကို <b>တစ်ခါ</b>ပဲ ပြောင်းတယ်။ ဆက်မစောင့်ကြည့်လို့ နောက်ပိုင်း switch အသစ်က root ကို ခိုးနိုင်သေးတယ်။
+t11.035	နှစ်ခါ run ရင် ဆက်နုတ်<b>မနေ</b>ဘူး — အဖြေတူကို ပြန်တွက်တယ်။ Lab 09 က သက်သေပြတယ်: SW2 က နှစ်ခါလုံး 16384 မှာ ရပ်တယ်။
+t11.036	Extended system ID
+t11.037	Default ဖွင့်ထားတယ်။ 16-bit priority field ကို ခွဲထားတယ်: configure လုပ်နိုင်တဲ့ priority 4 bit (ဒါကြောင့် 4096 အဆင့်) နဲ့ <b>VLAN ID</b> သယ်တဲ့ 12 bit။ ဒါကြောင့် မြင်ရတဲ့ တန်ဖိုးက:
+t11.038	ပြတဲ့ priority = configure လုပ်ထားတဲ့ priority + VLAN ID
+t11.039	4096 configure → VLAN 1 က 4097, VLAN 10 က 4106, VLAN 50 က 4146 ပြတယ်။ Lab 09 မှာ VLAN 10 ထဲက 20480 က <b>20490</b> ပြတယ်။ <code>no spanning-tree extend system-id</code> နဲ့ ပိတ်။
+t11.040	လမ်းကြောင်း tune လုပ်ခြင်း — လီဗာ သုံးခု
+t11.041	လီဗာ
+t11.042	Command
+t11.043	ဘယ်အချိန်သုံး
+t11.044	Bridge ID
+t11.045	spanning-tree vlan X priority N
+t11.046	Root ကို ရွေးဖို့
+t11.047	Port cost
+t11.048	spanning-tree [vlan X] cost N
+t11.049	Speed တူ လမ်းနှစ်ခုထဲက တစ်ခုကို ဦးစားပေးဖို့
+t11.050	Port ID
+t11.051	spanning-tree [vlan X] port-priority N
+t11.052	အိမ်နီးချင်းတူဆီ link နှစ်ခုကြား တူနေတာကို ခွဲဖို့
+t11.053	<b>Port ID = 16 bit:</b> priority 8 bit (0–255, default <b>128</b>) + port number 8 bit (1 ကစ, module တွေဖြတ်ပြီး တိုး)။ Prio.Nbr column မှာ <span class="mono">128.4</span> လို့ ပြတယ်။
+t11.054	Convergence အရှိန်မြှင့်စက် သုံးခု
+t11.055	Feature
+t11.056	ဘယ်မှာ
+t11.057	ဖြေရှင်းတဲ့ ပြဿနာ
+t11.058	PortFast
+t11.059	Host ဆီ access port
+t11.060	PC boot တိုင်း 30 s စောင့်ရ
+t11.061	UplinkFast
+t11.062	Uplink နှစ်ခုပါ access switch
+t11.063	Backup uplink ဆီ failover ဖို့ 50 s အထိ
+t11.064	BackboneFast
+t11.065	Switch အားလုံး
+t11.066	Indirect failure ပြီးနောက် 20 s Max Age စောင့်ချိန်
+t11.067	<b>PortFast အသေးစိတ်။</b> Workstation ဖွင့်တဲ့အခါ port က ပုံမှန် Blocking → Listening → Learning → Forwarding တွားသွားတယ်: <b>အနည်းဆုံး 30 s</b>, PAgP negotiate လုပ်နေရင် <b>20 s ထပ်</b>။ အဲ့အချိန်ထိ PC က DHCP ကို လက်လျှော့သွားတတ်ပြီ။ PortFast က listening နဲ့ learning ကို သုညထိ တိုစေလို့ port က ချက်ချင်း forward လုပ်တယ်။ အဲ့ port မှာ loop တွေ့ရင် blocking ကို ပြန်ကျဆဲမို့ port က host ကို မျက်နှာမူနေသရွေ့ ဘေးကင်းတယ်။ Macro <code>switchport host</code> က access mode + PortFast + PAgP ပိတ်ခြင်းကို တစ်ကြောင်းတည်းနဲ့ လုပ်တယ်။
+t11.068	<b>UplinkFast အသေးစိတ်။</b> Access switch က အလုပ်လုပ်နေတဲ့ root port တစ်ခု နဲ့ blocked backup တစ်ခု ထားပြီး primary သေတာနဲ့ ချက်ချင်း လဲတယ်။ Root ဒါမှမဟုတ် transit path ဘယ်တော့မှ မဖြစ်အောင် switch priority ကို <b>49152</b> တင်ပြီး local port cost တိုင်းကို <b>+3000</b> ထည့်တယ်။ ဒါကြောင့် <b>root bridge ပေါ်မှာ ခွင့်မပြုဘူး</b>။
+t11.069	<b>BackboneFast အသေးစိတ်။</b> <b>Inferior BPDU</b> — root ဆိုးဆိုး ဒါမှမဟုတ် root ဆီ အကွာအဝေး ပိုဝေးတာ ကြော်ငြာတဲ့ BPDU — ကို တုံ့ပြန်တယ်။ ပုံမှန်ဆို switch က မတုံ့ပြန်ခင် Max Age အပြည့် ထိုင်စောင့်မယ်; BackboneFast က အခြားလမ်း ရှိမရှိ ချက်ချင်း စစ်တယ်။
+t11.070	Inferior BPDU ဘယ်မှာ ရောက်လာလဲ
+t11.071	နိဂုံး
+t11.072	Blocking state ထဲက port ပေါ်
+t11.073	Root port နဲ့ တခြား blocked port တွေက root ဆီ အခြားလမ်း
+t11.074	Root port ကိုယ်တိုင်ပေါ်
+t11.075	Blocked port အားလုံး အခြားလမ်း ဖြစ်
+t11.076	Root port ပေါ်, ဘာမှ block မလုပ်ထား
+t11.077	ဒီ switch က root နဲ့ ဆက်သွယ်မှု ဆုံးရှုံးပြီ — root အသစ် ဖြစ်တယ်
+t11.078	Edge guard များ
+t11.079	Guard
+t11.080	Trigger
+t11.081	လုပ်ဆောင်ချက်
+t11.082	ကာကွယ်တာ
+t11.083	BPDU Guard
+t11.084	PortFast port ပေါ် BPDU ဘာမဆို
+t11.085	port ကို err-disable
+t11.086	စားပွဲ port ထဲ switch ထိုးသူ
+t11.087	BPDU Filter
+t11.088	အဲ့မှာ BPDU ပို့တာ ရပ်
+t11.089	Edge device တွေဆီ topology info ပေါက်ကြား
+t11.090	Root Guard
+t11.091	<b>Superior</b> BPDU (root ပိုကောင်းတယ်လို့ အဆို)
+t11.092	root-inconsistent state
+t11.093	Rogue ဒါမှမဟုတ် configure မှားထားတဲ့ switch က root ကို ခိုး
+t11.094	<b>Filter က Guard ကို နိုင်တယ်:</b> interface တူမှာ နှစ်ခုလုံး ဖွင့်ထားရင် BPDU filtering က ဦးစားပေးခံရပြီး Guard ဘယ်တော့မှ မပစ်ဘူး။ Global ဖွင့်ထားတဲ့ filtering က ပိုဘေးကင်း — BPDU ပေါ်ရင် port က PortFast ကို ဆုံးရှုံးရုံ; interface အလိုက် filtering က BPDU တွေကို လုံးဝ လျစ်လျူရှုလို့ တကယ် အန္တရာယ်ရှိတယ်။
+t11.095	<b>မှတ်မိရမယ့် log message များ</b><br> <span class="mono">SPANTREE-2-RX_PORTFAST: Received BPDU on PortFast enable port. Disabling 2/1</span> → BPDU Guard ပစ်ပြီ။<br> <span class="mono">SPANTREE-2-ROOTGUARDBLOCK: Port 1/1 tried to become non-designated in VLAN 77. Move to root-inconsistent state.</span> → Root Guard ပစ်ပြီ။
+t11.096	▸ command များ
+t11.097	စာမေးပွဲ ထောင်ချောက်များ
+t11.098	Priority က 4096 ရဲ့ ဆတိုးကိန်း ဖြစ်ရမယ် — 30000 မမှန်ဘူး။
+t11.099	ပြတဲ့ priority ထဲ VLAN ID ပါတယ်။
+t11.100	Trigger များ: <b>superior</b> → Root Guard · <b>inferior</b> → BackboneFast · <b>PortFast ပေါ် BPDU ဘာမဆို</b> → BPDU Guard။
+t11.101	BackboneFast မှာ ကိုယ်ပိုင် deck ရှိတယ် — RLQ mechanism အပြည့်အတွက် <b>10+ BackboneFast &amp; RLQ</b> ကြည့်ပါ။
+t11.102	UplinkFast ဂဏန်း: 49152 နဲ့ +3000။
+t12.001	STP အကောင်အထည်ဖော်ခြင်း 2 — Loop Guard, UDLD, Flex Links
+t12.002	Loop Guard · UDLD · Flex Links
+t12.003	အန္တရာယ်ရှိတဲ့ ပျက်ကွက်မှုက link ကျိုးတာ မဟုတ်ဘူး — link တိတ်သွားတာ။
+t12.004	အရင်ဆုံး, port role စာရင်း အပြည့်
+t12.005	Role
+t12.006	အဓိပ္ပာယ်
+t12.007	Root port
+t12.008	Switch တစ်ခုပေါ်မှာ root bridge နဲ့ အနီးဆုံး port တစ်ခု
+t12.009	Designated port
+t12.010	Segment ပေါ်မှာ root နဲ့ ပိုနီးတဲ့ port
+t12.011	Blocking port
+t12.012	Root လည်း designated လည်း မဟုတ်
+t12.013	Alternate port
+t12.014	Blocking ထဲထိုင်နေတဲ့ candidate root port — UplinkFast က မြန်မြန် ပြန်သုံးဖို့ ခွဲခြားထား
+t12.015	Forwarding port
+t12.016	STP လှုပ်ရှားမှု မမျှော်လင့်တဲ့ port — ပုံမှန် end-user ချိတ်ဆက်မှု
+t12.017	တိတ်ဆိတ် ပျက်ကွက်မှု ပြဿနာ
+t12.018	STP က BPDU တွေကို လုံးဝ ယုံတယ်။ BPDU မရတော့တဲ့ blocked port က topology ပြောင်းပြီလို့ ယူဆတယ်: Max Age ပြီးရင် သိမ်းထားတဲ့ BPDU ကို flush, state တွေ ဖြတ်, forward လုပ်စတယ်။ BPDU တွေ တကယ့်ပြောင်းလဲမှုကြောင့် မဟုတ်ဘဲ <b>fault</b> ကြောင့် ရပ်သွားတာဆိုရင် အဲ့ port က loop ကို ပိတ်ချလိုက်ပြီ။ ပိုဆိုးတာက အခု designated လို့ ယုံပြီး upstream ကို နားထောင်ရမယ့်အစား downstream ကို BPDU ပို့စတယ်။
+t12.019	Loop Guard
+t12.020	<b>Non-designated</b> port တွေကို စောင့်ကြည့်တယ်။ BPDU ရောက်မလာတော့ရင် port က forward မလုပ်ဘဲ <b>loop-inconsistent</b> blocking ဆီ သွားတယ်။
+t12.021	BPDU ပြန်လာတာနဲ့ ကိုယ့်ဘာသာ ပြန်ကောင်းတယ် — manual reset မလို။
+t12.022	နေရာတိုင်း ဖွင့်ရ ဘေးကင်း: ဘယ် port တွေ non-designated လဲ switch က ကိုယ်တိုင် တွက်တယ်။
+t12.023	Layer 2 သာ။
+t12.025	UDLD — link က နှစ်ဖက်လုံး အလုပ်လုပ်ကြောင်း သက်သေပြ
+t12.026	Fibre က ကြိုးမျှင် နှစ်ချောင်း သုံးပြီး SFP/GBIC module တွေက ဦးတည်ရာ တစ်ဖက်ချင်း ပျက်တယ်။ Switch နှစ်ခုလုံး "link up" မြင်နေဆဲ ဒါပေမဲ့ traffic က တစ်ဖက်ပဲ စီးတယ်။ UDLD က ပို့သူရဲ့ port identity ပါ layer-2 frame ပို့; ဟိုဘက်က <b>ကိုယ်ပိုင် identity ထည့်ပြီး ပြန် echo</b> လုပ်ရမယ်။ အဲ့ အသွားအပြန် ပြီးရင် link က တကယ် နှစ်ဖက်သွား။
+t12.027	Normal mode
+t12.028	Aggressive mode
+t12.029	တွေ့ရင်
+t12.030	Port ကို undetermined + syslog အဖြစ် မှတ်
+t12.031	8 s အတွင်း message 8 ခု ပို့, ပြီးရင် <b>err-disable</b>
+t12.032	ကြားကာလ
+t12.033	15 s default (Catalyst 3550 မှာ 7 s)
+t12.034	ရှာဖွေချိန်
+t12.035	3 × ကြားကာလ ≈ 45 s
+t12.036	Global ဖွင့်ထားရင်တောင် <b>fibre</b> port တွေပေါ်မှာပဲ တကယ် run တယ်။
+t12.037	<b>နှစ်ဖက်လုံးမှာ ရှိရမယ်</b> — တစ်ဖက်သတ် UDLD က ဘာမှ disable မလုပ်ဘူး။
+t12.038	EtherChannel ပေါ်မှာ member link တစ်ခုချင်းကို သီးခြား monitor လုပ်တယ်။
+t12.039	Loop Guard vs UDLD — slide ယှဉ်ပြတာ
+t12.040	Loop Guard
+t12.041	Aggressive UDLD
+t12.042	Software fault ကို ရှာ (အိမ်နီးချင်း BPDU ပို့တာ ရပ်)
+t12.043	ရ
+t12.044	မရ — link က ကျန်းမာပုံပေါ်
+t12.045	Hardware တစ်ဖက်သတ် link ကို ရှာ
+t12.046	ရ
+t12.047	ရ, ပိုခိုင်မာ
+t12.048	EtherChannel ပေါ်မှာ
+t12.049	bundle <b>တစ်ခုလုံး</b>ကို block (loop-inconsistent)
+t12.050	ပျက်တဲ့ link ကိုပဲ disable
+t12.051	STP ကို မှီခို
+t12.052	ရ — L2 သာ
+t12.053	မရ — L3 link တွေကိုလည်း ကာကွယ်
+t12.054	<b>Slide ရဲ့ နိဂုံး</b>ဘယ်ဟာမှ အားလုံးကို မကာကွယ်လို့ အမြင့်ဆုံး ကာကွယ်မှုအတွက် <b>နှစ်ခုလုံး ဖွင့်</b>ပါ။ Software fault တွေက hardware ထက် ရှားပေမဲ့ Loop Guard တစ်ခုတည်းက ဖမ်းနိုင်တယ်။
+t12.055	Flex Links — STP မသုံးတဲ့ အစားထိုး
+t12.056	Access switch ပေါ်မှာ <b>active/standby အတွဲ</b> သတ်မှတ်; active မသေမချင်း standby က ဘာမှ မသယ်ဘူး။
+t12.057	<b>50 ms အောက်</b> failover — ဘယ် STP mechanism ထက်မဆို အများကြီး မြန်။
+t12.058	အဲ့ port တွေမှာ <b>STP ပိတ်ထား</b>; အတွဲက အစားထိုးတယ်။
+t12.059	Layer 2 port နဲ့ port-channel သာ — VLAN မဟုတ်, L3 port မဟုတ်။
+t12.060	Active interface တစ်ခုလျှင် backup တစ်ခု။ Member တွေ EtherChannel ထဲ မရှိရ, ဒါပေမဲ့ port-channel နှစ်ခုက Flex Links အတွဲ ဖြစ်နိုင်တယ်။
+t12.061	▸ command များ
+t12.062	စာမေးပွဲ ထောင်ချောက်များ
+t12.063	Trigger သုံးခု, feature သုံးခု: <b>ပျောက်နေ</b> → Loop Guard · <b>superior</b> → Root Guard · <b>inferior</b> → BackboneFast။
+t12.064	Normal UDLD က log ပဲ ရေး; aggressive က err-disable။
+t12.065	EtherChannel ကွာခြားချက် (bundle တစ်ခုလုံး vs link တစ်ခု) က အကြိုက်ဆုံး ယှဉ်ချက်မေးခွန်း။
+t12.066	Flex Links က အဲ့အတွဲမှာ STP ကို <b>ပိတ်</b>တယ်။

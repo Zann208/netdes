@@ -165,7 +165,7 @@ t10B.032	ဒါလုပ်တယ်
 t10B.033	<b>root port</b> ပေါ်မှာ ရရင်
 t10B.034	ကိုယ့် tree မပြောင်း။ Inferior BPDU ရတဲ့ port ကို <b>Listening</b> ဆီ ရွှေ့ရုံပဲ။
 t10B.035	<b>blocked port</b> ပေါ်မှာ ရရင်
-t10B.036	အဲ့ blocked port က root port အသစ် ဖြစ်နိုင်တယ်။ Blocked port <b>နဲ့</b> inferior-BPDU port <b>နှစ်ခုလုံး</b>ကို <b>Listening</b> ဆီ ရွှေ့ပြီး ဘယ်ဟာ နိုင်မလဲ ပုံမှန် ရွေးကောက်ပွဲကို ဆုံးဖြတ်ခိုင်းတယ်။
+t10B.036	အဲ့ blocked port က root port အသစ် ဖြစ်နိုင်တယ်။ Blocked port နဲ့ inferior-BPDU port <b>နှစ်ခုလုံး</b>ကို <b>Listening</b> ဆီ ရွှေ့ပြီး ဘယ်ဟာ နိုင်မလဲ ပုံမှန် ရွေးကောက်ပွဲကို ဆုံးဖြတ်ခိုင်းတယ်။
 t10B.037	Slide ထဲက ဥပမာ
 t10B.038	အဆင့်
 t10B.039	ဘာဖြစ်လဲ
