@@ -1,0 +1,166 @@
+# Topics 13-15 and leftovers in 16-22
+t13.001	Rapid Spanning Tree — ဘယ်လို အလုပ်လုပ်လဲ
+t13.002	RSTP · Proposal/Agreement · Edge
+t13.003	Tree အတူတူ, timer တွေ စောင့်ပြီး မဟုတ်ဘဲ handshake တွေနဲ့ တည်ဆောက်တယ်။
+t13.004	ဘယ်ကလာလဲ
+t13.005	<b>802.1w</b> က converge ပိုမြန်အောင် 802.1D ကနေ ဆင့်ကဲလာတာ။ Cisco က PVST+ နဲ့ ပေါင်းပြီး <b>Rapid PVST+</b> (RPVST+ ဒါမှမဟုတ် PVRST+ လို့လည်း ရေး) ရတယ်, <code>rapid-pvst</code> အဖြစ် configure လုပ်တယ်။ RSTP က 802.1s MST ရဲ့ အခြေခံလည်း ဖြစ်တယ်။ Root bridge ရွေးကောက်ပွဲက 802.1D ကနေ <b>မပြောင်းဘူး</b> — BID တူ, အနိမ့်ဆုံးနိုင် စည်းမျဉ်း တူ။
+t13.006	Port role — အသစ် နှစ်ခု
+t13.007	Role
+t13.008	အဓိပ္ပာယ်
+t13.009	Root
+t13.010	Root ဆီ အကောင်းဆုံးလမ်း — 802.1D နဲ့ တူ
+t13.011	Designated
+t13.012	Segment ရဲ့ root ဆီ အကောင်းဆုံး port
+t13.013	Alternate
+t13.014	<b>တခြား switch</b> ကနေ root ဆီ အခြားလမ်း — block ထားပေမဲ့ အသင့်
+t13.015	Backup
+t13.016	<b>Segment တူ</b>ဆီ redundant, ဦးစားပေးမှု နည်းတဲ့ ချိတ်ဆက်မှု — block ထား
+t13.017	Alternate = "root port သေရင် တခြား switch ဆီ ရောက်ဖို့ ဒါသုံးမယ်"။ Backup = "ကြိုးတူပေါ် ငါ့ရဲ့ ဒုတိယ cable"။ Backup က hub ဒါမှမဟုတ် shared segment ရှိမှ ရှိလို့ လက်တွေ့မှာ ရှားတယ်။
+t13.018	Port state — ငါးခုကနေ သုံးခု
+t13.019	RSTP
+t13.020	Frame
+t13.021	MAC သင်
+t13.022	Disabled / Blocking / Listening
+t13.023	Discarding
+t13.024	drop
+t13.025	မသင်
+t13.026	Learning
+t13.027	Learning
+t13.028	drop
+t13.029	သင်
+t13.030	Forwarding
+t13.031	Forwarding
+t13.032	forward
+t13.033	သင်
+t13.034	Port အမျိုးအစား
+t13.035	အမျိုးအစား
+t13.036	အဓိပ္ပာယ်
+t13.037	Edge port
+t13.038	Network အစွန်မှာ host တစ်ခုပဲ ချိတ်ထား — PortFast နဲ့ တူ။ <b>BPDU ရောက်တာနဲ့ edge status ချက်ချင်း ဆုံးရှုံး</b>
+t13.039	Root port
+t13.040	Root ဆီ cost အကောင်းဆုံး port
+t13.041	Point-to-point
+t13.042	တခြား switch နဲ့ ချိတ်ပြီး designated ဖြစ်။ <b>Full-duplex link တွေကို point-to-point လို့ ယူဆ</b>
+t13.043	RSTP က convergence ကို point-to-point link တွေကို ဖြတ်တဲ့ handshake ကွင်းဆက်အဖြစ် ဆက်ဆံတယ် — port အမျိုးအစား အရေးကြီးရတဲ့ အကြောင်း ဒါပဲ။
+t13.044	ပျက်ကွက်မှုကို ပိုမြန်မြန် ရှာ
+t13.045	Switch တိုင်းက root ရဲ့ BPDU ကို ဆက်ပို့ရုံ မဟုတ်ဘဲ hello ကြားကာလတိုင်း <b>ကိုယ်ပိုင်</b> BPDU ပို့တယ်။
+t13.046	<b>ဆက်တိုက် 3 ခု</b> လွတ်ရင် အိမ်နီးချင်း down လို့ ယူဆ; အဲ့ port နဲ့ ဆိုင်တဲ့ info အားလုံး ချက်ချင်း age out။
+t13.047	ဒါက <b>≈ 6 စက္ကန့်</b>, 802.1D ရဲ့ Max Age <b>20 စက္ကန့်</b>နဲ့ ယှဉ်ရင်။
+t13.048	Synchronisation — proposal/agreement handshake
+t13.049	BPDU ဖလှယ်ပြီး root ကို သိတာနဲ့ superior BPDU ရတဲ့ switch က အဲ့ port ကို root port လုပ်တယ်။ ပြီးရင် non-edge port တစ်ခုစီအတွက် ဒီအစဉ်ကို run တယ်:
+t13.050	ပို့သူမှာ superior BPDU ရှိလို့ local switch က သူ့ကို designated switch အဖြစ် လက်ခံပြီး ကိုယ့် port ကို <b>root port</b> အသစ် လုပ်တယ်။
+t13.051	Topology နဲ့ ကိုယ့်ကိုယ်ကို <b>synchronise</b> လုပ်တယ်။
+t13.052	Non-edge port အားလုံး <b>Discarding</b> ဆီ ရွှေ့ — switch က ကိုယ့်ကိုယ်ကို တမင် ခွဲထားတယ်။
+t13.053	Designated-port ရွေးချယ်မှုကို အတည်ပြုတဲ့ <b>agreement</b> ပြန်ပို့တယ်။
+t13.054	Root port က <b>Forwarding</b> ဆီ ရွှေ့; ပို့သူရဲ့ port လည်း forward လုပ်နိုင်ပြီ။
+t13.055	Discarding ဖြစ်နေဆဲ non-edge port တစ်ခုစီအတွက် အဲ့ အိမ်နီးချင်းဆီ <b>proposal</b> ပို့တယ်။
+t13.056	<b>Agreement</b> ပြန်ရဖို့ မျှော်လင့်ပြီး ရတယ်။
+t13.057	အဲ့ port က <b>Forwarding</b> ဆီ ရွှေ့။
+t13.058	<b>ဘာကြောင့် ဘေးကင်းပြီး မြန်လဲ</b>Agree မလုပ်ခင် switch က downstream အားလုံးကို block လုပ်တယ်။ ဘယ်အချိန်မှာမှ loop ဖြစ်နိုင်တဲ့ လမ်း မရှိလို့ "ဖြစ်လာရင်" ဆိုပြီး 15 + 15 စက္ကန့် စောင့်စရာ မလိုဘူး။ Blocking က zipper လို အပြင်ဘက် ရွေ့ပြီး link တစ်ခုစီ millisecond အတွင်း တက်လာတယ်။
+t13.059	RSTP မှာ topology change
+t13.060	RSTP
+t13.061	ဘာကို change လို့ သတ်မှတ်လဲ
+t13.062	Port state ပြောင်းလဲမှု ဘာမဆို
+t13.063	<b>Non-edge</b> port က Forwarding ရောက်မှသာ
+t13.064	ဘယ်သူ ကြေညာလဲ
+t13.065	Root ကို ပြော; root က လူတိုင်းကို ပြော
+t13.066	ရှာတွေ့တဲ့ switch က တိုက်ရိုက် flood
+t13.067	MAC table အပေါ် သက်ရောက်မှု
+t13.068	Ageing ကို 15 s ထိ လျှော့
+t13.069	TC ရတဲ့ port ကလွဲ port အားလုံးမှာ ချက်ချင်း flush
+t13.070	▸ command များ
+t13.071	စာမေးပွဲ ထောင်ချောက်များ
+t13.072	ဘယ် state ဟောင်းတွေ Discarding ထဲ ပေါင်းသွားလဲ (Disabled, Blocking, Listening)။
+t13.073	6 s (hello 3 ခု) vs 20 s (Max Age)။
+t13.074	BPDU ရတဲ့ edge port က edge port မဟုတ်တော့ဘူး။
+t13.075	Alternate (တခြား switch) vs Backup (segment တူ)။
+t14.001	RSTP 2 — လက်တွေ့ Role &amp; Topology Change
+t14.002	RSTP · Role · Topology Change
+t14.003	Event တူကို နှစ်ခါ ပြောပြ: 802.1D က 30 စက္ကန့်, RSTP က handshake တစ်ခု။
+t14.004	Port-role diagram ဖတ်ခြင်း
+t14.005	Slide က port တိုင်းကို <b>R</b> (root), <b>D</b> (designated), <b>A</b> (alternate) ဒါမှမဟုတ် <b>B</b> (backup) လို့ label တပ်တယ်။ မစဉ်းစားဘဲ diagram ကို label တပ်နိုင်တဲ့အထိ လေ့ကျင့်ပါ:
+t14.006	Root bridge ကို မှတ် — သူ့ပေါ်က port <b>တိုင်း</b> D။
+t14.007	တခြား switch တစ်ခုစီမှာ R တစ်ခုတိတိ မှတ် (အိမ်ပြန်ဖို့ cost အကောင်းဆုံး)။
+t14.008	Link တစ်ခုစီမှာ root နဲ့ ပိုနီးတဲ့ အစွန်က D။
+t14.009	တခြား switch ကို မျက်နှာမူထားတဲ့ ကျန်တဲ့ port က <b>A</b>; segment တူပေါ် ကျန်တဲ့ ဒုတိယ port က <b>B</b>။
+t14.010	TC mechanism, အဆင့်လိုက်
+t14.011	<b>Bridge က change ကို တွေ့ရင်:</b>
+t14.012	Non-edge designated port အားလုံးနဲ့ လိုရင် root port မှာ <b>TC While</b> timer (2 × hello) စတယ်။ အဲ့ timer က change ကို တက်ကြွစွာ ကြော်ငြာတဲ့ ကြာချိန်။
+t14.013	အဲ့ non-edge port တွေနဲ့ ဆိုင်တဲ့ <b>MAC address တွေကို flush</b> လုပ်တယ်။
+t14.014	Timer run နေစဉ် ပို့တဲ့ BPDU တိုင်းမှာ <b>TC bit</b> ပါတယ် — root port ကနေ ထွက်တာ အပါအဝင်။
+t14.015	<b>Bridge က TC BPDU ရရင်:</b>
+t14.016	TC ရောက်လာတဲ့ port <b>ကလွဲ</b> port အားလုံးမှာ MAC address ရှင်းတယ်။
+t14.017	ကိုယ်ပိုင် TC While timer စပြီး designated port အားလုံးနဲ့ root port ကနေ TC-flag ပါ BPDU ပို့တယ်။
+t14.018	ရလဒ်: ပျံ့နှံ့မှုက 802.1D ရဲ့ "root ကို အသိပေး, root က လူတိုင်းကို အသိပေး" နှစ်ဆင့်အစား သတိထားမိသူကနေ <b>တစ်ဆင့်တည်း flood</b>။ Root ကို လုံးဝ မစောင့်ရ။
+t14.019	Case study — root နဲ့ switch A ကြား link ထည့်ခြင်း
+t14.020	RSTP
+t14.021	Port အသစ်ရဲ့ ကနဦး state
+t14.022	Blocking, ပြီးရင် Listening
+t14.023	Handshake ပြီးတဲ့အထိ block
+t14.024	သတင်း ဘယ်လို ပျံ့လဲ
+t14.025	Listening အတွင်း BPDU စီး; A က superior BPDU ကို B နဲ့ C ဆီ ဆက်ပို့; D က နောက်ဆုံးကြားပြီး P1 ကို block
+t14.026	Root က A ကို propose; A က sync (B နဲ့ C ဆီ port တွေ block), agree, link က ချက်ချင်း forward
+t14.027	ပြီးရင်
+t14.028	Port က Listening + Learning ကို ပြီးအောင် ဖြတ်ရဆဲ
+t14.029	A က B နဲ့ C ကို propose; တစ်ခုစီ sync ပြီး agree; link တွေ တစ်ခုပြီးတစ်ခု unblock
+t14.030	ငြင်းဆိုမှု
+t14.031	Switch D က ပိုကောင်းတဲ့လမ်း သိလို့ C ရဲ့ proposal ကို ငြင်း, အဲ့ link block ဆက်နေ
+t14.032	Forwarding ရောက်ချိန်
+t14.033	handshake + BPDU သွားချိန်
+t14.034	<b>အနှစ်ချုပ်</b>"802.1D မှာ သတင်းပျံ့နေစဉ် port က Listening နဲ့ Learning ကို စောင့်ဖြတ်တယ်။ RSTP မှာ root က propose, switch က downstream port တွေကို ခွဲထား, agree, forward — ပြီးရင် ကိုယ့်အိမ်နီးချင်းတွေနဲ့ handshake တူကို ထပ်လုပ်ပြီး synchronisation လှိုင်း ဖန်တီးတယ်။" ဒီစာပိုဒ် တစ်ခုက RSTP-vs-STP မေးခွန်း ဘာမဆိုကို ဖြေနိုင်တယ်။
+t14.035	စာမေးပွဲ ထောင်ချောက်များ
+t14.036	ပုံတူအတွက် protocol <b>နှစ်ခုလုံး</b>ကို ပြောပြနိုင်အောင် ပြင်ထားပါ — slide တွေက တမင် ဘေးချင်းယှဉ်ပြတယ်။
+t14.037	RSTP ရဲ့ delay က အသေ timer မဟုတ်ဘဲ handshake + သွားချိန်။
+t14.038	ပိုကောင်းတဲ့လမ်း သိတဲ့ အိမ်နီးချင်းက proposal ကို ငြင်းနိုင်ပြီး အဲ့ link ကို block ဆက်ထားနိုင်တယ်။
+t15.001	Multiple Spanning Tree (MST)
+t15.002	MST · Region · Instance
+t15.003	VLAN ရာနဲ့ချီ ရှိပေမဲ့ ကွဲပြားတဲ့ topology နှစ်ခုလောက်ပဲ ရှိတယ် — ဒါကြောင့် tree နှစ်ခုလောက်ပဲ run ပါ။
+t15.004	နည်းလမ်း သုံးခု ယှဉ်ခြင်း
+t15.005	နည်းလမ်း
+t15.006	Tree
+t15.007	Load balancing
+t15.008	ကုန်ကျစရိတ်
+t15.009	CST
+t15.010	VLAN အားလုံးအတွက် တစ်ခု
+t15.011	မရှိ — link တစ်ခု အမြဲ အလကား
+t15.012	အသက်သာဆုံး
+t15.013	PVST+
+t15.014	VLAN တစ်ခုလျှင် တစ်ခု
+t15.015	အပြည့်
+t15.016	ဖြုန်းတီး: VLAN 1000 = instance 1000
+t15.017	MST (802.1s)
+t15.018	VLAN <b>အုပ်စု</b> တစ်ခုလျှင် တစ်ခု
+t15.019	အပြည့်
+t15.020	Instance အနည်းငယ်ပဲ
+t15.021	အမြင်: physical layout တစ်ခုမှာ ဆီလျော်တဲ့ topology <b>နှစ်ခု သုံးခု</b>ပဲ ပုံမှန်ရှိတယ်။ VLAN တိုင်းအတွက် instance သီးခြား run တာက အဖြေတူကို ထပ်ခါထပ်ခါ တွက်တာ။
+t15.022	MST deployment ဒီဇိုင်းဆွဲခြင်း
+t15.023	<b>Instance ဘယ်နှစ်ခု</b> လိုလဲ ဆုံးဖြတ် — ပုံမှန် အသုံးဝင်တဲ့ topology တစ်ခုလျှင် တစ်ခု (များသောအားဖြင့် 2)။
+t15.024	<b>ဘယ် VLAN တွေကို instance တစ်ခုစီနဲ့ map လုပ်မလဲ</b> ဆုံးဖြတ်။
+t15.025	Instance တစ်ခုစီအတွက် switch မတူကို root လုပ်, uplink တိုင်း traffic သယ်အောင်။
+t15.026	ဥပမာ: instance 1 = VLAN 11, 21, 31, switch A မှာ root · instance 2 = VLAN 12, 22, 32, switch B မှာ root။
+t15.027	MST မှာ priority
+t15.028	system ID priority = configure လုပ်ထားတဲ့ priority + instance number
+t15.029	Instance 10 နဲ့ default priority → 32768 + 10 = <b>32778</b>။ Topic 11 က extended system ID နဲ့ အယူအဆတူ, ဒါပေမဲ့ VLAN အစား instance ပေါ် အခြေခံ။
+t15.030	Region — လက်တွေ့မှာ ပျက်တတ်တဲ့ အပိုင်း
+t15.031	MST run တဲ့ switch က ဘယ် အိမ်နီးချင်းတွေ ကိုယ့် configuration ကို မျှသုံးလဲ တွက်ရမယ်။ ဒီ <b>သုံးခုလုံး</b> တိတိကျကျ ကိုက်မှ switch နှစ်ခု <b>region တူ</b>မှာ ရှိတယ်:
+t15.032	Attribute
+t15.033	Range
+t15.034	MST configuration name
+t15.035	စာလုံး 32 အထိ
+t15.036	MST configuration revision number
+t15.037	Instance-to-VLAN mapping table
+t15.038	entry 4096
+t15.039	Segment ပေါ်က designated bridge က region မတူမှာ ရှိ ဒါမှမဟုတ် legacy 802.1D BPDU ရရင် port က <b>region နယ်စပ်</b>မှာ ရှိတယ်။ ပုံမှန်အားဖြင့် campus တစ်ခုလုံးအတွက် region တစ်ခု လုံလောက်တယ်။
+t15.040	<b>ရိုးရာ ပျက်ကွက်မှု</b>BPDU တွေက mapping table ကိုယ်တိုင် မဟုတ်ဘဲ သူ့ <b>digest</b> ကို သယ်တယ်။ VLAN list တစ်ခုမှာ စာလုံးပေါင်းမှား တစ်ခုနဲ့ switch နှစ်ခုက region မတူလို့ တိတ်တဆိတ် ဆုံးဖြတ်တယ် — အားလုံး "အလုပ်လုပ်" နေဆဲ ဒါပေမဲ့ load balancing က တိတ်တဆိတ် ရပ်သွားတယ်။ ပထမ diagnostic အဆင့်: နှစ်ခုလုံးမှာ <code>show spanning-tree mst configuration</code> run ပြီး name, revision နဲ့ mapping ကို ယှဉ်။
+t15.041	▸ command များ, အစဉ်လိုက်
+t15.042	စာမေးပွဲ ထောင်ချောက်များ
+t15.043	Region attribute သုံးခု — <b>name, revision, mapping</b>။ တစ်ခု မကိုက် = region သီးခြား။
+t15.044	Priority + <b>instance</b> number (32778), VLAN number မဟုတ်။
+t15.045	<code>show pending</code> က ကြိုကြည့်; <code>end</code> က commit။
+t15.046	MST က RSTP ပေါ် တည်ဆောက်ထားလို့ Topic 13 က role, state နဲ့ handshake ကို အမွေဆက်ခံတယ်။
+t19.100	ပျက်ကွက်မှု မတိုင်ခင် လုပ်ပြီး
+t19.101	ပျက်ကွက်မှု ပြီးနောက် လုပ်ရဦးမယ်
+t19.102	ပျက်ကွက်မှု မတိုင်ခင် လုပ်ပြီး
+t19.103	ပျက်ကွက်မှု ပြီးနောက် လုပ်ရဦးမယ်
+t19.104	ပျက်ကွက်မှု မတိုင်ခင် လုပ်ပြီး
+t19.105	ပျက်ကွက်မှု ပြီးနောက် လုပ်ရဦးမယ်
